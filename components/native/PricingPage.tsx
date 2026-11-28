@@ -36,21 +36,30 @@ function includedList(tierId: string): ReactNode[] {
   if (tierId === "free") {
     lines.push(strings.planIncTool);
     lines.push(formatMessage(strings.planIncExportCap, { px: String(tier.max_export_px) }));
-    lines.push(formatMessage(strings.planIncBatch, { n: tier.batch_size! }));
-  } else if (tierId === "pro" || tierId === "pro-annual") {
+    lines.push(strings.planIncBatchFree);
+  } else if (tierId === "pro-annual") {
+    lines.push(formatMessage(strings.planIncCloudYear, { n: tier.cloud_images_per_month! }));
+    lines.push(formatMessage(strings.planIncBatchAny, { n: tier.batch_size! }));
+    lines.push(strings.planIncExportFullYear);
+  } else if (tierId === "pro") {
     lines.push(formatMessage(strings.planIncCloudMonth, { n: tier.cloud_images_per_month! }));
     lines.push(formatMessage(strings.planIncBatch, { n: tier.batch_size! }));
     lines.push(strings.planIncExportFull);
-  } else if (tierId === "studio" || tierId === "studio-annual") {
+  } else if (tierId === "studio") {
     lines.push(formatMessage(strings.planIncCloudMonth, { n: tier.cloud_images_per_month! }));
     lines.push(formatMessage(strings.planIncBatch, { n: tier.batch_size! }));
     lines.push(formatMessage(strings.planIncExportCap, { px: String(tier.max_export_px) }));
     lines.push(formatMessage(strings.planIncVideo, { s: tier.video_seconds_max! }));
+  } else if (tierId === "studio-annual") {
+    lines.push(formatMessage(strings.planIncCloudYear, { n: tier.cloud_images_per_month! }));
+    lines.push(formatMessage(strings.planIncBatchAny, { n: tier.batch_size! }));
+    lines.push(formatMessage(strings.planIncExportCapYear, { px: String(tier.max_export_px) }));
+    lines.push(formatMessage(strings.planIncVideoAny, { s: tier.video_seconds_max! }));
   } else if (tierId === "cloud-pass") {
     lines.push(formatMessage(strings.planIncCloudTotal, { n: tier.cloud_images_total! }));
     lines.push(formatMessage(strings.planIncPassDays, { n: tier.valid_days! }));
-    lines.push(formatMessage(strings.planIncBatch, { n: tier.batch_size! }));
-    lines.push(strings.planIncExportFull);
+    lines.push(formatMessage(strings.planIncBatchPass, { n: tier.batch_size! }));
+    lines.push(strings.planIncExportFullPass);
     lines.push(strings.planIncNeverRenews);
   }
   return lines.map((line, index) => <li key={index}>{line}</li>);
@@ -121,7 +130,9 @@ function planCard(item: { title: string; body: string }, tierId: string, feature
     <div className="plan-card" data-featured={featured || undefined}>
             <h2>{item.title}</h2>
       {priceBlock(tierId)}
-      {featured ? <p className="plan-flag">{strings.mostPopular}</p> : null}
+      {featured ? (
+        <p className="plan-flag">{tierId.endsWith("-annual") ? strings.mostPopularAnnual : strings.mostPopular}</p>
+      ) : null}
       <p className="plan-for">{renderInline(item.body)}</p>
       <ul className="plan-includes">{includedList(tierId)}</ul>
       {tierId === "free" ? (
@@ -210,8 +221,7 @@ export default function PricingPage({ content }: { content?: unknown }) {
     ) : null;
   const yearlyGroup =
     itemByTitle.has("Pro yearly") && itemByTitle.has("Studio yearly") ? (
-      <div className="plan-grid">
-        {planCard(itemByTitle.get("Free")!, "free", false)}
+      <div className="plan-grid plan-grid-annual">
         {planCard(itemByTitle.get("Pro yearly")!, "pro-annual", true)}
         {planCard(itemByTitle.get("Studio yearly")!, "studio-annual", false)}
       </div>

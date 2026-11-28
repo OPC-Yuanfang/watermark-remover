@@ -25,6 +25,7 @@ export type ChromeConfig = {
   nav?: ChromeNavLink[];
   footerGroups?: { title: string; links: ChromeNavLink[] }[];
   footerNote?: string;
+  contentUpdated?: string;
   title?: string;
 };
 
@@ -34,6 +35,7 @@ export type ChromeStrings = {
   openTool: string;
   navMain: string;
   footerBlurb: string;
+  footerUpdated: string;
 };
 
 function isExternal(href: string): boolean {
@@ -144,7 +146,20 @@ export function SiteFooter({
           ))}
         </div>
         {config.footerNote ? <p className="footer-note">{config.footerNote}</p> : null}
-        <p className="footer-line">© {year} {config.brandName}</p>
+        <p className="footer-line">
+          © {year} {config.brandName}
+          {config.contentUpdated ? (
+            <>
+              {". "}
+              {strings.footerUpdated}{" "}
+              <time dateTime={config.contentUpdated}>
+                {new Date(`${config.contentUpdated}T00:00:00Z`).toLocaleDateString("en-US", {
+                  day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+                })}
+              </time>
+            </>
+          ) : null}
+        </p>
       </div>
     </footer>
   );

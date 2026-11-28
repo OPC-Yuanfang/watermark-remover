@@ -1055,6 +1055,9 @@ input[type="range"].brush-range:focus-visible {
   gap: clamp(18px, 2.6vw, 28px);
   align-items: stretch;
 }
+.plan-grid-annual {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .plan-card {
   background: var(--surface);
   border-radius: var(--radius);
