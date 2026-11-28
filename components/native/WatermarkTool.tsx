@@ -9,6 +9,7 @@ import {
   useState,
 } from "react";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
+import { trackEvent } from "@/lib/analytics";
 import { inpaintRegion } from "./local-remover/inpaint";
 import { detectMarks, regionTexture } from "./local-remover/detect";
 import { appendPngMetadata } from "./local-remover/png-text";
@@ -331,6 +332,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
             setDownloadUrl(null);
             setNote({ text: t.photoLoaded, tone: "ok" });
             setMode("editing");
+            trackEvent("task_start");
             computeDisplayDims();
             resolve();
           };
@@ -491,6 +493,40 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
       []
     );
 
+    const detectRegionsInto = (base: HTMLCanvasElement): boolean => {
+      try {
+        const s = Math.min(1, 900 / Math.max(base.width, base.height));
+        const dw = Math.max(1, Math.round(base.width * s));
+        const dh = Math.max(1, Math.round(base.height * s));
+        const c = mkCanvas(dw, dh);
+        const cctx = c.getContext("2d", { willReadFrequently: true })!;
+        cctx.drawImage(base, 0, 0, dw, dh);
+        const data = cctx.getImageData(0, 0, dw, dh);
+        const regions = detectMarks(data.data, dw, dh);
+        if (!regions.length) return false;
+        for (const r of regions) {
+          strokesRef.current.push({
+            kind: "rect",
+            x: clamp(r.x / s, 0, base.width - 1),
+            y: clamp(r.y / s, 0, base.height - 1),
+            w: Math.max(1, r.w / s),
+            h: Math.max(1, r.h / s),
+          });
+        }
+        rebuildMask();
+        setNote({
+          text: formatMessage(t.autoFound, {
+            count: regions.length,
+            s: regions.length === 1 ? "" : "s",
+          }),
+          tone: "ok",
+        });
+        return true;
+      } catch {
+        return false;
+      }
+    };
+
     const runAuto = () => {
       const base = baseRef.current;
       if (!base || autoBusy) return;
@@ -498,37 +534,9 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
       void (async () => {
         try {
           await tick();
-          const s = Math.min(1, 900 / Math.max(base.width, base.height));
-          const dw = Math.max(1, Math.round(base.width * s));
-          const dh = Math.max(1, Math.round(base.height * s));
-          const c = mkCanvas(dw, dh);
-          const cctx = c.getContext("2d", { willReadFrequently: true })!;
-          cctx.drawImage(base, 0, 0, dw, dh);
-          const data = cctx.getImageData(0, 0, dw, dh);
-          const regions = detectMarks(data.data, dw, dh);
-          if (!regions.length) {
+          if (!detectRegionsInto(base)) {
             setNote({ text: t.autoNone, tone: "warn" });
-            return;
           }
-          for (const r of regions) {
-            strokesRef.current.push({
-              kind: "rect",
-              x: clamp(r.x / s, 0, base.width - 1),
-              y: clamp(r.y / s, 0, base.height - 1),
-              w: Math.max(1, r.w / s),
-              h: Math.max(1, r.h / s),
-            });
-          }
-          rebuildMask();
-          setNote({
-            text: formatMessage(t.autoFound, {
-              count: regions.length,
-              s: regions.length === 1 ? "" : "s",
-            }),
-            tone: "ok",
-          });
-        } catch {
-          setNote({ text: t.autoNone, tone: "warn" });
         } finally {
           setAutoBusy(false);
         }
@@ -702,12 +710,13 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
       setResultInfo(base ? { w: base.width, h: base.height } : null);
       setRevealPos(55);
       setMode("success");
+      trackEvent("task_complete");
       setDownloadFormat("png");
       rebuildDownload("png");
     };
 
     const handlePrimary = () => {
-      if (modeRef.current === "working") return;
+      if (modeRef.current === "working" || autoBusy) return;
       const base = baseRef.current;
       if (!base) {
         setNote({ text: t.errorNoPhoto, tone: "error" });
@@ -715,8 +724,26 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
         return;
       }
       if (!hasMaskRef.current) {
-        setNote({ text: t.errorNoMask, tone: "error" });
-        if (modeRef.current === "idle" || modeRef.current === "error") setMode("editing");
+        // Nothing brushed yet: find the mark automatically, then remove it
+        // with the found mask, so the main button always yields a result.
+        void (async () => {
+          setAutoBusy(true);
+          try {
+            await tick();
+            if (!detectRegionsInto(base)) {
+              // Nothing found: come back with the photo unchanged and the
+              // brush as the next step, so the press still yields a result
+              // instead of a dead end.
+              redrawDisplay();
+              setNote({ text: t.autoNoneResult, tone: "warn" });
+              setResultDone();
+              return;
+            }
+          } finally {
+            setAutoBusy(false);
+          }
+          await runRemoval();
+        })();
         return;
       }
       void runRemoval();
@@ -899,6 +926,9 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
 
               {mode === "editing" && (
                 <>
+                  <p className="tool-hint tool-edit-hint" data-edit-hint="true">
+                    {t.editHint}
+                  </p>
                   <div className="brush-bar">
                     <div className="brush-toggle">
                           <button
@@ -930,31 +960,24 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
                     </div>
                   </div>
 
-                  <details className="tool-more">
-                    <summary>{t.moreOptions}</summary>
-                    <div className="tool-more-body">
-                      <div className="field-row">
-                        <label htmlFor="mark-mode">{t.markModeLabel}</label>
-                        <select
-                          id="mark-mode"
-                          className="field"
-                          value={markMode}
-                          onChange={(e) => setMarkMode(e.target.value as "manual" | "auto")}
-                        >
-                          <option value="manual">{t.markModeManual}</option>
-                          <option value="auto">{t.markModeAuto}</option>
-                        </select>
-                      </div>
-                      {markMode === "auto" && (
-                        <>
-                          <button type="button" className="btn btn-secondary btn-small" onClick={runAuto} disabled={autoBusy}>
-                            {t.autoRun}
-                          </button>
-                          <p className="tool-hint">{t.maskHint}</p>
-                        </>
-                      )}
-                    </div>
-                  </details>
+                  <div className="field-row mark-mode-row">
+                    <label htmlFor="mark-mode">{t.markModeLabel}</label>
+                    <select
+                      id="mark-mode"
+                      className="field"
+                      value={markMode}
+                      onChange={(e) => setMarkMode(e.target.value as "manual" | "auto")}
+                    >
+                      <option value="manual">{t.markModeManual}</option>
+                      <option value="auto">{t.markModeAuto}</option>
+                    </select>
+                    {markMode === "auto" && (
+                      <button type="button" className="btn btn-secondary btn-small" onClick={runAuto} disabled={autoBusy}>
+                        {t.autoRun}
+                      </button>
+                    )}
+                  </div>
+                  {markMode === "auto" && <p className="tool-hint">{t.maskHint}</p>}
 
                   {overCap && !capDismissed && (
                     <div className="tool-note tool-oversize" data-tone="warn" role="status">
@@ -1071,8 +1094,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
                   aria-disabled={downloadUrl ? undefined : "true"}
                   href={downloadUrl ?? "#"}
                   download={downloadName}
-                  onClick={(e) => {
-                    if (!downloadUrl) e.preventDefault();
+                  onClick={() => {
+                    if (downloadUrl) trackEvent("export", { format: downloadFormat });
                   }}
                 >
                   {downloadUrl ? t.download : t.downloadPreparing}
@@ -1114,49 +1137,53 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
                 type="button"
                 className="btn btn-primary primary" data-tool-primary=""
                 data-jtbd-action
-                aria-disabled={mode === "idle" || mode === "error" || mode === "working" ? true : undefined}
+                aria-disabled={mode === "working" ? true : undefined}
                 onClick={handlePrimary}
               >
                 {primaryLabel}
               </button>
             </div>
           )}
+
+          {samples.length > 0 && (
+            <div className="samples">
+              <div className="samples-head">
+                <h2>{t.samplesHeading}</h2>
+                <p>{t.samplesIntro}</p>
+              </div>
+              <div className="samples-grid">
+                {samples.map((sample) => (
+                  <button
+                    key={sample.id}
+                    type="button"
+                    className="sample-tile"
+                    data-shipsite-example={sample.id}
+                    onClick={() => loadSample(sample)}
+                  >
+                    <img
+                      src={sample.src}
+                      alt={sample.alt}
+                      width={sample.w}
+                      height={sample.h}
+                      loading="lazy"
+                      onError={(event) => {
+                        const tile = event.currentTarget.closest(".sample-tile") as HTMLElement | null;
+                        if (tile) tile.style.display = "none";
+                      }}
+                    />
+                    <span className="sample-kind">{sample.label}</span>
+                    <span className="sample-label">{sample.title}</span>
+                    <span className="sample-credit" data-shipsite-example-credit="">
+                      {sample.credit}
+                    </span>
+                    <span className="visually-hidden">{t.sampleLoad}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
       </div>
-      {samples.length > 0 && (
-        <div className="samples">
-          <div className="samples-head">
-            <h2>{t.samplesHeading}</h2>
-            <p>{t.samplesIntro}</p>
-          </div>
-          <div className="samples-grid">
-            {samples.map((sample) => (
-              <button
-                key={sample.id}
-                type="button"
-                className="sample-tile"
-                onClick={() => loadSample(sample)}
-              >
-                <img
-                  src={sample.src}
-                  alt={sample.alt}
-                  width={sample.w}
-                  height={sample.h}
-                  loading="lazy"
-                  onError={(event) => {
-                    const tile = event.currentTarget.closest(".sample-tile") as HTMLElement | null;
-                    if (tile) tile.style.display = "none";
-                  }}
-                />
-                <span className="sample-kind">{sample.label}</span>
-                <span className="sample-label">{sample.title}</span>
-                <span className="sample-credit">{sample.credit}</span>
-                <span className="visually-hidden">{t.sampleLoad}</span>
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
       </>
     );
   }

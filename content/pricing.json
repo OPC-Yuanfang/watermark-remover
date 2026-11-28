@@ -115,7 +115,8 @@
               "Price",
               "$0",
               "$7/mo (first month $3)",
-              "$19/mo"
+              "$19/mo",
+              "$14 once"
             ],
             "status": "working",
             "recordKey": "cmp-price",
@@ -126,7 +127,8 @@
               "Yearly option",
               "—",
               "$6/mo, billed $72 yearly",
-              "$16.67/mo, billed $200 yearly"
+              "$16.67/mo, billed $200 yearly",
+              "—"
             ],
             "status": "working",
             "recordKey": "cmp-annual",
@@ -137,7 +139,8 @@
               "Cloud AI restorations",
               "0",
               "50 / month",
-              "150 / month"
+              "150 / month",
+              "80 over 30 days"
             ],
             "status": "working",
             "recordKey": "cmp-units",
@@ -148,7 +151,8 @@
               "Batch size",
               "1",
               "10",
-              "50"
+              "50",
+              "10"
             ],
             "status": "working",
             "recordKey": "cmp-batch",
@@ -159,7 +163,8 @@
               "Max export size",
               "4000px",
               "Full resolution",
-              "8000px"
+              "8000px",
+              "Full resolution"
             ],
             "status": "working",
             "recordKey": "cmp-resolution",
@@ -170,7 +175,8 @@
               "Video clips",
               "—",
               "—",
-              "Up to 30 seconds"
+              "Up to 30 seconds",
+              "—"
             ],
             "status": "working",
             "recordKey": "cmp-video",
@@ -181,7 +187,8 @@
               "Renews",
               "Never",
               "Monthly or yearly",
-              "Monthly or yearly"
+              "Monthly or yearly",
+              "Never"
             ],
             "status": "working",
             "recordKey": "cmp-renewal",

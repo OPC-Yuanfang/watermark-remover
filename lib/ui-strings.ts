@@ -64,6 +64,9 @@ const primary = {
   autoRun: "Find the mark",
   autoFound: "Found {count} likely mark region{s} — the pink overlay shows where. Add to it or erase from it, then remove.",
   autoNone: "No obvious mark found. Brush over it yourself, then remove.",
+  autoNoneResult:
+    "No obvious mark found, so the photo came back unchanged. Brush over the mark and remove again.",
+  editHint: "Paint over the mark with the brush — or pick Auto and press Find the mark — then press Remove the mark.",
   loadFailed: "That sample did not load — try again, or pick another one.",
   faqHeading: "Frequently asked questions",
   maskHint: "A rough outline is enough.",

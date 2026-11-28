@@ -492,15 +492,25 @@ input[type="range"].brush-range:focus-visible {
   gap: 10px;
   padding-top: 10px;
 }
-.tool-more-body .field-row {
+.field-row {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
 }
-.tool-more-body .field-row label {
+.field-row label {
   font-weight: 600;
   font-size: 0.95rem;
+}
+select.field {
+  min-height: 44px;
+  padding: 8px 30px 8px 12px;
+  border: 1px solid #5c6764;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: var(--text);
+  font-size: 0.95rem;
+  max-width: 100%;
 }
 .tool-note {
   font-size: 0.92rem;
@@ -749,6 +759,7 @@ input[type="range"].brush-range:focus-visible {
 }
 .sample-tile img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 8px;
@@ -1170,11 +1181,18 @@ input[type="range"].brush-range:focus-visible {
   overflow-x: auto;
   border-radius: var(--radius);
 }
+.mobile-nav {
+  display: none;
+}
 table.compare {
   width: 100%;
+  min-width: 700px;
   border-collapse: collapse;
   background: var(--surface);
   font-size: 0.98rem;
+}
+table.compare.compare-rows {
+  min-width: 820px;
 }
 table.compare th,
 table.compare td {
@@ -1462,9 +1480,59 @@ table.account-table td {
   .brand {
     font-size: 1rem;
   }
-  /* one short row on a phone: brand + main action; nav links live in the footer */
+  /* one short row on a phone: brand + Menu drawer; the wide nav stays desktop-only */
   .site-nav {
     display: none;
+  }
+  .mobile-nav {
+    display: block;
+    position: relative;
+  }
+  .mobile-nav summary {
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-inner);
+    font-weight: 600;
+    font-size: 0.98rem;
+    background: var(--surface);
+  }
+  .mobile-nav summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-nav[open] summary {
+    background: var(--paper-soft);
+  }
+  .mobile-nav-panel {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 210px;
+    padding: 8px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 32px rgba(15, 23, 20, 0.18);
+  }
+  .mobile-nav-panel a.nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 12px;
+  }
+  .mobile-nav-panel a.nav-link:hover {
+    background: var(--paper-soft);
+  }
+  .mobile-nav-panel .btn {
+    margin-top: 6px;
   }
   .brush-size {
     margin-left: 0;

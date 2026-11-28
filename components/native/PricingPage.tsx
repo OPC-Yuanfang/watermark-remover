@@ -156,7 +156,7 @@ function dataTable(table: PlanTable, rowLabels: boolean): ReactNode {
   const columns = table.columns ?? [];
   return (
     <div className="table-scroll">
-      <table className="compare">
+      <table className={rowLabels ? "compare compare-rows" : "compare"}>
         {table.caption ? <caption className="visually-hidden">{table.caption}</caption> : null}
         <thead>
           <tr>

@@ -36,6 +36,7 @@ export type ChromeStrings = {
   navMain: string;
   footerBlurb: string;
   footerUpdated: string;
+  menuLabel?: string;
 };
 
 function isExternal(href: string): boolean {
@@ -64,6 +65,19 @@ export function SiteHeader({
   const nav = config.nav ?? [];
   const pathname = usePathname() ?? (currentPath === "" ? "/" : currentPath);
   const here = normalizeHref(pathname);
+  const navLinks = nav.map((link) => {
+    const current = isCurrent(link.href, here);
+    return (
+      <a
+        key={link.href}
+        className="nav-link"
+        href={link.href}
+        aria-current={current ? "page" : undefined}
+      >
+        {link.label}
+      </a>
+    );
+  });
   return (
     <header className="site-header">
       <div className="container">
@@ -79,23 +93,20 @@ export function SiteHeader({
           <span>{config.brandName}</span>
         </a>
         <nav className="site-nav" aria-label={strings.navMain}>
-          {nav.map((link) => {
-            const current = isCurrent(link.href, here);
-            return (
-              <a
-                key={link.href}
-                className="nav-link"
-                href={link.href}
-                aria-current={current ? "page" : undefined}
-              >
-                {link.label}
-              </a>
-            );
-          })}
+          {navLinks}
           <a className="btn btn-primary btn-small btn-header-cta" href="/#tool">
             {strings.openTool}
           </a>
         </nav>
+        <details className="mobile-nav">
+          <summary>{strings.menuLabel ?? "Menu"}</summary>
+          <nav className="mobile-nav-panel" aria-label={strings.navMain}>
+            {navLinks}
+            <a className="btn btn-primary btn-small" href="/#tool">
+              {strings.openTool}
+            </a>
+          </nav>
+        </details>
       </div>
     </header>
   );
@@ -159,6 +170,10 @@ export function SiteFooter({
               </time>
             </>
           ) : null}
+          {" · "}
+          <a className="made-with" href="https://shipsite.ai" rel="noopener noreferrer">
+            Made with ShipSite.ai
+          </a>
         </p>
       </div>
     </footer>
