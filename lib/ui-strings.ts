@@ -83,6 +83,7 @@ const primary = {
   before: "Before",
   after: "After",
   download: "Download clean photo",
+  downloadPreparing: "Preparing your photo…",
   downloadFormat: "Format",
   dims: "{w} × {h} px",
   originalKept: "Original size kept",

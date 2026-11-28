@@ -1,15 +1,9 @@
 {
   "title": "Account & Billing — Watermark Remover",
-  "description": "Sign in to see your plan, your remaining cloud images for the month, your invoices, and where to cancel or switch billing period.",
+  "description": "The free tool needs no account. What a paid plan adds on Watermark Remover — cloud allowance, invoices, cancellation — and where you will manage it once plans open.",
   "h1": "Account & Billing",
   "heroText": "",
   "ctas": [
-    {
-      "label": "Sign in",
-      "href": "/account/",
-      "primary": true,
-      "action": "google_login"
-    },
     {
       "label": "See plans",
       "href": "/pricing/",

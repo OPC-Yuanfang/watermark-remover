@@ -28,7 +28,7 @@ export default function ContactPage() {
   return (
     <>
       <SiteHeader config={siteConfig} currentPath="/contact/" strings={strings} />
-      <main id="main" className="site-main">
+      <main id="main" className="site-main page-left">
         <div className="page-hero">
           <div className="container">
             <h1>{content.h1 ?? "Contact"}</h1>

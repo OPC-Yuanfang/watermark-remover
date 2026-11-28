@@ -122,25 +122,20 @@ function planCard(item: { title: string; body: string }, tierId: string, feature
             <h2>{item.title}</h2>
       {priceBlock(tierId)}
       {featured ? <p className="plan-flag">{strings.mostPopular}</p> : null}
-      <p className="plan-for">{item.body}</p>
+      <p className="plan-for">{renderInline(item.body)}</p>
       <ul className="plan-includes">{includedList(tierId)}</ul>
       {tierId === "free" ? (
         <a className="btn btn-secondary" href="/#tool">
           {strings.planCtaFree}
         </a>
       ) : (
-        <a
+        <button
+          type="button"
           className={`btn ${featured ? "btn-primary" : "btn-secondary"}`}
-          data-shipsite-checkout=""
-          data-product={tierId}
-          href={`/api/pay/checkout?plan=${tierId}`}
+          aria-disabled="true"
         >
-          {tierId.startsWith("studio")
-            ? strings.planCtaStudio
-            : tierId.startsWith("pro")
-              ? strings.planCtaPro
-              : strings.planCtaPass}
-        </a>
+          {strings.comingSoon}
+        </button>
       )}
     </div>
   );
@@ -203,7 +198,7 @@ export default function PricingPage({ content }: { content?: unknown }) {
   const faqSection = sections.find((section) => section.id === "faq");
   const items = plansSection?.items ?? [];
   const itemByTitle = new Map(items.map((item) => [item.title, item]));
-  const heroCta = (c.ctas ?? []).find((cta) => cta.action !== "checkout") ?? (c.ctas ?? [])[0];
+  const heroCta = (c.ctas ?? []).find((cta) => cta.action !== "checkout");
 
   const monthlyGroup =
     itemByTitle.has("Free") && itemByTitle.has("Pro") && itemByTitle.has("Studio") ? (
@@ -226,11 +221,11 @@ export default function PricingPage({ content }: { content?: unknown }) {
   return (
     <>
       <SiteHeader config={siteConfig} strings={strings} />
-      <main id="main" className="site-main">
+      <main id="main" className="site-main page-left">
         <div className="page-hero">
           <div className="container">
             <h1>{c.h1 ?? "Pricing"}</h1>
-            {c.heroText ? <p className="lede">{c.heroText}</p> : null}
+            {c.heroText ? <p className="lede">{renderInline(c.heroText)}</p> : null}
             {heroCta ? (
               <div className="hero-ctas">
                 <a className="btn btn-secondary btn-small" href={heroCta.href}>

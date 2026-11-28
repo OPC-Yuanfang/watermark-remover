@@ -111,6 +111,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
     const currentStrokeRef = useRef<Stroke | null>(null);
     const photoNameRef = useRef("");
     const rafRef = useRef(0);
+    const exportTokenRef = useRef(0);
 
     const stages = [t.stageRead, t.stageMask, t.stageRebuild, t.stageFinish];
 
@@ -325,6 +326,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               URL.revokeObjectURL(downloadUrlRef.current);
               downloadUrlRef.current = null;
             }
+            exportTokenRef.current++;
+
             setDownloadUrl(null);
             setNote({ text: t.photoLoaded, tone: "ok" });
             setMode("editing");
@@ -672,10 +675,24 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
         });
         out = new Blob([new Uint8Array(stamped)], { type: "image/png" });
       }
-      if (downloadUrlRef.current) URL.revokeObjectURL(downloadUrlRef.current);
       const url = URL.createObjectURL(out);
-      downloadUrlRef.current = url;
       return url;
+    };
+
+    const rebuildDownload = (fmt: "png" | "jpg" | "webp") => {
+      const token = ++exportTokenRef.current;
+      setDownloadUrl(null);
+      void (async () => {
+        const url = await buildDownloadUrl(fmt);
+        if (!url) return;
+        if (token !== exportTokenRef.current) {
+          URL.revokeObjectURL(url);
+          return;
+        }
+        if (downloadUrlRef.current) URL.revokeObjectURL(downloadUrlRef.current);
+        downloadUrlRef.current = url;
+        setDownloadUrl(url);
+      })();
     };
 
     const [resultInfo, setResultInfo] = useState<{ w: number; h: number } | null>(null);
@@ -685,11 +702,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
       setResultInfo(base ? { w: base.width, h: base.height } : null);
       setRevealPos(55);
       setMode("success");
-      void (async () => {
-        setDownloadFormat("png");
-        const url = await buildDownloadUrl("png");
-        if (url && modeRef.current === "success") setDownloadUrl(url);
-      })();
+      setDownloadFormat("png");
+      rebuildDownload("png");
     };
 
     const handlePrimary = () => {
@@ -717,6 +731,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
         URL.revokeObjectURL(downloadUrlRef.current);
         downloadUrlRef.current = null;
       }
+      exportTokenRef.current++;
+
       setDownloadUrl(null);
       setResultInfo(null);
       setNote({ text: t.secondPassHint, tone: "ok" });
@@ -728,6 +744,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
         URL.revokeObjectURL(downloadUrlRef.current);
         downloadUrlRef.current = null;
       }
+      exportTokenRef.current++;
+
       setDownloadUrl(null);
       baseRef.current = null;
       baseCtxRef.current = null;
@@ -757,10 +775,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
     const onFormatChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
       const fmt = e.target.value as "png" | "jpg" | "webp";
       setDownloadFormat(fmt);
-      void (async () => {
-        const url = await buildDownloadUrl(fmt);
-        if (url) setDownloadUrl(url);
-      })();
+      rebuildDownload(fmt);
     };
 
     const onRevealPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -1053,13 +1068,14 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
                 </label>
                 <a
                   className="btn btn-primary"
+                  aria-disabled={downloadUrl ? undefined : "true"}
                   href={downloadUrl ?? "#"}
                   download={downloadName}
                   onClick={(e) => {
                     if (!downloadUrl) e.preventDefault();
                   }}
                 >
-                  {t.download}
+                  {downloadUrl ? t.download : t.downloadPreparing}
                 </a>
               </div>
               <div className="result-links">

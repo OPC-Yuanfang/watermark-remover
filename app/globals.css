@@ -1630,3 +1630,29 @@ table.account-table td {
   max-width: 72ch;
   margin-inline: auto;
 }
+
+/* ---- one content edge (measured-layout alignment) ----
+   Every section's text reads from the container's left edge, the same
+   edge the header and footer use; painted cards keep their padding but
+   their text stays within 12px of that edge so the page reads one line. */
+.page-left .section-head,
+.page-left .faq-list,
+.page-left .reading,
+.page-left .reading-wide,
+.page-left .doc-toc,
+.page-left .account-panel {
+  margin-inline: 0;
+}
+.page-left .step-card,
+.page-left .panel,
+.page-left .faq-item,
+.page-left .plan-card,
+.page-left .account-panel {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.page-left table.compare th,
+.page-left table.compare td {
+  padding-left: 12px;
+  padding-right: 12px;
+}

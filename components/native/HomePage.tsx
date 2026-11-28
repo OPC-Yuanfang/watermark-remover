@@ -139,7 +139,7 @@ function PrivacyFigure() {
   return (
     <figure className="diagram-figure">
       <svg viewBox="0 0 480 340" role="img" aria-hidden="true" focusable="false">
-        <rect x="14" y="14" width="452" height="252" rx="14" fill="#ffffff" />
+        <rect x="14" y="14" width="452" height="236" rx="14" fill="#ffffff" />
         <circle cx="40" cy="40" r="6" fill="#c9d4cf" />
         <circle cx="60" cy="40" r="6" fill="#c9d4cf" />
         <circle cx="80" cy="40" r="6" fill="#c9d4cf" />
@@ -154,7 +154,7 @@ function PrivacyFigure() {
         <rect x="306" y="74" width="140" height="130" rx="8" fill="#dfe7e3" />
         <path d="M306 160 L350 128 L390 154 L446 120 L446 204 L306 204 Z" fill="#a7bbb1" />
         <circle cx="420" cy="102" r="12" fill="#f3f6f4" />
-        <rect x="14" y="14" width="452" height="252" rx="14" fill="none" stroke="#212831" strokeWidth="2" strokeDasharray="7 6" opacity="0.45" />
+        <rect x="14" y="14" width="452" height="236" rx="14" fill="none" stroke="#212831" strokeWidth="2" strokeDasharray="7 6" opacity="0.45" />
         <path d="M330 300 a16 16 0 0 1 2 -31 a20 20 0 0 1 38 -6 a14 14 0 0 1 16 14 a12 12 0 0 1 -4 23 Z" fill="#eef2f0" stroke="#8a968f" strokeWidth="2" />
         <path d="M316 306 L398 266" stroke="#d12d5c" strokeWidth="4.5" strokeLinecap="round" />
         <rect x="60" y="284" width="120" height="30" rx="8" fill="#e6ece8" />
@@ -188,7 +188,7 @@ export default function HomePage() {
   return (
     <>
       <SiteHeader config={siteConfig} currentPath="/" strings={strings} />
-      <main id="main" className="site-main">
+      <main id="main" className="site-main page-left">
         <div className="bench">
           <div className="container bench-grid">
             <h1 className="bench-h1">{home.h1}</h1>

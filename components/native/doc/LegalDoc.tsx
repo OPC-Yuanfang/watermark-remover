@@ -33,7 +33,7 @@ export function LegalDoc({
       <div className="page-hero">
         <div className="container">
           <h1>{content.h1 ?? "Document"}</h1>
-          {content.heroText ? <p className="lede">{content.heroText}</p> : null}
+          {content.heroText ? <p className="lede">{renderInline(content.heroText)}</p> : null}
           {cta ? (
             <div className="hero-ctas">
               {cta}

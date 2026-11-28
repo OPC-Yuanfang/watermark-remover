@@ -25,11 +25,11 @@ export default function AccountPage({ content }: { content?: unknown }) {
   return (
     <>
       <SiteHeader config={siteConfig} strings={strings} />
-      <main id="main" className="site-main">
+      <main id="main" className="site-main page-left">
         <div className="page-hero">
           <div className="container">
             <h1>{c.h1 ?? "Account & Billing"}</h1>
-            {c.heroText ? <p className="lede">{c.heroText}</p> : null}
+            {c.heroText ? <p className="lede">{renderInline(c.heroText)}</p> : null}
           </div>
         </div>
         <section className="section-tight">
