@@ -770,14 +770,14 @@ select.field {
   font-size: 0.95rem;
   line-height: 1.4;
 }
+/* Color is owned by the tile's surface rules further down (ink on the white
+   sample-card surface); these early rules only set the dark-bench typography. */
 .sample-tile .sample-kind {
   font-size: 0.9rem;
-  color: var(--bench-muted);
   line-height: 1.4;
 }
 .sample-tile .sample-credit {
   font-size: 0.82rem;
-  color: var(--bench-faint);
   line-height: 1.45;
 }
 
