@@ -1,0 +1,67 @@
+{
+  "note": "The pricing contract's six tiers as the Worker serves them. GET /api/pay/plan answers each tier's limits here, so every number a paid tier sells is enforced by code that reads this file. Free's numbers are the on-device tool's limits; paid tiers add cloud restorations on top.",
+  "currency": "USD",
+  "value_metric": "cloud_restoration_images",
+  "tiers": {
+    "free": {
+      "label": "Free",
+      "price_monthly": 0,
+      "cloud_images_per_month": 0,
+      "batch_size": 1,
+      "max_export_px": 4000,
+      "video_seconds_max": 0,
+      "renews": false
+    },
+    "pro": {
+      "label": "Pro",
+      "price_monthly": 7,
+      "intro_first_month_price": 3,
+      "intro_applies_to": "first payment only, first-time customers",
+      "cloud_images_per_month": 50,
+      "batch_size": 10,
+      "max_export_px": null,
+      "video_seconds_max": 0,
+      "renews": "monthly"
+    },
+    "pro-annual": {
+      "label": "Pro yearly",
+      "price_yearly": 72,
+      "monthly_equivalent": 6,
+      "cloud_images_per_month": 50,
+      "batch_size": 10,
+      "max_export_px": null,
+      "video_seconds_max": 0,
+      "renews": "yearly"
+    },
+    "studio": {
+      "label": "Studio",
+      "price_monthly": 19,
+      "cloud_images_per_month": 150,
+      "batch_size": 50,
+      "max_export_px": 8000,
+      "video_seconds_max": 30,
+      "renews": "monthly"
+    },
+    "studio-annual": {
+      "label": "Studio yearly",
+      "price_yearly": 200,
+      "monthly_equivalent": 16.67,
+      "cloud_images_per_month": 150,
+      "batch_size": 50,
+      "max_export_px": 8000,
+      "video_seconds_max": 30,
+      "renews": "yearly"
+    },
+    "cloud-pass": {
+      "label": "Cloud Pass",
+      "price_once": 14,
+      "cloud_images_total": 80,
+      "valid_days": 30,
+      "batch_size": 10,
+      "max_export_px": null,
+      "video_seconds_max": 0,
+      "renews": false
+    }
+  },
+  "offers": []
+}

@@ -1,0 +1,49 @@
+{
+  "generatedBy": "scripts/make-samples.mjs",
+  "samples": [
+    {
+      "id": "logo",
+      "src": "/samples/sample-product-logo.jpg",
+      "width": 1600,
+      "height": 1056,
+      "titleKey": "sampleTitleLogo",
+      "altKey": "sampleAltLogo",
+      "labelKey": "sampleLabelLogo",
+      "credit": "Photo: Darcy Lawrey via Pexels (Pexels license)",
+      "sourceUrl": "https://www.pexels.com/photo/702597/"
+    },
+    {
+      "id": "stamp",
+      "src": "/samples/sample-camera-stamp.jpg",
+      "width": 975,
+      "height": 1300,
+      "titleKey": "sampleTitleStamp",
+      "altKey": "sampleAltStamp",
+      "labelKey": "sampleLabelStamp",
+      "credit": "Photo: Anete Lusina via Pexels (Pexels license)",
+      "sourceUrl": "https://www.pexels.com/photo/4790263/"
+    },
+    {
+      "id": "caption",
+      "src": "/samples/sample-photos-caption.jpg",
+      "width": 1600,
+      "height": 1064,
+      "titleKey": "sampleTitleCaption",
+      "altKey": "sampleAltCaption",
+      "labelKey": "sampleLabelCaption",
+      "credit": "Photo: Anna Tarazevich via Pexels (Pexels license)",
+      "sourceUrl": "https://www.pexels.com/photo/5857519/"
+    },
+    {
+      "id": "corner",
+      "src": "/samples/sample-desk-corner.jpg",
+      "width": 1600,
+      "height": 1064,
+      "titleKey": "sampleTitleCorner",
+      "altKey": "sampleAltCorner",
+      "labelKey": "sampleLabelCorner",
+      "credit": "Photo: Ketut Subiyanto via Pexels (Pexels license)",
+      "sourceUrl": "https://www.pexels.com/photo/4483610/"
+    }
+  ]
+}

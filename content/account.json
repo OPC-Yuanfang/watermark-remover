@@ -1,0 +1,51 @@
+{
+  "title": "Account & Billing — Watermark Remover",
+  "description": "Sign in to see your plan, your remaining cloud images for the month, your invoices, and where to cancel or switch billing period.",
+  "h1": "Account & Billing",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Sign in",
+      "href": "/account/",
+      "primary": true,
+      "action": "google_login"
+    },
+    {
+      "label": "See plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-see",
+      "title": "What you see after signing in",
+      "body": "Signing in shows one screen with your current plan, the cloud images you have used this month against your allowance, and your receipts. The site works with no sign up for the free path; an account exists only because you bought a plan."
+    },
+    {
+      "id": "plan-states",
+      "title": "Your plan and its states",
+      "body": "Pro gives 50 cloud images a month for $7, and Studio gives 150 for $19; both also come in yearly versions. The Cloud Pass is a one-time $14 purchase with 80 images over 30 days. When a month's allowance is used up, the screen says so plainly and shows your choices: wait for the reset, upgrade, or keep using the free path, which still runs in your browser and costs nothing."
+    },
+    {
+      "id": "manage",
+      "title": "Changing or cancelling",
+      "body": "From here you can switch between monthly and yearly billing, cancel a subscription so it ends at the paid period, or let a Cloud Pass run out on its own. Refund terms are on the [refund policy](/refund-policy/). Questions a screen does not answer go to the [contact form](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to remove watermarks for free?",
+      "answer": "No. The free path runs on your own device, needs no sign up and counts nothing. An account on this site exists only for a purchased plan and its cloud image allowance."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Account & Billing",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Watermark Remover"
+    }
+  }
+}

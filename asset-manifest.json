@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/hero-reveal-bench.png",
+    "/images/pricing-studio-desk.png",
+    "/images/section-date-stamp.png",
+    "/images/section-privacy-laptop.png",
+    "/images/section-product-shots.png",
+    "/images/vision-manifest.json",
+    "/images/entities/plan-free.svg",
+    "/images/entities/plan-pro.svg",
+    "/images/entities/plan-studio.svg",
+    "/images/entities/plan-cloud-pass.svg",
+    "/images/entities/cmp-price.svg",
+    "/images/entities/cmp-annual.svg",
+    "/images/entities/cmp-units.svg",
+    "/images/entities/cmp-batch.svg",
+    "/images/entities/cmp-resolution.svg",
+    "/images/entities/cmp-video.svg",
+    "/images/entities/cmp-renewal.svg"
+  ],
+  "missing": []
+}

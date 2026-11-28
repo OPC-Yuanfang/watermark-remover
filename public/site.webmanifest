@@ -1,0 +1,16 @@
+{
+  "name": "Watermark Remover",
+  "short_name": "Watermark Remover",
+  "description": "Remove watermarks, logos and text from your photos right in your browser. No sign-up, files never leave your device, no added watermark on export.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f4f3",
+  "theme_color": "#f2f4f3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
