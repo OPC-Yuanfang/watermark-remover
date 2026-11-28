@@ -1,7 +1,10 @@
-import type { ReactNode } from "react";
+"use client";
+
+import { useRef, type ReactNode } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import WatermarkTool, { type ToolSample } from "./WatermarkTool";
+import WatermarkTool, { type ToolSample, type WatermarkToolHandle } from "./WatermarkTool";
+import SampleTiles from "./SampleTiles";
 import siteConfig from "@/lib/site-config.json";
 import home from "@/content/home.json";
 import samplesManifest from "@/lib/samples.json";
@@ -169,6 +172,7 @@ function PrivacyFigure() {
 }
 
 export default function HomePage() {
+  const toolRef = useRef<WatermarkToolHandle | null>(null);
   const samples: ToolSample[] = (
     ((samplesManifest as unknown as { samples?: SampleEntry[] }).samples) ?? []
   ).map((entry) => ({
@@ -193,9 +197,22 @@ export default function HomePage() {
           <div className="container bench-grid">
             <h1 className="bench-h1">{home.h1}</h1>
             <div className="bench-tool">
-              <WatermarkTool strings={strings} samples={samples} />
+              <WatermarkTool
+                ref={toolRef}
+                strings={strings}
+                side={
+                  <SampleTiles
+                    samples={samples}
+                    toolRef={toolRef}
+                    heading={s.samplesHeading}
+                    intro={s.samplesIntro}
+                    loadLabel={s.sampleLoad}
+                  />
+                }
+              />
             </div>
-            <div className="bench-copy">
+            <div className="bench-foot">
+              <p className="lede bench-lede">{home.heroText}</p>
               <div className="hero-ctas">
                 {ctas.map((cta) => (
                   <a key={cta.href} className="quiet-link" href={cta.href}>
@@ -204,7 +221,6 @@ export default function HomePage() {
                 ))}
               </div>
             </div>
-            <p className="lede bench-lede">{home.heroText}</p>
           </div>
         </div>
 

@@ -7,6 +7,7 @@ import {
   useImperativeHandle,
   useRef,
   useState,
+  type ReactNode,
 } from "react";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { trackEvent } from "@/lib/analytics";
@@ -39,7 +40,7 @@ type Stroke =
 
 const FREE_CAP = 4000;
 const MAX_BYTES = 30 * 1024 * 1024;
-const STAGE_MAX_H = 360;
+const STAGE_MAX_H = 290;
 const BUSY_THRESHOLD = 18;
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
@@ -61,8 +62,8 @@ const cloneCanvas = (src: HTMLCanvasElement) => {
 const toBlob = (canvas: HTMLCanvasElement, type: string): Promise<Blob | null> =>
   new Promise((resolve) => canvas.toBlob(resolve, type, 0.92));
 
-const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samples?: ToolSample[] }>(
-  function WatermarkTool({ strings: t, samples = [] }, ref) {
+const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side?: ReactNode }>(
+  function WatermarkTool({ strings: t, side }, ref) {
     const [mode, setModeState] = useState<Mode>("idle");
     const modeRef = useRef<Mode>("idle");
     const setMode = useCallback((m: Mode) => {
@@ -451,7 +452,6 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
     const onInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
       const file = e.target.files?.[0];
       if (file) void loadFile(file);
-      e.target.value = "";
     };
 
     const onDrop = (e: React.DragEvent) => {
@@ -845,6 +845,13 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
     const showDropzone = mode === "idle" || mode === "error";
     const showStage = mode === "editing" || mode === "working";
 
+    const runEstimateLine = () => {
+      const b = baseRef.current;
+      const mp = b ? (b.width * b.height) / 1e6 : 2;
+      const hi = Math.min(20, 8 + Math.round(mp / 2));
+      return formatMessage(t.runEstimate, { lo: 4, hi });
+    };
+
     return (
       <>
       <div className="tool-card" ref={cardRef} id="tool">
@@ -855,11 +862,21 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
           aria-label={t.toolLabel}
           className="tool-body"
         >
+          <div className="tool-main">
           {showDropzone && (
             <div
               className={`dropzone${dragOver ? " dragover" : ""}`}
+              role="button"
+              tabIndex={0}
+              aria-label={t.fileInputLabel}
               data-dragging={dragOver ? "true" : undefined}
               onClick={() => fileRef.current?.click()}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  fileRef.current?.click();
+                }
+              }}
               onDragOver={(e) => {
                 e.preventDefault();
                 setDragOver(true);
@@ -874,16 +891,6 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               </svg>
               <p className="tool-dropzone-title">{t.dropTitle}</p>
               <p className="tool-dropzone-formats">{t.dropFormats}</p>
-              <button
-                type="button"
-                className="btn btn-secondary btn-small"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  fileRef.current?.click();
-                }}
-              >
-                {t.dropBrowse}
-              </button>
             </div>
           )}
 
@@ -895,6 +902,9 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
             className="visually-hidden"
             type="file"
             accept="image/png,image/jpeg,image/webp,image/*"
+            onClick={() => {
+              if (fileRef.current) fileRef.current.value = "";
+            }}
             onChange={onInputChange}
           />
 
@@ -996,6 +1006,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               {mode === "working" && (
                 <div className="run-progress" role="status">
                   <p className="stage-line">{stages[stageIndex]}</p>
+                  <p className="tool-hint run-estimate">{runEstimateLine()}</p>
                   <div
                     className="progress-track"
                     role="progressbar"
@@ -1129,8 +1140,6 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
             </p>
           )}
 
-          <p className="tool-privacy">{t.privacyLine}</p>
-
           {mode !== "success" && (
             <div className="capability-actions tool-actions">
               <button
@@ -1144,44 +1153,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               </button>
             </div>
           )}
-
-          {samples.length > 0 && (
-            <div className="samples">
-              <div className="samples-head">
-                <h2>{t.samplesHeading}</h2>
-                <p>{t.samplesIntro}</p>
-              </div>
-              <div className="samples-grid">
-                {samples.map((sample) => (
-                  <button
-                    key={sample.id}
-                    type="button"
-                    className="sample-tile"
-                    data-shipsite-example={sample.id}
-                    onClick={() => loadSample(sample)}
-                  >
-                    <img
-                      src={sample.src}
-                      alt={sample.alt}
-                      width={sample.w}
-                      height={sample.h}
-                      loading="lazy"
-                      onError={(event) => {
-                        const tile = event.currentTarget.closest(".sample-tile") as HTMLElement | null;
-                        if (tile) tile.style.display = "none";
-                      }}
-                    />
-                    <span className="sample-kind">{sample.label}</span>
-                    <span className="sample-label">{sample.title}</span>
-                    <span className="sample-credit" data-shipsite-example-credit="">
-                      {sample.credit}
-                    </span>
-                    <span className="visually-hidden">{t.sampleLoad}</span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
+          </div>
+          {side}
         </section>
       </div>
       </>

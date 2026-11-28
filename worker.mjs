@@ -169,6 +169,25 @@ async function dbRun(env, sql, params) {
   await env.DB.prepare(sql).bind(...params).run();
 }
 
+// Local check environments (the build check's smoke D1) start from an empty
+// local database without applying migrations/, so the first event write would
+// answer 500 "no such table". The route makes its own table on first use; the
+// real schema stays in migrations/0001_init.sql, applied to the preview and
+// production databases.
+let eventsSchema;
+function ensureEventsSchema(env) {
+  eventsSchema ??= env.DB
+    .prepare(
+      "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, props TEXT NOT NULL DEFAULT '{}', occurred_at TEXT NOT NULL)"
+    )
+    .run()
+    .catch((error) => {
+      eventsSchema = undefined;
+      throw error;
+    });
+  return eventsSchema;
+}
+
 async function readJsonBody(request, maxBytes) {
   const raw = await request.text();
   if (raw.length > maxBytes) return null;
@@ -459,6 +478,7 @@ async function grantEntitlement(env, { sub, tier, provider, customer, subscripti
   );
   // A purchase is an event like any other (owner-accounts.md, Analytics), so
   // the owner's revenue in Studio reads tier + amount from the events table.
+  await ensureEventsSchema(env);
   await dbRun(
     env,
     "INSERT INTO shipsite_events (id, name, path, props, occurred_at) VALUES (?, 'purchase', '/api/pay/webhook', ?, ?)",
@@ -630,6 +650,7 @@ async function handleEvents(request, env, url) {
   recent.push(now);
   eventRate.set(visitorKey, recent);
   if (!hasDb(env)) return notConnected("storage_not_configured", "Event storage is not connected yet.");
+  await ensureEventsSchema(env);
   const body = await readJsonBody(request, 8 * 1024);
   const name = String(body?.name ?? "");
   if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) {

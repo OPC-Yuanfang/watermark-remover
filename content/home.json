@@ -31,7 +31,7 @@
         },
         {
           "title": "Export clean",
-          "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size. The export adds no watermark of its own, so the file is ready to publish as it is."
+          "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size — a photo wider than the 4000px export cap exports at 4000px. The export adds no watermark of its own, so the file is ready to publish as it is."
         }
       ]
     },

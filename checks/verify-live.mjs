@@ -129,19 +129,41 @@ try {
     } else { fail("format select", "no select in tool"); }
   }
 
-  // sample tile: one press loads a licensed sample and can run
+  // result state: result + download stay in view at 1440x900
   try {
-    const tile = page.locator("#tool button", { hasText: /load|sample|demo/i }).first();
+    const vh = 900;
+    for (const s of ["[data-result][data-width]", "a[download]"]) {
+      const el = page.locator(s).first();
+      if (!(await el.count())) { fail(`result in view: ${s}`, "missing"); continue; }
+      const bb = await el.boundingBox();
+      const inView = bb && bb.y < vh && bb.y + bb.height <= vh + 2;
+      (inView ? pass : fail)(`result in view: ${s}`, bb ? `bottom ${Math.round(bb.y + bb.height)}` : "no box");
+    }
+  } catch (e) { fail("result in view", e.message); }
+
+  // sample tile: one press loads a licensed sample and returns the tool to editing state
+  const drawStroke = async () => {
+    const canvas = page.locator("#tool canvas[data-canvas]").first();
+    const bb = await canvas.boundingBox();
+    if (!bb) throw new Error("no canvas box");
+    await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(bb.x + bb.width / 2 + 30, bb.y + bb.height / 2, { steps: 4 });
+    await page.mouse.up();
+  };
+  try {
+    const tile = page.locator(".bench-side button, #tool button", { hasText: /load|sample|demo/i }).first();
     if (await tile.count()) {
       await tile.click();
-      await page.waitForSelector("[data-canvas]", { timeout: 20000 });
+      // the brush bar only exists in editing state; [data-canvas] also matches the result comparison canvas, so it cannot tell the states apart
+      await page.waitForSelector('#tool input[type="range"]', { timeout: 20000 });
       pass("sample tile loads", await tile.textContent().then((t) => (t ?? "").trim().slice(0, 60)));
     } else {
-      fail("sample tile", "no sample button found in tool");
+      fail("sample tile", "no sample button found beside the tool");
     }
   } catch (e) { fail("sample tile", e.message); }
 
-  // controls sweep: mode control, slider + readout, brush, undo/clear, result stays
+  // controls sweep (editing state): slider + readout, brush stroke, undo, stroke again, clear
   try {
     const range = page.locator('#tool input[type="range"]').first();
     if (await range.count()) {
@@ -151,31 +173,32 @@ try {
       pass("brush slider + value", `${(before ?? "?").trim()} -> ${(after ?? "?").trim()}`);
     } else fail("brush slider", "no range input");
   } catch (e) { fail("brush slider", e.message); }
+  try {
+    await drawStroke();
+    pass("brush stroke draws", "mouse stroke over canvas");
+  } catch (e) { fail("brush canvas", e.message.split("\n")[0]); }
   for (const [name, re] of [["undo", /undo/i], ["clear strokes", /clear|reset/i]]) {
     const b = page.locator("#tool button", { hasText: re }).first();
     (await b.count() ? pass : fail)(`control: ${name}`, await b.count() ? "present" : "missing");
-    if (await b.count()) { try { await b.click({ timeout: 3000 }); pass(`control works: ${name}`, "clicked"); } catch (e) { fail(`control works: ${name}`, e.message.split("\n")[0]); } }
-  }
-  const canvas = page.locator("[data-canvas]").first();
-  if (await canvas.count()) {
-    const bb = await canvas.boundingBox();
-    if (bb) {
-      await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2);
-      await page.mouse.down(); await page.mouse.move(bb.x + bb.width / 2 + 30, bb.y + bb.height / 2); await page.mouse.up();
-      pass("brush stroke draws", "mouse stroke over canvas");
+    if (await b.count()) {
+      try { await b.click({ timeout: 5000 }); pass(`control works: ${name}`, "clicked"); }
+      catch (e) { fail(`control works: ${name}`, e.message.split("\n")[0]); }
+      if (name === "undo") { try { await drawStroke(); } catch {} } // stroke again so clear has something to clear
     }
-  } else fail("brush canvas", "no [data-canvas]");
+  }
   // a second pass after a result must still work (result + adjust + run again)
   try {
     await page.locator("button[data-tool-primary]").click({ timeout: 5000 });
-    await page.waitForTimeout(4000);
-    pass("second pass runs", "re-ran after adjust");
+    await page.waitForSelector("[data-result][data-width]", { timeout: 120000 });
+    pass("second pass runs", "re-ran after adjust, result returned");
   } catch (e) { fail("second pass", e.message.split("\n")[0]); }
 
-  // first screen after a run at 1440x900: input, start, result, download all visible
+  // first screen before any run at 1440x900 (fresh page): upload zone + start button in view
   try {
+    await page.goto(BASE + "/", { waitUntil: "load" });
+    await page.waitForSelector("button[data-tool-primary]");
     const vh = 900;
-    const sels = ["#tool-photo-input", "button[data-tool-primary]", "[data-result][data-width]", "a[download]"];
+    const sels = [".dropzone", "button[data-tool-primary]"];
     for (const s of sels) {
       const el = page.locator(s).first();
       if (!(await el.count())) { fail(`first screen: ${s}`, "missing"); continue; }
@@ -194,10 +217,13 @@ try {
     await cpage.goto(BASE + "/contact/", { waitUntil: "load" });
     await cpage.fill('form[data-shipsite-contact] input[type="email"]', "verify-live@example.com");
     await cpage.fill('form[data-shipsite-contact] textarea[name="message"]', "verify-live smoke test — please ignore.");
-    await Promise.all([
-      cpage.waitForSelector('[data-shipsite-status]:not(:empty)', { timeout: 30000 }),
-      cpage.locator('form[data-shipsite-contact] button[type="submit"], form[data-shipsite-contact] button').first().click(),
-    ]);
+    await cpage.locator('form[data-shipsite-contact] button[type="submit"], form[data-shipsite-contact] button').first().click();
+    // wait for the sent confirmation itself — any status text is non-empty while the POST is still in flight ("Sending...")
+    await cpage.waitForFunction(
+      () => /stored|saved|sent|received|thank/i.test((document.querySelector("[data-shipsite-status]")?.textContent ?? "")),
+      null,
+      { timeout: 30000 },
+    );
     const status = (await cpage.locator("[data-shipsite-status]").first().textContent()) ?? "";
     (/stored|saved|sent|received|thank/i.test(status) ? pass : fail)("contact form", status.trim().slice(0, 90));
   } catch (e) { fail("contact form", e.message.split("\n")[0]); }
@@ -225,11 +251,13 @@ try {
     try {
       await ppage.goto(BASE + "/", { waitUntil: "load" });
       await ppage.waitForSelector("#tool-photo-input");
-      const tool = await ppage.locator("[data-canvas], #tool-photo-input").first().boundingBox();
+      const tool = await ppage.locator("#tool .dropzone").first().boundingBox();
       (tool && tool.y < 844 ? pass : fail)("phone first screen: tool", tool ? `top ${Math.round(tool.y)}` : "missing");
-      const tile = ppage.locator("#tool button", { hasText: /load|sample|demo/i }).first();
+      const prim = await ppage.locator("button[data-tool-primary]").first().boundingBox();
+      (prim && prim.y + prim.height <= 846 ? pass : fail)("phone first screen: primary", prim ? `bottom ${Math.round(prim.y + prim.height)}` : "missing");
+      const tile = ppage.locator(".bench-side button, #tool button", { hasText: /load|sample|demo/i }).first();
       if (await tile.count()) await tile.click();
-      await ppage.waitForSelector("[data-canvas]", { timeout: 20000 });
+      await ppage.waitForSelector('#tool input[type="range"]', { timeout: 20000 });
       const w = await runToolAndResult(ppage, "phone sample run", 300000);
       (w > 0 ? pass : fail)("phone run returns result", `width ${w}`);
     } catch (e) { fail("phone core flow", e.message.split("\n")[0]); }

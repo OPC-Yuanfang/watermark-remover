@@ -44,7 +44,7 @@ const primary = {
   errorNotImage: "That file is not a photo this tool can read. Try a JPG, PNG or WebP image.",
   errorTooBig: "That photo is over {limit}. Trim it or pick a smaller file.",
   errorNoMask: "Brush over the mark first — the pink overlay shows what gets rebuilt.",
-  overSizeWarning: "This photo is {w}px wide — wider than the free export cap of {cap}px.",
+  overSizeWarning: "Photo is {w}px — over the free {cap}px export cap.",
   overSizeDownscale: "Continue at {cap}px",
   overSizePlans: "Full-size export needs a cloud plan",
 
@@ -66,7 +66,7 @@ const primary = {
   autoNone: "No obvious mark found. Brush over it yourself, then remove.",
   autoNoneResult:
     "No obvious mark found, so the photo came back unchanged. Brush over the mark and remove again.",
-  editHint: "Paint over the mark with the brush — or pick Auto and press Find the mark — then press Remove the mark.",
+  editHint: "Paint over the mark — or pick Auto — then press Remove the mark.",
   loadFailed: "That sample did not load — try again, or pick another one.",
   faqHeading: "Frequently asked questions",
   maskHint: "A rough outline is enough.",
@@ -81,6 +81,7 @@ const primary = {
   stageRebuild: "Rebuilding the brushed patch",
   stageFinish: "Finishing the pass",
   cancelRun: "Cancel",
+  runEstimate: "About {lo}–{hi} s on an ordinary laptop.",
 
   // ---- tool: result ----
   resultCaption: "Cleaned photo — drag the divider to compare.",
