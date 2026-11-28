@@ -61,7 +61,7 @@ const toBlob = (canvas: HTMLCanvasElement, type: string): Promise<Blob | null> =
   new Promise((resolve) => canvas.toBlob(resolve, type, 0.92));
 
 const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samples?: ToolSample[] }>(
-  function WatermarkTool({ strings: t }, ref) {
+  function WatermarkTool({ strings: t, samples = [] }, ref) {
     const [mode, setModeState] = useState<Mode>("idle");
     const modeRef = useRef<Mode>("idle");
     const setMode = useCallback((m: Mode) => {
@@ -670,7 +670,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
             `${base.height} px) as a lossless PNG. If a faint trace remains, brush the patch again for ` +
             `a second pass; tough marks can go through the paid cloud lane.`,
         });
-        out = new Blob([stamped], { type: "image/png" });
+        out = new Blob([new Uint8Array(stamped)], { type: "image/png" });
       }
       if (downloadUrlRef.current) URL.revokeObjectURL(downloadUrlRef.current);
       const url = URL.createObjectURL(out);
@@ -842,13 +842,13 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               >
                 {t.dropBrowse}
               </button>
-              <p className="tool-dropzone-formats">{t.dropPaste}</p>
             </div>
           )}
 
           <input
             ref={fileRef}
             id="tool-photo-input"
+            aria-label={t.fileInputLabel}
             data-tool-input="photo"
             className="visually-hidden"
             type="file"
@@ -885,22 +885,15 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
               {mode === "editing" && (
                 <>
                   <div className="brush-bar">
-                    <div className="brush-toggle" role="group" aria-label={t.brushGroupLabel}>
-                      <button
-                        type="button"
-                        aria-pressed={paintTool === "brush"}
-                        onClick={() => setPaintTool("brush")}
-                      >
-                        {t.brushPaint}
-                      </button>
-                      <button
-                        type="button"
-                        aria-pressed={paintTool === "erase"}
-                        onClick={() => setPaintTool("erase")}
-                      >
-                        {t.brushErase}
-                      </button>
-                    </div>
+                    <div className="brush-toggle">
+                          <button
+                            type="button"
+                            aria-pressed={paintTool === "erase"}
+                            onClick={() => setPaintTool(paintTool === "erase" ? "brush" : "erase")}
+                          >
+                            {paintTool === "erase" ? t.paintToggle : t.eraseToggle}
+                          </button>
+                        </div>
                     <button type="button" className="tool-chip" onClick={undo} disabled={strokesCount === 0}>
                       {t.undo}
                     </button>
@@ -1103,7 +1096,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
             <div className="capability-actions tool-actions">
               <button
                 type="button"
-                className="btn btn-primary primary"
+                className="btn btn-primary primary" data-tool-primary=""
                 data-jtbd-action
                 aria-disabled={mode === "idle" || mode === "error" || mode === "working" ? true : undefined}
                 onClick={handlePrimary}
@@ -1135,7 +1128,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; samp
                   height={sample.h}
                   loading="lazy"
                   onError={(event) => {
-                    const tile = event.currentTarget.closest(".sample-tile");
+                    const tile = event.currentTarget.closest(".sample-tile") as HTMLElement | null;
                     if (tile) tile.style.display = "none";
                   }}
                 />

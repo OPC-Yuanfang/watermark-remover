@@ -62,23 +62,23 @@
         },
         {
           "title": "Pro",
-          "body": "$7 a month, first month $3 for new customers. Suits creators who clean photos every week and want a stronger model for busy backgrounds."
+          "body": "Suits creators who clean photos every week and want a stronger model for busy backgrounds."
         },
         {
           "title": "Pro yearly",
-          "body": "Same Pro plan, one payment of $72 a year. For anyone who would rather set it up once than pay $7 month by month."
+          "body": "The same Pro plan on one yearly bill. For anyone who would rather set it up once than pay month by month."
         },
         {
           "title": "Studio",
-          "body": "$19 a month. For sellers who clean product shots daily and need bigger batches, larger exports and short video clips."
+          "body": "For sellers who clean product shots daily and need bigger batches, larger exports and short video clips."
         },
         {
           "title": "Studio yearly",
-          "body": "Studio on one yearly bill of $200 — about $16.67 a month. The daily-workflow plan for people who would rather not think about a monthly charge."
+          "body": "The daily-workflow plan for people who would rather not think about a monthly charge."
         },
         {
           "title": "Cloud Pass",
-          "body": "$14 once, and it never renews. 80 cloud restorations across 30 days, sized for one big clearing job or a seasonal restock."
+          "body": "80 cloud restorations across 30 days, sized for one big clearing job or a seasonal restock. Never renews."
         }
       ],
       "table": {
@@ -134,8 +134,7 @@
             "recordKey": "plan-cloud-pass",
             "observedAt": "2026-11-28"
           }
-        ],
-        "lastCheckedAt": "2026-11-28"
+        ]
       }
     },
     {
@@ -228,8 +227,7 @@
             "recordKey": "cmp-renewal",
             "observedAt": "2026-11-28"
           }
-        ],
-        "lastCheckedAt": "2026-11-28"
+        ]
       }
     },
     {

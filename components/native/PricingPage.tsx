@@ -69,7 +69,7 @@ function priceBlock(tierId: string): ReactNode {
           {money(tier.intro_first_month_price ?? 3)} <span className="price-was">{money(tier.price_monthly ?? 7)}</span>
         </span>
         <span className="price-after">{formatMessage(strings.thenLine, { price: money(tier.price_monthly ?? 7) })}</span>
-        <span className="price-after">{formatMessage(strings.planIntroNote)}</span>
+        <span className="price-after">{strings.planIntroNote}</span>
       </div>
     );
   }
@@ -119,19 +119,28 @@ function priceBlock(tierId: string): ReactNode {
 function planCard(item: { title: string; body: string }, tierId: string, featured: boolean): ReactNode {
   return (
     <div className="plan-card" data-featured={featured || undefined}>
-      {featured ? <span className="plan-tag">{strings.mostPopular}</span> : null}
-      <h2>{item.title}</h2>
+            <h2>{item.title}</h2>
       {priceBlock(tierId)}
+      {featured ? <p className="plan-flag">{strings.mostPopular}</p> : null}
       <p className="plan-for">{item.body}</p>
       <ul className="plan-includes">{includedList(tierId)}</ul>
       {tierId === "free" ? (
-        <a className="btn btn-primary" href="/">
+        <a className="btn btn-secondary" href="/#tool">
           {strings.planCtaFree}
         </a>
       ) : (
-        <button type="button" className="btn btn-secondary btn-soon" aria-disabled="true">
-          {strings.comingSoon}
-        </button>
+        <a
+          className={`btn ${featured ? "btn-primary" : "btn-secondary"}`}
+          data-shipsite-checkout=""
+          data-product={tierId}
+          href={`/api/pay/checkout?plan=${tierId}`}
+        >
+          {tierId.startsWith("studio")
+            ? strings.planCtaStudio
+            : tierId.startsWith("pro")
+              ? strings.planCtaPro
+              : strings.planCtaPass}
+        </a>
       )}
     </div>
   );
@@ -266,12 +275,12 @@ export default function PricingPage({ content }: { content?: unknown }) {
           </section>
         ) : null}
 
-        <section className="section">
+        <section className="section" id="faq">
           <div className="container">
             <FaqList items={c.faq ?? []} heading={faqSection?.title ?? strings.faqHeading} lede={faqSection?.body} />
             <p className="sales-note">
-              {strings.salesPaused}{" "}
-              <a href="/contact/">{strings.salesPausedLink}</a>
+              {strings.renewNote}{" "}
+              <a href="/refund-policy/">{strings.renewNoteLink}</a>
             </p>
           </div>
         </section>

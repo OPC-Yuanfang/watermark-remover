@@ -116,7 +116,7 @@ export function detectMarks(
   const gap = 8;
   const merged: { x0: number; y0: number; x1: number; y1: number; area: number }[] = [];
   for (const c of components) {
-    let target = null;
+    let target: { x0: number; y0: number; x1: number; y1: number; area: number } | null = null;
     for (const m of merged) {
       const touches =
         c.x0 <= m.x1 + gap && m.x0 <= c.x1 + gap && c.y0 <= m.y1 + gap && m.y0 <= c.y1 + gap;

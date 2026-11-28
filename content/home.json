@@ -2,7 +2,7 @@
   "title": "Watermark Remover — Remove Watermarks from Photos Free Online",
   "description": "Remove a watermark from your photo right in your browser. Free, no sign-up, nothing uploaded, and the export carries no added watermark.",
   "h1": "Watermark Remover — remove watermarks from photos",
-  "heroText": "Watermark Remover cleans unwanted marks out of your photos right on this page. The free tool runs on your own device: no sign-up, no daily count, and your file never leaves your computer. The export carries no added watermark. It clears logo watermarks, date stamps and text overlays, and when a busy background needs a stronger touch, a paid cloud model takes over.",
+  "heroText": "Clean logo watermarks, date stamps and text out of your photos right here. Nothing uploads, no sign-up, and the export adds no watermark.",
   "ctas": [
     {
       "label": "Remove a watermark",
@@ -92,7 +92,7 @@
     {
       "id": "privacy",
       "title": "Your photo stays yours",
-      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it. The free tool keeps no count of your uses and asks for nothing in return. If a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
+      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nThe free tool keeps no count of your uses and asks for nothing in return.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
     },
     {
       "id": "faq",

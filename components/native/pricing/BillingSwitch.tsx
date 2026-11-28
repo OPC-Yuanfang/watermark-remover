@@ -29,8 +29,8 @@ export default function BillingSwitch({
           {yearlyLabel}
         </button>
       </div>
-      <div hidden={!showYearly}>{monthly}</div>
-      <div hidden={showYearly}>{yearly}</div>
+      <div hidden={showYearly}>{monthly}</div>
+      <div hidden={!showYearly}>{yearly}</div>
     </>
   );
 }

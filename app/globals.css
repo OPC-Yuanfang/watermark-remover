@@ -7,6 +7,12 @@
    decoration the page's job does not ask for. */
 
 /* ---------- tokens beyond the recipe ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --ink-muted: #4c565b;
   --paper-soft: #e9eeec;
@@ -161,6 +167,18 @@
 .btn-secondary:active {
   background: #d5deda;
 }
+/* the same secondary control on a dark band keeps its shape, light edge */
+.page-hero .btn-secondary {
+  color: #f6f8f7;
+  border-color: #98a4b0;
+}
+.page-hero .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #d4dbe1;
+}
+.page-hero .btn-secondary:active {
+  background: rgba(255, 255, 255, 0.16);
+}
 .btn-small {
   min-height: 40px;
   padding: 8px 16px;
@@ -193,27 +211,37 @@
 }
 .bench-grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  grid-template-areas:
+    "title title"
+    "tool lede"
+    "tool copy";
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  column-gap: clamp(28px, 4vw, 56px);
   align-items: start;
 }
-.bench-hero {
-  position: sticky;
-  top: 16px;
-}
-.bench-hero h1 {
-  font-size: var(--type-display);
+.bench-h1 {
+  grid-area: title;
+  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
   line-height: 1.08;
   margin: 0 0 16px;
   color: #f6f8f7;
   letter-spacing: -0.01em;
+  text-wrap: balance;
 }
-.bench-hero .lede {
+.bench-copy {
+  grid-area: copy;
+}
+.bench-lede {
+  grid-area: lede;
   font-size: 1.02rem;
   line-height: 1.6;
   color: var(--bench-muted);
   margin: 0;
-  max-width: 44ch;
+  max-width: 56ch;
+}
+.bench-tool {
+  grid-area: tool;
 }
 .hero-ctas {
   display: flex;
@@ -490,6 +518,23 @@ input[type="range"].brush-range:focus-visible {
   color: var(--stamp-warn);
 }
 
+/* the start button before the tool has a photo: same shape, quieter fill,
+   the label says what it waits for, and a press still answers */
+.btn-primary[aria-disabled="true"] {
+  background: #c74b68;
+  border-color: #c74b68;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+.btn-primary[aria-disabled="true"]:hover {
+  background: #c74b68;
+  border-color: #c74b68;
+}
+.btn-primary[aria-disabled="true"]:active {
+  background: #b73a57;
+  border-color: #b73a57;
+}
+
 /* primary + progress */
 .tool-actions {
   display: flex;
@@ -500,6 +545,15 @@ input[type="range"].brush-range:focus-visible {
   width: 100%;
   min-height: 52px;
   font-size: 1.08rem;
+}
+/* On desktop the primary keeps a button's shape, not the card's full width. */
+@media (min-width: 1021px) {
+  .tool-actions .btn-primary {
+    width: auto;
+    min-width: 300px;
+    max-width: 440px;
+    align-self: center;
+  }
 }
 .run-progress {
   display: flex;
@@ -825,9 +879,7 @@ input[type="range"].brush-range:focus-visible {
   gap: clamp(16px, 2.4vw, 24px);
 }
 .remove-item {
-  background: var(--surface);
-  border-radius: var(--radius);
-  padding: 18px;
+  padding: 0;
 }
 .remove-item h3 {
   font-size: 1.08rem;
@@ -964,7 +1016,9 @@ input[type="range"].brush-range:focus-visible {
 
 /* ---------- pricing ---------- */
 .billing-toggle {
-  display: inline-flex;
+  display: flex;
+  width: max-content;
+  margin-inline: auto;
   border: 2px solid #5c6764;
   border-radius: 999px;
   overflow: hidden;
@@ -1067,7 +1121,8 @@ input[type="range"].brush-range:focus-visible {
 .plan-card .plan-for {
   margin: 0;
   color: var(--ink-muted);
-  font-size: 0.98rem;
+  font-size: 0.92rem;
+  text-wrap: pretty;
 }
 .plan-includes {
   list-style: none;
@@ -1366,11 +1421,16 @@ table.account-table td {
   .contact-split {
     grid-template-columns: minmax(0, 1fr);
   }
-  .bench-hero {
-    position: static;
+  .bench-grid {
+    grid-template-areas:
+      "title"
+      "tool"
+      "lede"
+      "copy";
   }
-  .bench-hero .lede {
+  .bench-lede {
     max-width: 60ch;
+    margin-top: 16px;
   }
   .samples-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1399,20 +1459,61 @@ table.account-table td {
   .brand {
     font-size: 1rem;
   }
+  /* one short row on a phone: brand + main action; nav links live in the footer */
   .site-nav {
-    gap: 2px;
-  }
-  .site-nav a.nav-link {
-    font-size: 0.92rem;
-    padding: 8px 9px;
-  }
-  .site-nav .btn-signin {
-    margin-left: 4px;
+    display: none;
   }
   .brush-size {
     margin-left: 0;
     width: 100%;
   }
+  .bench-grid {
+    row-gap: 14px;
+  }
+  .bench-h1 {
+    font-size: clamp(1.6rem, 7.2vw, 2rem);
+  }
+  .bench .container {
+    padding-block: 26px 30px;
+  }
+  .table-scroll th {
+    min-width: 92px;
+  }
+}
+
+/* section figures: the process diagram and the tool's before/after proof */
+.split figcaption {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin-top: 10px;
+}
+.diagram-figure svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.proof-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.proof-cells {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.proof-cells img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-inner);
+  display: block;
+}
+.privacy-split.prose-only {
+  grid-template-columns: minmax(0, 72ch);
+  justify-content: center;
 }
 
 /* ---------- tool polish ---------- */
@@ -1503,4 +1604,29 @@ table.account-table td {
   clip: rect(0 0 0 0) !important;
   white-space: nowrap !important;
   border: 0 !important;
+}
+
+/* the drop zone breathes on desktop so the tool leads the first screen */
+@media (min-width: 1021px) {
+  .dropzone {
+    padding: 46px 18px;
+    min-height: 340px;
+  }
+  .tool-dropzone-icon {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* plan tag rides inline beside the plan name, never above the price */
+.plan-tag{position:static;display:inline-block;vertical-align:middle;margin:0 0 2px 10px;font-size:0.82rem;padding:3px 10px;}
+
+/* the featured plan's value mark: beside the price, never above it */
+.plan-flag{display:inline-block;font-size:0.85rem;font-weight:600;color:var(--link);margin:4px 0 0;}
+.bench a:not(.btn):not(.quiet-link){color:var(--link-on-bench);}
+
+/* FAQ items share the reading column the section heads use. */
+.faq-list {
+  max-width: 72ch;
+  margin-inline: auto;
 }

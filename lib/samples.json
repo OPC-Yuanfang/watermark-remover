@@ -5,12 +5,12 @@
       "id": "logo",
       "src": "/samples/sample-product-logo.jpg",
       "width": 1600,
-      "height": 1056,
+      "height": 1066,
       "titleKey": "sampleTitleLogo",
       "altKey": "sampleAltLogo",
       "labelKey": "sampleLabelLogo",
-      "credit": "Photo: Darcy Lawrey via Pexels (Pexels license)",
-      "sourceUrl": "https://www.pexels.com/photo/702597/"
+      "credit": "Photo: Darcy Lawrey via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/assorted-brown-wooden-hand-tools-702597/"
     },
     {
       "id": "stamp",
@@ -20,30 +20,30 @@
       "titleKey": "sampleTitleStamp",
       "altKey": "sampleAltStamp",
       "labelKey": "sampleLabelStamp",
-      "credit": "Photo: Anete Lusina via Pexels (Pexels license)",
-      "sourceUrl": "https://www.pexels.com/photo/4790263/"
+      "credit": "Photo: Hatice Kesnik via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/vintage-camera-with-printed-photos-on-floral-background-32784382/"
     },
     {
       "id": "caption",
       "src": "/samples/sample-photos-caption.jpg",
       "width": 1600,
-      "height": 1064,
+      "height": 1066,
       "titleKey": "sampleTitleCaption",
       "altKey": "sampleAltCaption",
       "labelKey": "sampleLabelCaption",
-      "credit": "Photo: Anna Tarazevich via Pexels (Pexels license)",
-      "sourceUrl": "https://www.pexels.com/photo/5857519/"
+      "credit": "Photo: Samer Daboul via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-printed-photos-1226721/"
     },
     {
       "id": "corner",
       "src": "/samples/sample-desk-corner.jpg",
       "width": 1600,
-      "height": 1064,
+      "height": 1068,
       "titleKey": "sampleTitleCorner",
       "altKey": "sampleAltCorner",
       "labelKey": "sampleLabelCorner",
-      "credit": "Photo: Ketut Subiyanto via Pexels (Pexels license)",
-      "sourceUrl": "https://www.pexels.com/photo/4483610/"
+      "credit": "Photo: Kampus Production via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/"
     }
   ]
 }

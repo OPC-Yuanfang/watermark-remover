@@ -1,11 +1,13 @@
 // The removal engine: mask-aware diffusion inpainting, in plain typed
 // arrays. This is the real computation that runs when a visitor presses
 // "Remove the mark" — the pixels around the brushed mask are read, the
-// masked pixels are rebuilt from them (onion-peel fill, then a Laplace
 // smoothing pass over the mask only), and a measured amount of grain from
 // the surrounding surface is put back so the patch does not look plastic.
+// Phase 1 is a frontier fill: it visits each masked pixel once, so a run's
+// cost is linear in the mask's size — a large auto-detected box on a 12-MP
+// photo finishes in seconds instead of hanging for minutes.
 // It mutates the region RGBA data in place and yields to the event loop
-// between passes, so the page stays usable and a run can be cancelled.
+// between batches, so the page stays usable and a run can be cancelled.
 
 export type InpaintOptions = {
   onProgress?: (fraction: number) => void;
@@ -72,55 +74,93 @@ export async function inpaintRegion(
   const meanB = seedB / seedCount;
   const meanA = seedA / seedCount;
 
-  // Phase 1 — onion peel: repeatedly give every masked pixel the average of
-  // its known neighbours, working in from the boundary of the mask.
+  // Phase 1 — frontier fill: give every masked pixel the average of its
+  // known neighbours, one layer at a time, working in from the mask's
+  // boundary. The earlier version rescanned the whole region once per pass,
+  // which was quadratic in the mask's thickness: a large auto-detected box
+  // on a 4000x3000 photo meant hundreds of passes over millions of pixels
+  // and minutes without a result. A frontier queue visits each pixel once,
+  // so the same photo finishes in seconds while a small mark fills the
+  // same way it always did.
   const NX = [-1, 0, 1, -1, 1, -1, 0, 1];
   const NY = [-1, -1, -1, 0, 0, 1, 1, 1];
-  const filled = new Int32Array(n);
+  const inQueue = new Uint8Array(n);
+  const queue: number[] = [];
   let remaining = unknown;
-  let pass = 0;
-  while (remaining > 0 && pass < 400) {
-    let filledCount = 0;
-    for (let y = 0; y < rh; y += 1) {
-      const rowBase = y * rw;
-      for (let x = 0; x < rw; x += 1) {
-        const i = rowBase + x;
-        if (known[i] || !mask[i]) continue;
-        let cr = 0;
-        let cg = 0;
-        let cb = 0;
-        let ca = 0;
-        let count = 0;
-        for (let k = 0; k < 8; k += 1) {
-          const nx = x + NX[k];
-          const ny = y + NY[k];
-          if (nx < 0 || ny < 0 || nx >= rw || ny >= rh) continue;
-          const j = ny * rw + nx;
-          if (!known[j]) continue;
-          cr += r[j];
-          cg += g[j];
-          cb += b[j];
-          ca += a[j];
-          count += 1;
-        }
-        if (count > 0) {
-          r[i] = cr / count;
-          g[i] = cg / count;
-          b[i] = cb / count;
-          a[i] = ca / count;
-          filled[filledCount] = i;
-          filledCount += 1;
-        }
+  let processed = 0;
+  // Seed the frontier: masked pixels that already touch a known pixel.
+  for (let y = 0; y < rh; y += 1) {
+    const rowBase = y * rw;
+    for (let x = 0; x < rw; x += 1) {
+      const i = rowBase + x;
+      if (known[i] || !mask[i]) continue;
+      let touches = false;
+      for (let k = 0; k < 8 && !touches; k += 1) {
+        const nx = x + NX[k];
+        const ny = y + NY[k];
+        if (nx < 0 || ny < 0 || nx >= rw || ny >= rh) continue;
+        if (known[ny * rw + nx]) touches = true;
+      }
+      if (touches) {
+        inQueue[i] = 1;
+        queue.push(i);
       }
     }
-    if (filledCount === 0) break;
-    for (let k = 0; k < filledCount; k += 1) known[filled[k]] = 1;
-    remaining -= filledCount;
-    pass += 1;
-    if (pass % 4 === 0) {
-      onProgress?.(Math.min(0.45, 0.1 + (unknown - remaining) / unknown * 0.35));
-      await tick();
-      if (isCancelled?.()) return false;
+  }
+  let head = 0;
+  while (head < queue.length) {
+    const batchEnd = Math.min(queue.length, head + 20000);
+    for (; head < batchEnd; head += 1) {
+      const i = queue[head];
+      const x = i % rw;
+      const y = (i - x) / rw;
+      let cr = 0;
+      let cg = 0;
+      let cb = 0;
+      let ca = 0;
+      let count = 0;
+      for (let k = 0; k < 8; k += 1) {
+        const nx = x + NX[k];
+        const ny = y + NY[k];
+        if (nx < 0 || ny < 0 || nx >= rw || ny >= rh) continue;
+        const j = ny * rw + nx;
+        if (!known[j]) continue;
+        cr += r[j];
+        cg += g[j];
+        cb += b[j];
+        ca += a[j];
+        count += 1;
+      }
+      if (count === 0) {
+        // Cannot happen for queued pixels (they touch a known pixel when
+        // they join), but never divide by zero: fall back to the mean.
+        r[i] = meanR;
+        g[i] = meanG;
+        b[i] = meanB;
+        a[i] = meanA;
+      } else {
+        r[i] = cr / count;
+        g[i] = cg / count;
+        b[i] = cb / count;
+        a[i] = ca / count;
+      }
+      known[i] = 1;
+      remaining -= 1;
+      processed += 1;
+      for (let k = 0; k < 8; k += 1) {
+        const nx = x + NX[k];
+        const ny = y + NY[k];
+        if (nx < 0 || ny < 0 || nx >= rw || ny >= rh) continue;
+        const j = ny * rw + nx;
+        if (known[j] || inQueue[j] || !mask[j]) continue;
+        inQueue[j] = 1;
+        queue.push(j);
+      }
+      if (processed % 60000 === 0) {
+        onProgress?.(Math.min(0.45, 0.1 + ((unknown - remaining) / unknown) * 0.35));
+        await tick();
+        if (isCancelled?.()) return false;
+      }
     }
   }
   if (remaining > 0) {

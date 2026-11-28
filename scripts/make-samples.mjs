@@ -69,13 +69,13 @@ const FONT = "DejaVu Sans, Arial, Helvetica, sans-serif";
 
 /** A semi-transparent logo watermark, repeated diagonally like stock previews. */
 function logoMark(w, h) {
-  const size = Math.round(w / 11);
+  const size = Math.round(w / 16);
   const step = Math.round(h / 3);
   let texts = "";
-  for (let row = 0; row < 4; row += 1) {
+  for (let row = 0; row < 3; row += 1) {
     const y = Math.round(step * (row + 0.7));
-    const x = Math.round(row % 2 === 0 ? -size * 0.6 : w * 0.12);
-    texts += `<text x="${x}" y="${y}" transform="rotate(-22 ${x} ${y})" font-family="${FONT}" font-weight="bold" font-size="${size}" fill="rgba(255,255,255,0.46)" letter-spacing="${Math.round(size * 0.12)}">STOCKPIX</text>`;
+    const x = Math.round(row % 2 === 0 ? -size * 0.6 : w * 0.14);
+    texts += `<text x="${x}" y="${y}" transform="rotate(-22 ${x} ${y})" font-family="${FONT}" font-weight="bold" font-size="${size}" fill="rgba(255,255,255,0.34)" letter-spacing="${Math.round(size * 0.12)}">STOCKPIX</text>`;
   }
   return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${texts}</svg>`);
 }

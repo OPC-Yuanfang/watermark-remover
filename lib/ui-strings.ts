@@ -27,9 +27,9 @@ const primary = {
   dropTitle: "Drop your photo here",
   dropOr: "or",
   dropBrowse: "Choose photo",
-  dropFormats: "JPG, PNG or WebP up to 4000px. Drag, choose or paste.",
-  dropPaste: "Or paste an image straight from your clipboard.",
-  privacyLine: "Runs on your device — the photo never uploads.",
+  dropFormats: "JPG, PNG or WebP up to 4000px — drag, choose or paste.",
+  privacyLine: "Your photo never uploads.",
+  fileInputLabel: "Choose a photo to clean",
   photoLoaded: "Photo loaded. Brush over the mark you want gone.",
   replacePhoto: "Choose a different photo",
 
@@ -52,6 +52,8 @@ const primary = {
   brushSizePx: "{px} px",
   brushPaint: "Brush",
   brushErase: "Erase",
+  eraseToggle: "Erase marks",
+  paintToggle: "Back to the brush",
   undo: "Undo",
   clearMarks: "Clear marks",
   moreOptions: "More options",
@@ -140,8 +142,8 @@ const primary = {
   planIntroNote: "First month for new customers",
   seePlans: "See plans",
   accountNoPlan: "Free — the browser tool, nothing to manage yet",
-  salesPaused: "Checkout opens when the site moves to its own domain. Until then, write to us and we will set your plan up.",
-  salesPausedLink: "Write to us",
+  renewNote: "Subscriptions renew at the listed price until you cancel. Cancel any time from your account page.",
+  renewNoteLink: "Read the refund & cancellation policy",
   compareHeading: "Plans side by side",
 
   // ---- contact ----
