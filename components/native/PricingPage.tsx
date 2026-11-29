@@ -7,6 +7,7 @@ import plansData from "@/backend/plans.json";
 import { renderInline } from "@/lib/inline";
 import { FaqList } from "./shared/Faq";
 import BillingSwitch from "./pricing/BillingSwitch";
+import PlannedPhoto from "./shared/PlannedPhoto";
 
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
@@ -263,6 +264,13 @@ export default function PricingPage({ content }: { content?: unknown }) {
               {passItem ? planCard(passItem, "cloud-pass", false) : null}
               {plansSection.table ? dataTable(plansSection.table, false) : null}
               {plansSection.table ? checkedNote(plansSection.table) : null}
+              <PlannedPhoto
+                src="/images/pricing-studio-desk.png"
+                alt="A small studio desk with a screen and parcels being packed"
+                caption="A small studio desk with a screen and parcels being packed."
+                ratio="3 / 1"
+                className="plans-photo"
+              />
             </div>
           </section>
         ) : null}

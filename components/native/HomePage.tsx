@@ -5,6 +5,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import WatermarkTool, { type ToolSample, type WatermarkToolHandle } from "./WatermarkTool";
 import SampleTiles from "./SampleTiles";
+import PlannedPhoto from "./shared/PlannedPhoto";
 import siteConfig from "@/lib/site-config.json";
 import home from "@/content/home.json";
 import samplesManifest from "@/lib/samples.json";
@@ -221,6 +222,12 @@ export default function HomePage() {
                 ))}
               </div>
             </div>
+            <PlannedPhoto
+              src="/images/hero-reveal-bench.png"
+              alt="Hands sorting printed photographs over a light table in a dim room"
+              caption="Photographs on a light table — the bench where marks are found and taken out."
+              ratio="3 / 1"
+            />
           </div>
         </div>
 
@@ -247,7 +254,16 @@ export default function HomePage() {
                           </ol>
                         </div>
                       </div>
-                      <ProcessDiagram />
+                      <div className="media-col">
+                        <PlannedPhoto
+                          src="/images/section-date-stamp.png"
+                          alt="A compact camera and printed photographs on a desk"
+                          caption="A compact camera and printed photographs on a desk."
+                          ratio="3 / 2"
+                          sizes="(min-width: 1180px) 453px, calc(100vw - 48px)"
+                        />
+                        <ProcessDiagram />
+                      </div>
                     </div>
                   </div>
                 </section>
@@ -290,7 +306,16 @@ export default function HomePage() {
                           ))}
                         </div>
                       </div>
-                      <ProofPair />
+                      <div className="media-col">
+                        <PlannedPhoto
+                          src="/images/section-product-shots.png"
+                          alt="Product shots of handmade goods laid out on a wooden table"
+                          caption="Product shots of handmade goods laid out on a wooden table."
+                          ratio="4 / 5"
+                          sizes="(min-width: 1180px) 453px, calc(100vw - 48px)"
+                        />
+                        <ProofPair />
+                      </div>
                     </div>
                   </div>
                 </section>
@@ -305,7 +330,16 @@ export default function HomePage() {
                         <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
                         <Paragraphs text={sec.body} />
                       </div>
-                      <PrivacyFigure />
+                      <div className="media-col">
+                        <PlannedPhoto
+                          src="/images/section-privacy-laptop.png"
+                          alt="A person editing photos on a laptop at a home desk in daylight"
+                          caption="A person editing photos on a laptop at a home desk in daylight."
+                          ratio="4 / 3"
+                          sizes="(min-width: 1180px) 453px, calc(100vw - 48px)"
+                        />
+                        <PrivacyFigure />
+                      </div>
                     </div>
                   </div>
                 </section>
