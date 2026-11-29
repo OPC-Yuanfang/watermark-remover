@@ -6,6 +6,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import WatermarkTool, { type ToolSample, type WatermarkToolHandle } from "./WatermarkTool";
 import SampleTiles from "./SampleTiles";
 import PlannedPhoto from "./shared/PlannedPhoto";
+import { imageDerivatives } from "@/lib/images";
 import siteConfig from "@/lib/site-config.json";
 import home from "@/content/home.json";
 import samplesManifest from "@/lib/samples.json";
@@ -115,19 +116,34 @@ function ProcessDiagram() {
  * demo caption mark (top) and the same corner after the on-device fill
  * rebuilt it (bottom; scripts/make-after.cjs produced this file). */
 function ProofPair() {
+  const after = imageDerivatives("/images/made-clean-desk-corner.jpg");
   return (
     <figure className="proof-pair">
       <div className="proof-cells">
         <img
           src="/samples/sample-desk-corner.jpg"
           alt="Before: the sample photo of a woman packing orders, with a translucent caption mark across the top-left corner"
+          width={1600}
+          height={1068}
           loading="lazy"
         />
-        <img
-          src="/images/made-clean-desk-corner.jpg"
-          alt="After: the same top-left corner after the tool's fill rebuilt the pixels — the caption mark is gone"
-          loading="lazy"
-        />
+        <picture>
+          {(after?.sources ?? []).map((source) => (
+            <source
+              key={source.type}
+              type={source.type}
+              srcSet={source.srcSet}
+              sizes="(min-width: 1180px) 453px, calc(100vw - 48px)"
+            />
+          ))}
+          <img
+            src="/images/made-clean-desk-corner.jpg"
+            alt="After: the same top-left corner after the tool's fill rebuilt the pixels — the caption mark is gone"
+            width={1600}
+            height={1068}
+            loading="lazy"
+          />
+        </picture>
       </div>
       <figcaption>
         A demo caption mark added to this licensed sample photo (top), and the same corner after the tool on this page rebuilt those pixels (bottom).
