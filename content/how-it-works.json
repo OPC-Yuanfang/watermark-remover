@@ -1,0 +1,64 @@
+{
+  "title": "How Does Watermark Removal Work? Inpainting Explained",
+  "description": "How watermark removal works: inpainting rebuilds the marked pixels from the photo around them, what comes out cleanly, and where the work runs — in your browser.",
+  "h1": "How Does Watermark Removal Work?",
+  "heroText": "Watermark removal works by rebuilding the pixels under the mark from the photo around them — a technique called inpainting. You mark the watermark, and the fill replaces just those pixels, leaving the rest of the photo untouched.",
+  "ctas": [
+    {
+      "label": "Try it on a photo",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-it-works",
+      "title": "Why it works",
+      "body": "Logos, date stamps and text sit on top of a photo — they are a layer over the image, not part of it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there."
+    },
+    {
+      "id": "marking",
+      "title": "How marking works",
+      "body": "You don't select the watermark pixel by pixel. You brush a rough outline over it, and the tool rebuilds only the pixels inside that outline. A rough shape is fine — covering the mark completely is what matters. What to avoid is going wide: a brush much larger than the mark rebuilds more of the photo than the job needs, which asks the fill to invent more texture than the surroundings can supply. Brush just past the edges of the mark and let the surrounding photo do the work."
+    },
+    {
+      "id": "auto-mode",
+      "title": "Auto mode",
+      "body": "If you would rather not brush by hand, the tool can find likely marks — logos, stamps, overlaid text — and overlay them for you. You review what it found, adjust or remove any selection that isn't wanted, then run the fill. Auto mode is the quick route when the marks are obvious; hand-brushing stays the route for faint or oddly shaped ones the detector misses."
+    },
+    {
+      "id": "refinement",
+      "title": "Refining a patch",
+      "body": "Some fills come out slightly uneven or smudged, usually over detailed areas. That settles by a second or third pass: re-brush just the patch that looks off, not the whole image, and run the fill again. Each pass rebuilds only that small area, so it gets closer to the surrounding texture every time. Most uneven spots clear up within a pass or two."
+    },
+    {
+      "id": "limits",
+      "title": "What comes out cleanest",
+      "body": "Flat backgrounds come out cleanest — smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue. Busy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help — or the cloud restoration handles them with a stronger model."
+    },
+    {
+      "id": "where-it-runs",
+      "title": "Where the work runs",
+      "body": "The free run happens in your browser, on your own device. Nothing uploads — your photo never leaves it, which you can verify by watching the network requests. The trade is speed and ceiling: tougher marks on busy backgrounds get better results through the paid cloud restoration, which runs a stronger model on our servers. Everyday marks on ordinary photos are what the browser run is for."
+    },
+    {
+      "id": "export",
+      "title": "Compare and export",
+      "body": "When the fill is done, compare before and after on a slider to check the patch up close. Then pick PNG, JPG or WebP and download at the original resolution — no added watermark, no account needed. One thing worth stating plainly: only remove watermarks from photos you own or have rights to. If a purchase didn't go as expected, the terms are on the [refund policy page](/refund-policy/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the watermark need to be a specific size or type?",
+      "answer": "No. Any mark you can cover with the brush — a logo, a date stamp, overlaid text, a small object — can be filled, because inpainting works from the surrounding photo rather than from anything about the mark itself."
+    },
+    {
+      "question": "Will the result look different from the rest of the photo?",
+      "answer": "Not on typical photos. The fill is built from the texture around the mark, so tone and pattern carry through. On busy textures like grass or foliage a faint trace can remain, and a second pass over just that patch usually settles it."
+    },
+    {
+      "question": "Can I undo a fill I don't like?",
+      "answer": "Yes. Each fill only replaces the pixels you marked, so you can brush that patch again and run a new fill over it — the rest of the photo stays exactly as it was."
+    }
+  ]
+}

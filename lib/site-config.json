@@ -11,6 +11,10 @@
       "href": "/"
     },
     {
+      "label": "How it works",
+      "href": "/how-it-works/"
+    },
+    {
       "label": "Pricing",
       "href": "/pricing/"
     }
@@ -227,6 +231,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-11-28"
+    },
+    {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "role": "guide",
+      "title": "How Does Watermark Removal Work? Inpainting Explained",
+      "description": "How watermark removal works: inpainting rebuilds the marked pixels from the photo around them, what comes out cleanly, and where the work runs — in your browser.",
+      "index": true,
+      "navLabel": "How it works",
+      "lastModified": "2026-11-30",
+      "canonical": "/how-it-works/"
     }
   ],
   "navGroups": [],
@@ -1349,6 +1364,7 @@
   ],
   "footerNote": "An independent site run by its owner, not connected to any of the watermark-removal tools it is compared with. Remove marks only from images you have the rights to edit.",
   "contentUpdated": "2026-11-28",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1356,6 +1372,5 @@
       "google_sign_in",
       "payment_platform"
     ]
-  },
-  "attribution": false
+  }
 }
