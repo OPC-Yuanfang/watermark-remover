@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T12:20:55.402Z",
+  "assets": {
+    "/images/hero-reveal-bench.png": {
+      "path": "/images/hero-reveal-bench.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Multiple printed photographs, including portraits and landscapes, spread across a light table in a dimly lit room.",
+      "subjectTags": [
+        "photographs",
+        "prints",
+        "light-table",
+        "hands",
+        "sorting",
+        "dim-lighting"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T12:20:55.402Z",
+      "sourceEtag": "9b95473cd90dd272fe1b03c35bad5fd4"
+    },
+    "/images/pricing-studio-desk.png": {
+      "path": "/images/pricing-studio-desk.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A woman packing a cardboard parcel at a wooden desk beside a laptop, with a clipboard checklist, tape, and boxes in a small studio workspace.",
+      "subjectTags": [
+        "packing",
+        "parcel",
+        "laptop",
+        "desk",
+        "small business",
+        "shipping"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T08:03:48.090Z",
+      "sourceEtag": "1a6cb84f1630cf5eb92ab59776326068"
+    },
+    "/images/section-date-stamp.png": {
+      "path": "/images/section-date-stamp.png",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A brown and silver Fujifilm Instax Mini Evo instant camera lying on a blue leaf-patterned fabric with two small instant photos beside it.",
+      "subjectTags": [
+        "camera",
+        "instant-camera",
+        "fujifilm",
+        "instax",
+        "printed-photos",
+        "flat-lay"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T12:20:55.402Z",
+      "sourceEtag": "6f11dff7501e155db27c24e5497cc417"
+    },
+    "/images/section-privacy-laptop.png": {
+      "path": "/images/section-privacy-laptop.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A person seen from behind working at a home desk on a laptop showing photo editing software, with city prints taped to the wall above.",
+      "subjectTags": [
+        "laptop",
+        "photo-editing",
+        "desk",
+        "home-office",
+        "person",
+        "prints"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T12:20:55.402Z",
+      "sourceEtag": "3a3d66d1ee0bd0efcd119dff992d50c7"
+    },
+    "/images/section-product-shots.png": {
+      "path": "/images/section-product-shots.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Handmade wooden kitchen items, including ice cream scoops and wine glass holders, displayed on a market table with price labels.",
+      "subjectTags": [
+        "wooden-crafts",
+        "handmade",
+        "market-stall",
+        "product-display",
+        "kitchenware",
+        "price-tags"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 87,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T12:20:55.402Z",
+      "sourceEtag": "4a5195dce8d9b59a3e37f7fde756f692"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-28T12:20:55.402Z"
+  }
+}

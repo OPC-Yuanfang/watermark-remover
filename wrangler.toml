@@ -1,0 +1,82 @@
+name = "shipsite-site-prj-9540bf79-f7a-watermark-remov"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-9540bf79-f7a-watermark-remov.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "shipsite-site-prj-9540bf79-f7a-watermark-remov-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+# The site's own D1 database: sessions, entitlements, contact messages and
+# events (migrations/0001_init.sql). wrangler creates the database on the
+# first deploy (automatic provisioning) and writes its id back here; apply
+# the migrations afterwards with:
+#   npx wrangler d1 migrations apply DB --env preview --remote
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "watermark-remover-preview"
+database_id = "a756abed-067e-4fbd-82ec-49703de45f01"
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-9540bf79-f7a-watermark-remov.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[env.production]
+name = "shipsite-site-prj-9540bf79-f7a-watermark-remov"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+# The production database does not exist yet; sign-in, checkout, contact and
+# event storage already answer "storage_not_configured" gracefully without
+# env.DB (worker.mjs gates everything on hasDb(env)), which is the intended
+# free-first behavior while the site has no domain, Google sign-in or payment
+# platform. When sign-in and checkout open later: create the production
+# database first (npx wrangler d1 create watermark-remover-production),
+# re-add this binding INCLUDING its database_id, then apply migrations with
+#   npx wrangler d1 migrations apply DB --env production --remote
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-9540bf79-f7a-watermark-remov.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"

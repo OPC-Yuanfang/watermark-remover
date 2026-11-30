@@ -1,0 +1,175 @@
+{
+  "title": "Watermark Remover — Remove Watermarks from Photos Free Online",
+  "description": "Remove a watermark from your photo right in your browser. Free, no sign-up, nothing uploaded, and the export carries no added watermark.",
+  "h1": "Watermark Remover — remove watermarks from photos",
+  "heroText": "Clean logo watermarks, date stamps and text out of your photos right here. Nothing uploads, no sign-up, and the export adds no watermark.",
+  "ctas": [
+    {
+      "label": "Remove a watermark",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what paid plans add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, all of them on this page, and each one finishes in seconds on an ordinary laptop.",
+      "steps": [
+        {
+          "title": "Add your photo",
+          "body": "Drop in a JPG, PNG or WebP file up to 30 MB. Nothing uploads; the picture opens in your browser. If the photo is wider than the 4000px export cap, the tool offers a one-click continue at 4000px."
+        },
+        {
+          "title": "Mark the watermark",
+          "body": "Brush over the logo watermark, date stamp or text you want gone — or switch to Auto and let the tool find likely marks and overlay them for you. A rough outline is enough; add to it or erase from it until it covers the mark."
+        },
+        {
+          "title": "Export clean",
+          "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size — a photo wider than the 4000px export cap exports at 4000px. The export adds no watermark of its own, so the file is ready to publish as it is."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Getting a clean result",
+      "body": "The fill rebuilds the patch from the pixels around it, so how you brush decides how invisible the repair is.",
+      "items": [
+        {
+          "title": "Brush close",
+          "body": "Trace the mark tightly. A wide brush rebuilds more of the picture than the job needs, and extra rebuilt area is extra room for small errors."
+        },
+        {
+          "title": "Erase any slip",
+          "body": "Overshot the mark? Flip the brush to Erase and take the pink overlay back off the areas you want kept. Only what stays pink gets rebuilt."
+        },
+        {
+          "title": "Run a second pass",
+          "body": "If a texture still looks smudged, brush just that patch again. Each pass rebuilds the area, and uneven spots usually settle by the second or third."
+        },
+        {
+          "title": "Check it at full size",
+          "body": "Look at the repair at 100% before you export, not just the small preview. Details that hide when the photo is small show up once it is printed or posted."
+        }
+      ]
+    },
+    {
+      "id": "what-you-can-remove",
+      "title": "What you can remove",
+      "body": "The tool is built for the marks that end up on photos people actually publish, and it handles most of them right on the device you already own. Brush the mark, clean it, and compare the before and after at full size before you export.",
+      "items": [
+        {
+          "title": "Logo watermarks",
+          "body": "Semi-transparent or solid marks sitting over a product shot, a screenshot or a portrait. Flat marks over plain backgrounds come out cleanly; marks over busy textures are where the paid model earns its keep."
+        },
+        {
+          "title": "Date stamps",
+          "body": "The orange or white timestamp a camera prints into a corner. Because the stamp sits in a predictable spot, this is the quickest cleanup of all."
+        },
+        {
+          "title": "Text and captions",
+          "body": "Overlaid words, subtitles and small labels that a clean fill can take out without touching the subject."
+        },
+        {
+          "title": "Marks on licensed stock",
+          "body": "Preview watermarks on stock images you have licensed for use. Check your license allows edits — most do — and keep the license receipt with the cleaned file."
+        },
+        {
+          "title": "Screenshots and app captures",
+          "body": "Interface labels, trial-version overlays and viewer marks on captures of your own software or documents."
+        },
+        {
+          "title": "Tough backgrounds",
+          "body": "Grass, water, mesh and foliage leave faint traces after any automatic fill. When the on-device result still shows a ghost, the paid cloud model does the same job at full strength; the plans are on the pricing page."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your photo stays yours",
+      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nThe free tool keeps no count of your uses and asks for nothing in return.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "Answers to the things people check before their first cleanup."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is removing a watermark legal?",
+      "answer": "It is when the photo is yours or you have the rights to edit it. Removing a watermark from someone else's work can break the law: in the US, taking out copyright information carries penalties under 17 U.S.C. §1202. Use this tool on your own photos, licensed stock you may edit, or material you otherwise have image usage rights to. [17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html)"
+    },
+    {
+      "question": "What is AI inpainting?",
+      "answer": "It is the technique behind the cleanup: the tool looks at the pixels around the mark you brushed and rebuilds that patch so it fits the picture. Open-source image-repair models like IOPaint run this way in a browser, and the same idea powers the stronger cloud model on the paid plans. [IOPaint, an open-source image-repair project](https://github.com/Sanster/IOPaint)"
+    },
+    {
+      "question": "What do the paid plans add?",
+      "answer": "Cloud restorations: a stronger model that handles busy backgrounds and large images better than the on-device fill, plus batch processing and bigger exports. Pro starts at 50 cloud restorations a month, and a one-time pass covers a single batch without a subscription. Full prices and limits are on the pricing page."
+    },
+    {
+      "question": "How much does Watermark Remover cost?",
+      "answer": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account, no use count, and an export that adds no watermark. Paid plans begin at $7 a month (first month $3) for 50 cloud restorations; Studio is $19 a month for 150, and a Cloud Pass is $14 once for 80 restorations across 30 days. Yearly billing costs less per month. Every plan, limit and extra is spelled out on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Will the removal look natural?",
+      "answer": "Marks over plain or softly graded backgrounds come out seamless in the on-device pass. Marks over detailed textures — grass, water, fabric weave — can keep a faint ghost, because your device rebuilds from limited nearby pixels. That is what the paid cloud model is for: it rebuilds the same patch from far more of the picture, and most hard backgrounds come out with no visible trace."
+    },
+    {
+      "question": "Can I use cleaned photos commercially?",
+      "answer": "If you had the rights to edit the photo, the cleaned file is yours to use the way you used the original — on a store listing, in an ad or in print. The tool changes pixels; it does not create rights you did not have. The [terms page](/terms/) spells out what the tool may and may not be used for."
+    },
+    {
+      "question": "Does it work on phones and tablets?",
+      "answer": "Yes. Because the free tool runs in your browser on your device, it works on a recent phone or tablet as well as a desktop. Large files finish faster on a desktop, and the paid cloud model handles the heavy cases either way."
+    },
+    {
+      "question": "Who runs Watermark Remover?",
+      "answer": "The site is run by its owner and is not connected to any of the watermark-removal tools it is compared with. If something here does not work for you or you want a feature the tool does not have yet, the contact page takes messages directly."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Watermark Remover",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free browser-based watermark remover for photos. No sign-up, files stay on your device, exports carry no added watermark."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is removing a watermark legal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is when the photo is yours or you have the rights to edit it. In the US, removing copyright information from someone else's work carries penalties under 17 U.S.C. §1202."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AI inpainting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool rebuilds the pixels around the mark so the patch fits the picture. Open-source image-repair models run this way in a browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

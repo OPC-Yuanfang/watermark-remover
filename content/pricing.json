@@ -1,0 +1,296 @@
+{
+  "title": "Watermark Remover pricing — plans from $7 a month",
+  "description": "Start free in your browser. Plans from $7 a month add cloud restorations, batch cleanup and larger exports, plus a one-time 30-day pass.",
+  "h1": "Watermark Remover pricing",
+  "heroText": "Plans for people who clean photos for a living, and for the one batch that needs a stronger model. The free browser tool stays free with no account; the paid plans add cloud restorations on top of it.",
+  "ctas": [
+    {
+      "label": "Start free in the browser",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Prices in US dollars. Yearly billing costs less per month; switch on the toggle when you buy.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "The browser tool itself. No account, no count, nothing to buy — the paid plans add to it, they never replace it."
+        },
+        {
+          "title": "Pro",
+          "body": "Suits creators who clean photos every week and want a stronger model for busy backgrounds."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "The same Pro plan on one yearly bill. For anyone who would rather set it up once than pay month by month."
+        },
+        {
+          "title": "Studio",
+          "body": "For sellers who clean product shots daily and need bigger batches, larger exports and short video clips."
+        },
+        {
+          "title": "Studio yearly",
+          "body": "The daily-workflow plan for people who would rather not think about a monthly charge."
+        },
+        {
+          "title": "Cloud Pass",
+          "body": "80 cloud restorations across 30 days, sized for one big clearing job or a seasonal restock. Never renews."
+        }
+      ],
+      "table": {
+        "caption": "Plans at a glance",
+        "columns": [
+          "Plan",
+          "Price",
+          "Cloud restorations",
+          "Best for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "0 — runs on your device",
+              "A few personal photos"
+            ],
+            "status": "working",
+            "recordKey": "plan-free",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Pro",
+              "$7/mo, first month $3",
+              "50 / month",
+              "Creators who clean photos weekly"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$19/mo",
+              "150 / month",
+              "Sellers processing product shots daily"
+            ],
+            "status": "working",
+            "recordKey": "plan-studio",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Cloud Pass",
+              "$14 once",
+              "80 over 30 days",
+              "One batch, no subscription"
+            ],
+            "status": "working",
+            "recordKey": "plan-cloud-pass",
+            "observedAt": "2026-11-28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Every plan includes the free browser tool. These are the differences.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio",
+          "Cloud Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$7/mo (first month $3)",
+              "$19/mo",
+              "$14 once"
+            ],
+            "status": "working",
+            "recordKey": "cmp-price",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Yearly option",
+              "—",
+              "$6/mo, billed $72 yearly",
+              "$16.67/mo, billed $200 yearly",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "cmp-annual",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Cloud AI restorations",
+              "0",
+              "50 / month",
+              "150 / month",
+              "80 over 30 days"
+            ],
+            "status": "working",
+            "recordKey": "cmp-units",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Batch size",
+              "1",
+              "10",
+              "50",
+              "10"
+            ],
+            "status": "working",
+            "recordKey": "cmp-batch",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Max export size",
+              "4000px",
+              "Full resolution",
+              "8000px",
+              "Full resolution"
+            ],
+            "status": "working",
+            "recordKey": "cmp-resolution",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Video clips",
+              "—",
+              "—",
+              "Up to 30 seconds",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "cmp-video",
+            "observedAt": "2026-11-28"
+          },
+          {
+            "cells": [
+              "Renews",
+              "Never",
+              "Monthly or yearly",
+              "Monthly or yearly",
+              "Never"
+            ],
+            "status": "working",
+            "recordKey": "cmp-renewal",
+            "observedAt": "2026-11-28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "How payment, renewal and cancellation work."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does the $3 first month work?",
+      "answer": "New customers pay $3 for their first month of Pro instead of $7. From the second month the normal $7 monthly price applies. The offer applies once per customer, so cancelling and buying again brings back the regular price."
+    },
+    {
+      "question": "How do I cancel a subscription?",
+      "answer": "Cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+    },
+    {
+      "question": "What happens when I run out of cloud restorations?",
+      "answer": "Cloud restorations pause until your next billing month, or you move up to Studio for 150 a month. The free browser tool keeps working the whole time with no count, so small jobs never stop."
+    },
+    {
+      "question": "Do I have to subscribe for one batch of photos?",
+      "answer": "No. Cloud Pass is a one-time $14 purchase that gives you 80 cloud restorations for 30 days and does not renew. It suits a single clearing job or a seasonal restock better than a monthly plan."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Cloud Pass is a one-time purchase and never renews, so there is nothing to cancel. For subscriptions, cancellation takes effect at the end of the paid period and the full terms, including when a refund applies, are on the [refund policy page](/refund-policy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "OfferCatalog",
+        "name": "Watermark Remover pricing",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "7",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "72",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "19",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "200",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Cloud Pass",
+            "price": "14",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the $3 first month work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New customers pay $3 for their first month of Pro instead of $7. From the second month the normal $7 monthly price applies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel from your account page at any time, and your plan stays active until the end of the period you already paid for."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

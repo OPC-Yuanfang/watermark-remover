@@ -1,0 +1,49 @@
+{
+  "generatedBy": "scripts/make-samples.mjs",
+  "samples": [
+    {
+      "id": "logo",
+      "src": "/samples/sample-product-logo.jpg",
+      "width": 1600,
+      "height": 1066,
+      "titleKey": "sampleTitleLogo",
+      "altKey": "sampleAltLogo",
+      "labelKey": "sampleLabelLogo",
+      "credit": "Photo: Darcy Lawrey via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/assorted-brown-wooden-hand-tools-702597/"
+    },
+    {
+      "id": "stamp",
+      "src": "/samples/sample-camera-stamp.jpg",
+      "width": 975,
+      "height": 1300,
+      "titleKey": "sampleTitleStamp",
+      "altKey": "sampleAltStamp",
+      "labelKey": "sampleLabelStamp",
+      "credit": "Photo: Hatice Kesnik via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/vintage-camera-with-printed-photos-on-floral-background-32784382/"
+    },
+    {
+      "id": "caption",
+      "src": "/samples/sample-photos-caption.jpg",
+      "width": 1600,
+      "height": 1066,
+      "titleKey": "sampleTitleCaption",
+      "altKey": "sampleAltCaption",
+      "labelKey": "sampleLabelCaption",
+      "credit": "Photo: Samer Daboul via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-printed-photos-1226721/"
+    },
+    {
+      "id": "corner",
+      "src": "/samples/sample-desk-corner.jpg",
+      "width": 1600,
+      "height": 1068,
+      "titleKey": "sampleTitleCorner",
+      "altKey": "sampleAltCorner",
+      "labelKey": "sampleLabelCorner",
+      "credit": "Photo: Kampus Production via Pexels (Pexels license). Demo mark added by this site.",
+      "sourceUrl": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/"
+    }
+  ]
+}
