@@ -1,0 +1,94 @@
+{
+  "title": "How to Remove a Watermark from a Photo (Free, In-Browser)",
+  "description": "Follow a step-by-step guide to removing a watermark from a photo in your browser: brush the mark, run the fill, compare, and export — no upload, no sign-up.",
+  "h1": "How to Remove a Watermark from a Photo",
+  "heroText": "The short answer: add your photo to the free browser tool, brush over the mark, run the fill, and export. Nothing uploads, and there's no sign-up. The steps below walk through each part of that, with what to do when a patch doesn't come out clean on the first pass.",
+  "ctas": [
+    {
+      "label": "Open the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "steps",
+      "title": "The steps, in order",
+      "body": "The whole job is four moves, and it matches the tool as you'll find it on the home page. Nothing here needs an account, a download or a paid plan.",
+      "items": [
+        {
+          "title": "1. Add your photo",
+          "body": "Drop in a JPG, PNG or WebP up to 30 MB. The photo opens straight in the editor in your browser — it never uploads to a server, so nothing about it leaves your device."
+        },
+        {
+          "title": "2. Brush over the mark",
+          "body": "Paint a rough outline that sits just past the edges of the watermark. You don't need to trace it precisely — covering the mark completely is what matters. Going much wider than the mark makes the fill rebuild more photo than it needs to, which is where smudges start."
+        },
+        {
+          "title": "3. Run the fill",
+          "body": "Run the fill and the tool rebuilds the marked pixels from the texture around them — the sky gradient continues, the surface pattern carries through, and the mark is gone. This is called inpainting; there's a fuller explanation on the [how it works page](/how-it-works/)."
+        },
+        {
+          "title": "4. Compare, then export",
+          "body": "Check the patch on the before/after slider, zooming in close on the area you brushed. When it looks right, export as PNG, JPG or WebP at the original size, capped at 4000px. The export carries no added watermark."
+        }
+      ]
+    },
+    {
+      "id": "auto-mode",
+      "title": "The faster route: auto mode",
+      "body": "If your photo has obvious marks — a corner logo, a date stamp, overlaid text — you can skip the brush. Auto mode scans the photo for likely marks and selects them for you. Review what it found, drop or adjust any selection you don't want, then run the fill as in step 3. Hand-brushing stays the better route for faint, faded or oddly shaped marks the detector passes over."
+    },
+    {
+      "id": "clean-results",
+      "title": "Tips for a clean result",
+      "body": "Most removals come out clean the first time when the brush is tight and the background is calm. Three habits cover the rest.",
+      "items": [
+        {
+          "title": "Brush just past the edges",
+          "body": "The tightest outline that fully covers the mark gives the fill the most surrounding photo to work from. A brush twice the size of the mark asks the tool to invent texture that isn't there."
+        },
+        {
+          "title": "Re-brush only the uneven patch",
+          "body": "If a fill comes out slightly smudged — usually over detailed areas — don't redo the whole image. Brush just that patch and run the fill again. Each pass rebuilds only the small area, so it settles into the surrounding texture within a pass or two."
+        },
+        {
+          "title": "Work with the background you have",
+          "body": "Flat backgrounds — walls, skies, studio backdrops, plain product surfaces — come out cleanest, because the pattern is easy to continue. Busy textures like grass, foliage and water are harder; a tighter brush and a refining pass help there."
+        }
+      ]
+    },
+    {
+      "id": "which-marks",
+      "title": "Which marks come out well",
+      "body": "Logos, date stamps and overlaid text on simple backgrounds are what the browser tool handles best — small marks with calm surroundings give the fill an easy job. A large mark stretched across a busy texture is the hardest case: the fill has more to invent and less reliable pattern to draw on, so expect to spend a pass or two refining, or know that it's the kind of case the paid cloud restoration exists for. If you want to understand what the fill can and can't rebuild before you try, the [how it works page](/how-it-works/) covers the method and its limits."
+    },
+    {
+      "id": "rights",
+      "title": "One thing to be straight about",
+      "body": "Only remove marks from photos you own or have the rights to edit. Your own shots with a date stamp, product photos of your own stock, images you've licensed and can clean up — those are the use this tool is built for. Stripping someone else's watermark to use their work isn't."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the tool actually free?",
+      "answer": "Yes — the browser tool on the home page is free to use with no sign-up, no points and no daily limit, and exports carry no added watermark. The paid tier is separate: a subscription and per-photo packs for cloud restoration of harder cases."
+    },
+    {
+      "question": "Does my photo get uploaded anywhere?",
+      "answer": "No. The free run happens entirely in your browser, on your own device — the photo never leaves it, which you can verify by watching the network requests while it works. Only the optional paid cloud restoration sends a photo to a server."
+    },
+    {
+      "question": "Will the export keep my photo's original resolution?",
+      "answer": "Yes. Exports come out at the size the photo went in at, up to a 4000px cap — photos larger than that come out at 4000px on the long side."
+    },
+    {
+      "question": "What file types and sizes does it accept?",
+      "answer": "JPG, PNG and WebP files up to 30 MB. Exports can be PNG, JPG or WebP, so you don't have to keep the format you started with."
+    },
+    {
+      "question": "What if a fill comes out worse than I expected?",
+      "answer": "Re-brush just the patch that looks off and run the fill again — most uneven spots clear within a pass or two. If a purchase of the paid cloud restoration didn't go as you expected, the terms for that are on the [refund policy page](/refund-policy/)."
+    }
+  ]
+}

@@ -15,6 +15,10 @@
       "href": "/how-it-works/"
     },
     {
+      "label": "How to remove watermarks",
+      "href": "/how-to-remove-watermark-from-photo/"
+    },
+    {
       "label": "Pricing",
       "href": "/pricing/"
     }
@@ -242,6 +246,17 @@
       "navLabel": "How it works",
       "lastModified": "2026-11-30",
       "canonical": "/how-it-works/"
+    },
+    {
+      "path": "/how-to-remove-watermark-from-photo/",
+      "contentKey": "how-to-remove-watermark-from-photo",
+      "role": "guide",
+      "title": "How to Remove a Watermark from a Photo (Free, In-Browser)",
+      "description": "Follow a step-by-step guide to removing a watermark from a photo in your browser: brush the mark, run the fill, compare, and export — no upload, no sign-up.",
+      "index": true,
+      "navLabel": "How to remove watermarks",
+      "lastModified": "2026-12-01",
+      "canonical": "/how-to-remove-watermark-from-photo/"
     }
   ],
   "navGroups": [],
@@ -1338,6 +1353,10 @@
     {
       "title": "Help",
       "links": [
+        {
+          "label": "How to remove watermarks",
+          "href": "/how-to-remove-watermark-from-photo/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"
