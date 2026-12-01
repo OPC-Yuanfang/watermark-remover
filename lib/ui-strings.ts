@@ -138,6 +138,7 @@ const primary = {
   planIncBatchAny: "Up to {n} photos per batch",
   planIncBatchPass: "Batches of up to {n} photos",
   planIncCloudYear: "{n} cloud restorations every month, one bill a year",
+  planIncCloudYearStudio: "{n} cloud restorations a month, three times Pro's allowance, billed yearly",
   planIncExportFullYear: "Full-resolution exports, no size cap",
   planIncExportCapYear: "Exports up to {px}px",
   planIncVideoAny: "Video cleanup on clips up to {s} seconds",
