@@ -40,62 +40,7 @@
           "title": "Cloud Pass",
           "body": "80 cloud restorations across 30 days, sized for one big clearing job or a seasonal restock. Never renews."
         }
-      ],
-      "table": {
-        "caption": "Plans at a glance",
-        "columns": [
-          "Plan",
-          "Price",
-          "Cloud restorations",
-          "Best for"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Free",
-              "$0",
-              "0 — runs on your device",
-              "A few personal photos"
-            ],
-            "status": "working",
-            "recordKey": "plan-free",
-            "observedAt": "2026-11-28"
-          },
-          {
-            "cells": [
-              "Pro",
-              "$7/mo, first month $3",
-              "50 / month",
-              "Creators who clean photos weekly"
-            ],
-            "status": "working",
-            "recordKey": "plan-pro",
-            "observedAt": "2026-11-28"
-          },
-          {
-            "cells": [
-              "Studio",
-              "$19/mo",
-              "150 / month",
-              "Sellers processing product shots daily"
-            ],
-            "status": "working",
-            "recordKey": "plan-studio",
-            "observedAt": "2026-11-28"
-          },
-          {
-            "cells": [
-              "Cloud Pass",
-              "$14 once",
-              "80 over 30 days",
-              "One batch, no subscription"
-            ],
-            "status": "working",
-            "recordKey": "plan-cloud-pass",
-            "observedAt": "2026-11-28"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "comparison",
@@ -210,7 +155,7 @@
     },
     {
       "question": "How do I cancel a subscription?",
-      "answer": "Cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+      "answer": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
     },
     {
       "question": "What happens when I run out of cloud restorations?",
@@ -286,7 +231,7 @@
             "name": "How do I cancel a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cancel from your account page at any time, and your plan stays active until the end of the period you already paid for."
+              "text": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
             }
           }
         ]
