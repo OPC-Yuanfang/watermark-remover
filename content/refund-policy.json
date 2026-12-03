@@ -3,13 +3,6 @@
   "description": "How to cancel a Watermark Remover plan and when a payment can be refunded, covering monthly and yearly subscriptions and the 30-day Cloud Pass.",
   "h1": "Refund & Cancellation Policy",
   "heroText": "",
-  "ctas": [
-    {
-      "label": "Manage my plan",
-      "href": "/account/",
-      "primary": true
-    }
-  ],
   "sections": [
     {
       "id": "cancelling",

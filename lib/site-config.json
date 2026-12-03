@@ -65,8 +65,8 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Watermark Remover pricing — plans from $7 a month",
-      "description": "Start free in your browser. Plans from $7 a month add cloud restorations, batch cleanup and larger exports, plus a one-time 30-day pass.",
+      "title": "Watermark Remover pricing — paid plans coming soon",
+      "description": "Start free in your browser — no account, nothing uploaded. Paid plans that add cloud restorations, batch cleanup and larger exports are coming soon.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -199,39 +199,6 @@
         "follow_contextual_cta"
       ],
       "copyContractRef": "copy:24b4638ed481120584b74425f58a5cbaeb67b26f2249afc980e0f61a180b64ac",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-11-28"
-    },
-    {
-      "path": "/account/",
-      "contentKey": "account",
-      "title": "Account & Billing — Watermark Remover",
-      "description": "Sign in to see your plan, your remaining cloud images for the month, your invoices, and where to cancel or switch billing period.",
-      "index": false,
-      "canonical": "/account/",
-      "navLabel": "Account",
-      "role": "detail",
-      "routeArchetype": "account",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/account/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "bae5132ec94356dacb9a8d25a9b2621df544071176c091e8397fe5a9dcbfa74e",
-      "requiredStates": [
-        "unauthenticated_redirect",
-        "loading",
-        "ready",
-        "error",
-        "session_expired"
-      ],
-      "requiredActions": [
-        "load_session_identity",
-        "navigate_account_sections",
-        "logout"
-      ],
-      "copyContractRef": "copy:550a6184c8ac5dc0b82efe9e26ca9eb61fb45486548318d2b01ed38eeabeb789",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-11-28"
@@ -678,57 +645,6 @@
         ]
       }
     },
-    "/account/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "hero",
-                    "emphasis": "lead"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "actions",
-                    "variant": "Sign in as the primary action, See plans as a quiet link"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "dataGrid",
-            "variant": "signed-in facts as labelled rows: plan, cloud images used of",
-            "source": "what-you-see"
-          },
-          {
-            "type": "prose",
-            "source": "plan-states"
-          },
-          {
-            "type": "prose",
-            "source": "manage"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/privacy/": {
       "root": {
         "type": "shell",
@@ -953,7 +869,7 @@
               "do": "click",
               "target": "[data-canvas]",
               "nth": [
-                10
+                0
               ]
             },
             {
@@ -1343,10 +1259,6 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
-        },
-        {
-          "label": "Account & billing",
-          "href": "/account/"
         }
       ]
     },

@@ -10,7 +10,7 @@ import {
   type ReactNode,
 } from "react";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
-import { trackEvent } from "@/lib/analytics";
+import { trackEvent, type EventProps } from "@/lib/analytics";
 import { inpaintRegion } from "./local-remover/inpaint";
 import { detectMarks, regionTexture } from "./local-remover/detect";
 import { appendPngMetadata } from "./local-remover/png-text";
@@ -114,6 +114,52 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
     const photoNameRef = useRef("");
     const rafRef = useRef(0);
     const exportTokenRef = useRef(0);
+
+    // tool_job bookkeeping (the owner's data view): one job per removal run.
+    // A job arms when it ends — ok, or failed with a short reason code — and
+    // reports once, at the visitor's first action afterwards: download,
+    // adjust, retry, another photo, or leave (pagehide). Codes only: never a
+    // file name, never anything the visitor gave.
+    const jobStartRef = useRef(0);
+    const jobRef = useRef<{
+      armed: boolean;
+      outcome: "ok" | "failed";
+      reason: string;
+      ms: number;
+      fmt?: string;
+      kbps?: number;
+    }>({ armed: false, outcome: "ok", reason: "inpaint", ms: 0 });
+
+    const armJob = useCallback((outcome: "ok" | "failed", reason: string) => {
+      jobRef.current = {
+        armed: true,
+        outcome,
+        reason,
+        ms: Math.round(performance.now() - (jobStartRef.current || performance.now())),
+      };
+    }, []);
+
+    const flushJob = useCallback((next: "download" | "adjust" | "retry" | "another" | "leave") => {
+      const job = jobRef.current;
+      if (!job.armed) return;
+      jobRef.current = { ...job, armed: false };
+      const props: EventProps = {
+        outcome: job.outcome,
+        reason: job.reason,
+        ms: job.ms,
+        lane: "local",
+        next,
+      };
+      if (job.fmt) props.fmt = job.fmt;
+      if (typeof job.kbps === "number") props.kbps = job.kbps;
+      trackEvent("tool_job", props);
+    }, []);
+
+    useEffect(() => {
+      const onHide = () => flushJob("leave");
+      window.addEventListener("pagehide", onHide);
+      return () => window.removeEventListener("pagehide", onHide);
+    }, [flushJob]);
 
     const stages = [t.stageRead, t.stageMask, t.stageRebuild, t.stageFinish];
 
@@ -333,12 +379,14 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
             setDownloadUrl(null);
             setNote({ text: t.photoLoaded, tone: "ok" });
             setMode("editing");
+            flushJob("another");
             trackEvent("task_start");
             computeDisplayDims();
             resolve();
           };
           img.onerror = () => {
             URL.revokeObjectURL(url);
+            trackEvent("task_error", { reason: "decode" });
             setNote({ text: t.errorNotImage, tone: "error" });
             setMode("error");
             resolve();
@@ -361,6 +409,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
             await loadFile(new File([blob], name, { type: blob.type || "image/jpeg" }));
             cardRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
           } catch {
+            trackEvent("task_error", { reason: "sample" });
             setNote({ text: t.loadFailed, tone: "error" });
           }
         })();
@@ -548,6 +597,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
       const baseCtx = baseCtxRef.current;
       const mask = maskRef.current;
       if (!base || !baseCtx || !mask) return;
+      jobStartRef.current = performance.now();
       cancelRef.current = false;
       setNote(null);
       setStageIndex(0);
@@ -658,6 +708,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
         setProgress(100);
         setResultDone();
       } catch {
+        trackEvent("task_error", { reason: "process" });
+        armJob("failed", "process");
         setNote({ text: t.toolFailed, tone: "error" });
         setMode("editing");
       }
@@ -683,6 +735,10 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
         });
         out = new Blob([new Uint8Array(stamped)], { type: "image/png" });
       }
+      // What the download will be, while the job that produced it is still
+      // waiting for its next action.
+      jobRef.current.fmt = fmt;
+      jobRef.current.kbps = Math.max(1, Math.round(out.size / 1024));
       const url = URL.createObjectURL(out);
       return url;
     };
@@ -705,11 +761,12 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
 
     const [resultInfo, setResultInfo] = useState<{ w: number; h: number } | null>(null);
 
-    const setResultDone = () => {
+    const setResultDone = (reason: "inpaint" | "auto_none" = "inpaint") => {
       const base = baseRef.current;
       setResultInfo(base ? { w: base.width, h: base.height } : null);
       setRevealPos(55);
       setMode("success");
+      armJob("ok", reason);
       trackEvent("task_complete");
       setDownloadFormat("png");
       rebuildDownload("png");
@@ -717,6 +774,8 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
 
     const handlePrimary = () => {
       if (modeRef.current === "working" || autoBusy) return;
+      jobStartRef.current = performance.now();
+      flushJob("retry");
       const base = baseRef.current;
       if (!base) {
         setNote({ text: t.errorNoPhoto, tone: "error" });
@@ -736,7 +795,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
               // instead of a dead end.
               redrawDisplay();
               setNote({ text: t.autoNoneResult, tone: "warn" });
-              setResultDone();
+              setResultDone("auto_none");
               return;
             }
           } finally {
@@ -751,6 +810,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
 
     const startSecondPass = () => {
       if (!baseRef.current) return;
+      flushJob("adjust");
       strokesRef.current = [];
       secondPassFlag(true);
       rebuildMask();
@@ -767,6 +827,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
     };
 
     const startOver = () => {
+      flushJob("another");
       if (downloadUrlRef.current) {
         URL.revokeObjectURL(downloadUrlRef.current);
         downloadUrlRef.current = null;
@@ -1106,7 +1167,10 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
                   href={downloadUrl ?? "#"}
                   download={downloadName}
                   onClick={() => {
-                    if (downloadUrl) trackEvent("export", { format: downloadFormat });
+                    if (downloadUrl) {
+                      flushJob("download");
+                      trackEvent("export", { format: downloadFormat });
+                    }
                   }}
                 >
                   {downloadUrl ? t.download : t.downloadPreparing}

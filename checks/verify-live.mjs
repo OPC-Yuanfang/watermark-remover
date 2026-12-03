@@ -32,7 +32,7 @@ const fxDir = process.env.SHIPSITE_FIXTURES
   : "";
 const photoFile = fxDir && FIXTURES["photo-water-lilies"] ? path.join(process.cwd(), fxDir, FIXTURES["photo-water-lilies"].file) : "";
 
-const PAGES = ["/", "/pricing/", "/privacy/", "/terms/", "/refund-policy/", "/contact/", "/account/"];
+const PAGES = ["/", "/pricing/", "/privacy/", "/terms/", "/refund-policy/", "/contact/"];
 const baseOrigin = new URL(BASE).origin;
 
 function pngOrJpeg(buf) {

@@ -14,10 +14,29 @@ const ROOT = process.cwd();
 const OUT_DIR = join("public", "samples");
 const MANIFEST_PATH = join("lib", "samples.json");
 
+// The site's photo pool: every base photograph this build keeps. The four
+// visible demo photos are drawn from this pool; the spare pool photos
+// (public/images/pool/, openly licensed and credited in
+// public/images/pool/credits.json) stay ready for future samples, section
+// art and demo marks without widening the first screen.
+const PHOTO_POOL = {
+  productShots: "public/images/section-product-shots.png",
+  dateStamp: "public/images/section-date-stamp.png",
+  benchReveal: "public/images/hero-reveal-bench.png",
+  studioDesk: "public/images/pricing-studio-desk.png",
+  privacyLaptop: "public/images/section-privacy-laptop.png",
+  poolCoffeeTable: "public/images/pool/pool-coffee-table.jpg",
+  poolCraftJewelry: "public/images/pool/pool-craft-jewelry.jpg",
+  poolDogPortrait: "public/images/pool/pool-dog-portrait.jpg",
+  poolLivingRoom: "public/images/pool/pool-living-room.jpg",
+  poolMarketStall: "public/images/pool/pool-market-stall.jpg",
+  poolMountainLake: "public/images/pool/pool-mountain-lake.jpg",
+};
+
 const SAMPLES = [
   {
     id: "logo",
-    base: "public/images/section-product-shots.png",
+    base: PHOTO_POOL.productShots,
     out: "sample-product-logo.jpg",
     width: 1600,
     title: "sampleTitleLogo",
@@ -29,7 +48,7 @@ const SAMPLES = [
   },
   {
     id: "stamp",
-    base: "public/images/section-date-stamp.png",
+    base: PHOTO_POOL.dateStamp,
     out: "sample-camera-stamp.jpg",
     width: 975,
     title: "sampleTitleStamp",
@@ -41,7 +60,7 @@ const SAMPLES = [
   },
   {
     id: "caption",
-    base: "public/images/hero-reveal-bench.png",
+    base: PHOTO_POOL.benchReveal,
     out: "sample-photos-caption.jpg",
     width: 1600,
     title: "sampleTitleCaption",
@@ -53,7 +72,7 @@ const SAMPLES = [
   },
   {
     id: "corner",
-    base: "public/images/pricing-studio-desk.png",
+    base: PHOTO_POOL.studioDesk,
     out: "sample-desk-corner.jpg",
     width: 1600,
     title: "sampleTitleCorner",
