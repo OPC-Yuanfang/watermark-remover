@@ -63,6 +63,10 @@
     {
       "question": "Does it cost anything?",
       "answer": "The fill in your browser is free and needs no account. The only paid option is the optional cloud restoration for tough marks on busy backgrounds, and you choose it after seeing your free result."
+    },
+    {
+      "question": "Why not just blur or crop the watermark out?",
+      "answer": "Cropping only works when the mark sits at the very edge, and it throws away part of the photo. Blurring leaves an obvious smudge where the mark was. The fill does neither: it rebuilds the marked pixels from the texture around them, so the photo keeps its full size and the patched area blends with the rest of the picture."
     }
   ]
 }

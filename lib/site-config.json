@@ -211,7 +211,7 @@
       "description": "How watermark removal works: inpainting rebuilds the marked pixels from the photo around them, what comes out cleanly, and where the work runs — in your browser.",
       "index": true,
       "navLabel": "How it works",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-03",
       "canonical": "/how-it-works/"
     },
     {
