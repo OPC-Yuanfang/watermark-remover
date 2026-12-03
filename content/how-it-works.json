@@ -14,7 +14,7 @@
     {
       "id": "why-it-works",
       "title": "Why it works",
-      "body": "Logos, date stamps and text sit on top of a photo — they are a layer over the image, not part of it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there."
+      "body": "Logos, date stamps and text sit on top of a photo — they are a layer over the image, not part of it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there. Want the steps instead of the theory? The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) takes you from marking to download, one step at a time."
     },
     {
       "id": "marking",
@@ -59,6 +59,10 @@
     {
       "question": "Can I undo a fill I don't like?",
       "answer": "Yes. Each fill only replaces the pixels you marked, so you can brush that patch again and run a new fill over it — the rest of the photo stays exactly as it was."
+    },
+    {
+      "question": "Does it cost anything?",
+      "answer": "The fill in your browser is free and needs no account. The only paid option is the optional cloud restoration for tough marks on busy backgrounds, and you choose it after seeing your free result."
     }
   ]
 }
