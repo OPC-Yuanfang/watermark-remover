@@ -65,14 +65,14 @@ not_found_handling = "404-page"
 [env.production.observability]
 enabled = true
 
-# The production database does not exist yet; sign-in, checkout, contact and
-# event storage already answer "storage_not_configured" gracefully without
-# env.DB (worker.mjs gates everything on hasDb(env)), which is the intended
-# free-first behavior while the site has no domain, Google sign-in or payment
-# platform. When sign-in and checkout open later: create the production
-# database first (npx wrangler d1 create watermark-remover-production),
-# re-add this binding INCLUDING its database_id, then apply migrations with
+# The site's own D1 database (production copy): sessions, entitlements,
+# contact messages and events. It exists so checkout, quota and entitlement
+# enforcement work the moment the owner connects payments. Apply migrations:
 #   npx wrangler d1 migrations apply DB --env production --remote
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "watermark-remover-production"
+database_id = "b3faecba-0a5e-417e-9625-d44d191fb46d"
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"

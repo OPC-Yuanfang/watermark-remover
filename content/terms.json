@@ -12,7 +12,7 @@
   ],
   "sections": [
     {
-      "body": "This service is run by its owner and is not connected to any of the watermark-removal tools it is compared with. It offers two ways to remove a watermark from a picture: a free path that works on your own device in your browser, and paid cloud images handled by a stronger cloud model. The browser path works on still images; short video clips are a Studio-plan feature.",
+      "body": "This service is run by its owner and is not connected to any of the watermark-removal tools it is compared with. It offers two ways to remove a watermark from a picture: a free path that works on your own device in your browser, and paid cloud images handled by a stronger cloud model. The browser path works on still images.",
       "id": "what-this-is",
       "title": "What this service is"
     },
