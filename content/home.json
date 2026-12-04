@@ -51,6 +51,25 @@
       ]
     },
     {
+      "id": "what-you-can-remove",
+      "title": "What you can remove",
+      "body": "Brush the mark, clean it, and compare the before and after at full size before you export.",
+      "items": [
+        {
+          "title": "Logo watermarks",
+          "body": "Semi-transparent or solid marks over a product shot, a screenshot or a portrait — the everyday cleanup the on-device fill handles best."
+        },
+        {
+          "title": "Date stamps",
+          "body": "The timestamp a camera prints into a corner; this is the quickest cleanup of all."
+        },
+        {
+          "title": "Text and captions",
+          "body": "Overlaid words, subtitles and trial overlays on screenshots — text a clean fill can take out without touching the subject."
+        }
+      ]
+    },
+    {
       "id": "privacy",
       "title": "Your photo stays yours",
       "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create — the tool keeps no count of your uses, either. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
