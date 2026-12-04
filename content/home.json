@@ -45,39 +45,8 @@
           "body": "Trace the mark tightly. A wide brush rebuilds more of the picture than the job needs, and extra rebuilt area is extra room for small errors."
         },
         {
-          "title": "Work zoomed in",
-          "body": "Zoom to the corner or edge where the stamp sits and clean it there. Small patches rebuild sharper than large ones."
-        },
-        {
           "title": "Run a second pass",
           "body": "If a texture still looks smudged, brush just that patch again. Each pass rebuilds the area, and uneven spots usually settle by the second or third."
-        },
-        {
-          "title": "Check it at full size",
-          "body": "Look at the repair at 100% before you export, not just the small preview. Details that hide when the photo is small show up once it is printed or posted."
-        }
-      ]
-    },
-    {
-      "id": "what-you-can-remove",
-      "title": "What you can remove",
-      "body": "The tool is built for the marks that end up on photos people actually publish, and it handles most of them right on the device you already own. Brush the mark, clean it, and compare the before and after at full size before you export.",
-      "items": [
-        {
-          "title": "Logo watermarks",
-          "body": "Semi-transparent or solid marks sitting over a product shot, a screenshot or a portrait — the everyday cleanup the on-device fill handles best."
-        },
-        {
-          "title": "Date stamps",
-          "body": "The orange or white timestamp a camera prints into a corner. Because the stamp sits in a predictable spot, this is the quickest cleanup of all."
-        },
-        {
-          "title": "Text and captions",
-          "body": "Overlaid words, subtitles, interface labels and trial overlays on screenshots and app captures — text a clean fill can take out without touching the subject."
-        },
-        {
-          "title": "Tough backgrounds",
-          "body": "Grass, water, mesh and foliage leave faint traces after any automatic fill. When the on-device result still shows a ghost, the paid cloud model does the same job at full strength; the plans are on the pricing page."
         }
       ]
     },
