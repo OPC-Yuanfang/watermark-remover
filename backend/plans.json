@@ -39,7 +39,7 @@
       "cloud_images_per_month": 150,
       "batch_size": 50,
       "max_export_px": 8000,
-      "video_seconds_max": 30,
+      "video_seconds_max": 0,
       "renews": "monthly"
     },
     "studio-annual": {
@@ -49,7 +49,7 @@
       "cloud_images_per_month": 150,
       "batch_size": 50,
       "max_export_px": 8000,
-      "video_seconds_max": 30,
+      "video_seconds_max": 0,
       "renews": "yearly"
     },
     "cloud-pass": {

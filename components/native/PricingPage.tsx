@@ -50,12 +50,10 @@ function includedList(tierId: string): ReactNode[] {
     lines.push(formatMessage(strings.planIncCloudMonth, { n: tier.cloud_images_per_month! }));
     lines.push(formatMessage(strings.planIncBatch, { n: tier.batch_size! }));
     lines.push(formatMessage(strings.planIncExportCap, { px: String(tier.max_export_px) }));
-    lines.push(formatMessage(strings.planIncVideo, { s: tier.video_seconds_max! }));
   } else if (tierId === "studio-annual") {
     lines.push(formatMessage(strings.planIncCloudYearStudio, { n: tier.cloud_images_per_month! }));
     lines.push(formatMessage(strings.planIncBatchAny, { n: tier.batch_size! }));
     lines.push(formatMessage(strings.planIncExportCapYear, { px: String(tier.max_export_px) }));
-    lines.push(formatMessage(strings.planIncVideoAny, { s: tier.video_seconds_max! }));
   } else if (tierId === "cloud-pass") {
     lines.push(formatMessage(strings.planIncCloudTotal, { n: tier.cloud_images_total! }));
     lines.push(formatMessage(strings.planIncPassDays, { n: tier.valid_days! }));

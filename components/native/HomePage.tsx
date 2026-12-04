@@ -82,7 +82,7 @@ function ProofPair() {
       <div className="proof-cells">
         <img
           src="/samples/sample-desk-corner.jpg"
-          alt="Before: the sample photo of a woman packing orders, with a translucent caption mark across the top-left corner"
+          alt="Before: the sample living-room photo, with a small translucent corner mark in the top-left corner"
           width={1600}
           height={1068}
           loading="lazy"

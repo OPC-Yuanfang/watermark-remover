@@ -43,8 +43,8 @@ async function main() {
   const size = Math.round(w / 30);
   const x0 = Math.round(w * 0.035) - Math.round(size * 0.4);
   const y0 = Math.round(size * 2.2 - size * 0.95);
-  const textWidth = Math.round(17 * size * 0.62 + 16 * size * 0.1);
-  const x1 = x0 + textWidth + Math.round(size * 0.8);
+  const textWidth = Math.round(17 * size * 0.72 + 16 * size * 0.1);
+  const x1 = x0 + textWidth + Math.round(size * 1.4);
   const y1 = Math.round(size * 2.2 + size * 0.35);
   const mask = new Uint8Array(w * h);
   let masked = 0;
