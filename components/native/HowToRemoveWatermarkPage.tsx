@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 
+import { imageDerivatives } from "@/lib/images";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import siteConfig from "@/lib/site-config.json";
@@ -24,6 +25,21 @@ type GuideContent = {
   sections?: GuideSection[];
   faq?: { question: string; answer: string }[];
 };
+
+function GuideFigure() {
+  const alt =
+    "Before and after: a desk photo with a corner watermark mark, and the same photo after the brush-and-fill removal";
+  const src = "/images/guide-before-after.jpg";
+  const derived = imageDerivatives(src);
+  return (
+    <picture>
+      {(derived?.sources ?? []).map((source) => (
+        <source key={source.type} type={source.type} srcSet={source.srcSet} />
+      ))}
+      <img src={src} width={720} height={574} alt={alt} loading="lazy" />
+    </picture>
+  );
+}
 
 export default function HowToRemoveWatermarkPage({ content }: { content?: unknown }) {
   const c = (content ?? contentJson) as GuideContent;
@@ -79,6 +95,12 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
                 </section>
               ))}
             </article>
+            <figure className="guide-figure">
+              <GuideFigure />
+              <figcaption>
+                A worked example from the tool: the mark above (before), and the same photo after the fill (after). Photo: Kampus Production via Pexels (Pexels license). Demo mark added by this site.
+              </figcaption>
+            </figure>
             <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
           </div>
         </section>

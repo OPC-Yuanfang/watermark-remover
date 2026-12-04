@@ -17,6 +17,29 @@
       "body": "Logos, date stamps and text sit on top of a photo — they are a layer over the image, not part of it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there. Want the steps instead of the theory? The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) takes you from marking to download, one step at a time."
     },
     {
+      "id": "steps",
+      "title": "The method, step by step",
+      "body": "The whole job is four moves. The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) covers each one in detail.",
+      "items": [
+        {
+          "title": "1. Add a photo",
+          "body": "Drop a JPG, PNG or WebP straight into the editor — it opens in your browser."
+        },
+        {
+          "title": "2. Mark the watermark",
+          "body": "Brush an outline just past the mark's edges, or let auto mode select likely marks."
+        },
+        {
+          "title": "3. Run the fill",
+          "body": "Inpainting rebuilds the marked pixels from the texture around them."
+        },
+        {
+          "title": "4. Compare and export",
+          "body": "Check the patch on the before/after slider, then download as PNG, JPG or WebP at the original size."
+        }
+      ]
+    },
+    {
       "id": "marking",
       "title": "How marking works",
       "body": "You don't select the watermark pixel by pixel. You brush a rough outline over it, and the tool rebuilds only the pixels inside that outline. A rough shape is fine — covering the mark completely is what matters. What to avoid is going wide: a brush much larger than the mark rebuilds more of the photo than the job needs, which asks the fill to invent more texture than the surroundings can supply. Brush just past the edges of the mark and let the surrounding photo do the work."
@@ -34,7 +57,7 @@
     {
       "id": "limits",
       "title": "What comes out cleanest",
-      "body": "Flat backgrounds come out cleanest — smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue. Busy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help — or the cloud restoration handles them with a stronger model."
+      "body": "Flat backgrounds come out cleanest — smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue. Busy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help."
     },
     {
       "id": "where-it-runs",

@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import siteConfig from "@/lib/site-config.json";
@@ -12,7 +14,8 @@ import { FaqList } from "./shared/Faq";
 // sign-in, no price: this page is content.
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
-type GuideSection = { id: string; title: string; body: string };
+type GuideItem = { title: string; body: string };
+type GuideSection = { id: string; title: string; body: string; items?: GuideItem[] };
 type GuideCta = { label: string; href: string; primary?: boolean };
 type GuideContent = {
   h1?: string;
@@ -67,10 +70,24 @@ export default function HowItWorksPage({ content }: { content?: unknown }) {
                     .map((para, index) => (
                       <p key={index}>{renderInline(para)}</p>
                     ))}
+                  {(section.items ?? []).map((item) => (
+                    <Fragment key={item.title}>
+                      <h3>{item.title}</h3>
+                      <p>{renderInline(item.body)}</p>
+                    </Fragment>
+                  ))}
                 </section>
               ))}
             </article>
             <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
+            <section className="section section-tight closing-section" aria-label="Back to the tool">
+              <div className="container closing-inner">
+                <p className="closing-line">The theory is short because the tool is: mark the watermark, run the fill, keep the photo.</p>
+                <a className="quiet-link" href="/">
+                  Remove a watermark
+                </a>
+              </div>
+            </section>
           </div>
         </section>
       </main>

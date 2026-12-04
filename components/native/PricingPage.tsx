@@ -207,28 +207,33 @@ export default function PricingPage({ content }: { content?: unknown }) {
   const itemByTitle = new Map(items.map((item) => [item.title, item]));
   const heroCta = (c.ctas ?? []).find((cta) => cta.action !== "checkout");
 
+  const passItem = itemByTitle.get("Cloud Pass");
+
   const monthlyGroup =
-    itemByTitle.has("Free") && itemByTitle.has("Pro") && itemByTitle.has("Studio") ? (
-      <div className="plan-grid">
+    itemByTitle.has("Free") && itemByTitle.has("Pro") && itemByTitle.has("Studio") && passItem ? (
+      <div className="plan-grid plan-grid-monthly">
         {planCard(itemByTitle.get("Free")!, "free", false)}
         {planCard(itemByTitle.get("Pro")!, "pro", true)}
         {planCard(itemByTitle.get("Studio")!, "studio", false)}
+        {planCard(passItem, "cloud-pass", false)}
       </div>
     ) : null;
+  // Cloud Pass is a one-time purchase and shows in the default (monthly)
+  // group only: the billing switch keeps both groups in the HTML, so adding
+  // it here as well would state its price and quota twice on the page.
   const yearlyGroup =
     itemByTitle.has("Pro yearly") && itemByTitle.has("Studio yearly") ? (
-      <div className="plan-grid plan-grid-annual">
+      <div className="plan-grid">
         {planCard(itemByTitle.get("Pro yearly")!, "pro-annual", true)}
         {planCard(itemByTitle.get("Studio yearly")!, "studio-annual", false)}
       </div>
     ) : null;
-  const passItem = itemByTitle.get("Cloud Pass");
 
   return (
     <>
       <SiteHeader config={siteConfig} strings={strings} />
       <main id="main" className="site-main page-left">
-        <div className="page-hero">
+        <div className="page-hero page-hero-tight">
           <div className="container">
             <h1>{c.h1 ?? "Pricing"}</h1>
             {c.heroText ? <p className="lede">{renderInline(c.heroText)}</p> : null}
@@ -256,7 +261,6 @@ export default function PricingPage({ content }: { content?: unknown }) {
                 monthly={monthlyGroup}
                 yearly={yearlyGroup}
               />
-              {passItem ? planCard(passItem, "cloud-pass", false, "plan-card--wide") : null}
               {plansSection.table ? dataTable(plansSection.table, false) : null}
               {plansSection.table ? checkedNote(plansSection.table) : null}
               <PlannedPhoto

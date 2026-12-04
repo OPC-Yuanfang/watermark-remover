@@ -1033,6 +1033,12 @@ select.field {
 }
 
 /* ---------- pricing ---------- */
+.page-hero-tight .container {
+  padding-block: clamp(24px, 3.4vw, 40px);
+}
+.page-hero-tight h1 {
+  margin-bottom: 8px;
+}
 .billing-toggle {
   display: flex;
   width: max-content;
@@ -1075,6 +1081,9 @@ select.field {
 }
 .plan-grid-annual {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.plan-grid-monthly {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .plan-grid:not(.plan-grid-annual) .plan-for {
   font-size: 0.85rem;
@@ -1202,6 +1211,25 @@ select.field {
 .closing-line {
   max-width: 62ch;
   margin: 0;
+}
+
+.guide-figure {
+  margin: 2rem auto 0;
+  max-width: 720px;
+}
+
+.guide-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.guide-figure figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
 }
 
 .table-scroll {
@@ -1483,7 +1511,8 @@ table.account-table td {
   .samples-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .plan-grid {
+  .plan-grid,
+  .plan-grid-monthly {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .footer-grid {
@@ -1495,6 +1524,7 @@ table.account-table td {
   .panel-grid,
   .remove-grid,
   .plan-grid,
+  .plan-grid-monthly,
   .footer-grid {
     grid-template-columns: minmax(0, 1fr);
   }
