@@ -4,7 +4,7 @@ import { useRef, type ReactNode } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import WatermarkTool, { type ToolSample, type WatermarkToolHandle } from "./WatermarkTool";
-import SampleTiles from "./SampleTiles";
+import SampleTiles, { SampleTileButtons } from "./SampleTiles";
 import PlannedPhoto from "./shared/PlannedPhoto";
 import { imageDerivatives } from "@/lib/images";
 import siteConfig from "@/lib/site-config.json";
@@ -143,11 +143,14 @@ export default function HomePage() {
           <div className="container bench-grid">
             <h1 className="bench-h1">{home.h1}</h1>
             <div className="bench-tool">
-              <WatermarkTool ref={toolRef} strings={strings} />
+              <WatermarkTool
+                ref={toolRef}
+                strings={strings}
+                side={<SampleTileButtons samples={samples} toolRef={toolRef} />}
+              />
             </div>
             <SampleTiles
               samples={samples}
-              toolRef={toolRef}
               heading={s.samplesHeading}
               intro={s.samplesIntro}
             />

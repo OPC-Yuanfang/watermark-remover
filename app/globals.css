@@ -1859,7 +1859,8 @@ table.account-table td {
 .bench-side .samples-head p {
   margin: 0;
 }
-.bench-side .samples-grid {
+.bench-side .samples-grid,
+.samples-grid-tool {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   margin-top: 0;
@@ -1885,22 +1886,36 @@ table.account-table td {
 }
 
 /* compact sample tiles in the side column so the whole loop clears the fold */
-.bench-side .sample-tile {
+.bench-side .sample-tile,
+.samples-grid-tool .sample-tile {
   padding: 8px 8px 10px;
   gap: 4px;
 }
-.bench-side .sample-tile img {
+.bench-side .sample-tile img,
+.samples-grid-tool .sample-tile img {
   aspect-ratio: 16 / 9;
   height: auto;
 }
-.bench-side .sample-kind {
+.bench-side .sample-kind,
+.samples-grid-tool .sample-kind {
   font-size: 0.85rem;
 }
-.bench-side .sample-label {
+.bench-side .sample-label,
+.samples-grid-tool .sample-label {
   font-size: 0.85rem;
 }
 .bench-side .sample-credit {
   font-size: 0.82rem;
+}
+.samples-credits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  justify-content: center;
+}
+.samples-grid-tool {
+  margin-top: 14px;
+  width: 100%;
 }
 .tool-card .tool-oversize {
   font-size: 0.85rem;
@@ -1934,6 +1949,13 @@ table.account-table td {
 }
 .sample-credit {
   color: var(--ink-muted);
+}
+/* credit links sit on the white aside, not the dark bench: use the page's
+   own link tone (beats the bench-wide pink link rule at equal specificity,
+   later in the file) */
+.bench .samples-credits .sample-credit a {
+  color: var(--link);
+  text-decoration: underline;
 }
 
 /* the tool stacks at 1020 and under: tiles follow the main column */
