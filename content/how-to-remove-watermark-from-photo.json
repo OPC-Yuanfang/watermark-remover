@@ -2,7 +2,7 @@
   "title": "How to Remove Watermark from Photo (Free, In-Browser)",
   "description": "Follow a step-by-step guide to removing a watermark from a photo in your browser: brush the mark, run the fill, compare, and export — no upload, no sign-up.",
   "h1": "How to Remove a Watermark from a Photo",
-  "heroText": "The short answer: add your photo to the free browser tool, brush over the mark, run the fill, and export. Nothing uploads, and there's no sign-up. The steps below walk through each part of that, with what to do when a patch doesn't come out clean on the first pass.",
+  "heroText": "The short answer: add your photo to the free browser tool, brush over the mark, run the fill, and export. The steps below walk through each part of that, with what to do when a patch doesn't come out clean on the first pass.",
   "ctas": [
     {
       "label": "Open the tool",
@@ -18,7 +18,7 @@
       "items": [
         {
           "title": "1. Add your photo",
-          "body": "Drop in the photo as it is — a straight-from-camera shot, a phone snap, a product photo saved from your own listing. It opens straight in the editor in your browser — it never uploads to a server, so nothing about it leaves your device."
+          "body": "Drop in the photo as it is — a straight-from-camera shot, a phone snap, a product photo saved from your own listing. It opens straight in the editor in your browser."
         },
         {
           "title": "2. Brush over the mark",
@@ -61,7 +61,7 @@
     {
       "id": "which-marks",
       "title": "Which marks come out well",
-      "body": "Logos, date stamps and overlaid text on simple backgrounds are what the browser tool handles best — small marks with calm surroundings give the fill an easy job. A large mark stretched across a busy texture is the hardest case: the fill has more to invent and less reliable pattern to draw on, so expect to spend a pass or two refining, or know that it's the kind of case the paid cloud restoration exists for. If you want to understand what the fill can and can't rebuild before you try, the [how it works page](/how-it-works/) covers the method and its limits."
+      "body": "Logos, date stamps and overlaid text on simple backgrounds are what the browser tool handles best — small marks with calm surroundings give the fill an easy job. A large mark stretched across a busy texture is the hardest case: expect to spend a pass or two refining, or know that it's the kind of case the paid cloud restoration exists for. The [how it works page](/how-it-works/) covers the method and its limits."
     },
     {
       "id": "rights",

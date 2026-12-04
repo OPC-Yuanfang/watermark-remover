@@ -60,7 +60,11 @@ async function watch(page) {
     if (m.type() === "error" && !/\[Report Only\]|report-only mode/i.test(m.text())) out.consoleErrors.push(m.text().slice(0, 200));
   });
   page.on("requestfailed", (r) => {
-    if (new URL(r.url()).origin === baseOrigin) out.failedRequests.push(`${r.url().slice(0, 120)} ${r.failure()?.errorText ?? ""}`.slice(0, 180));
+    // WebKit cancels in-flight analytics beacons (sendBeacon) when the page or
+    // context closes; that is an unload artifact, not a site failure.
+    const err = r.failure()?.errorText ?? "";
+    if (/api\/_site\/events/.test(r.url()) && /cancel|abort/i.test(err)) return;
+    if (new URL(r.url()).origin === baseOrigin) out.failedRequests.push(`${r.url().slice(0, 120)} ${err}`.slice(0, 180));
   });
   page.on("response", (r) => {
     if (r.status() >= 400 && new URL(r.url()).origin === baseOrigin) out.failedRequests.push(`${r.url().slice(0, 120)} -> ${r.status()}`);
@@ -129,7 +133,11 @@ try {
     } else { fail("format select", "no select in tool"); }
   }
 
-  // result state: result + download stay in view at 1440x900
+  // result state: result + download stay in view at 1440x900.
+  // Only chromium's real-input block has produced a result by this point
+  // (webkit's own run happens later, at the sample tile below) — and only
+  // when the fixture was actually loaded, so check here only in that case.
+  if (isChromium && photoFile) {
   try {
     const vh = 900;
     for (const s of ["[data-result][data-width]", "a[download]"]) {
@@ -140,6 +148,7 @@ try {
       (inView ? pass : fail)(`result in view: ${s}`, bb ? `bottom ${Math.round(bb.y + bb.height)}` : "no box");
     }
   } catch (e) { fail("result in view", e.message); }
+  }
 
   // sample tile: one press loads a licensed sample and returns the tool to editing state
   const drawStroke = async () => {
