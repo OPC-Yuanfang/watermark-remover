@@ -783,13 +783,16 @@ select.field {
 
 /* ---------- generic page sections ---------- */
 .section {
-  padding-block: clamp(56px, 8vw, 88px);
+  padding-block: clamp(48px, 7vw, 72px);
 }
 .section-tight {
   padding-block: clamp(44px, 6vw, 64px);
 }
 .section-band {
   background: var(--paper-soft);
+}
+.section-lede {
+  max-width: 615px;
 }
 .section-head {
   max-width: 72ch;
@@ -1023,7 +1026,7 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: 68ch;
+  max-width: 580px;
   color: var(--bench-muted);
   margin: 0;
   font-size: 1.02rem;
@@ -1073,6 +1076,9 @@ select.field {
 .plan-grid-annual {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+.plan-grid:not(.plan-grid-annual) .plan-for {
+  font-size: 0.85rem;
+}
 .plan-card {
   background: var(--surface);
   border-radius: var(--radius);
@@ -1085,6 +1091,9 @@ select.field {
 .plan-card[data-featured="true"] {
   outline: 3px solid var(--accent);
   outline-offset: -3px;
+}
+.plan-card--wide {
+  max-width: 564px;
 }
 .plan-card .plan-tag {
   position: absolute;
@@ -1171,6 +1180,7 @@ select.field {
   margin-top: auto;
 }
 .sales-note {
+  max-width: 62ch;
   background: var(--paper-soft);
   border-radius: var(--radius);
   padding: 14px 18px;
@@ -1180,6 +1190,24 @@ select.field {
 }
 .sales-note a {
   color: var(--link);
+}
+
+.closing-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.closing-line {
+  max-width: 62ch;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .proof-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .table-scroll {
   overflow-x: auto;
@@ -1557,7 +1585,13 @@ table.account-table td {
 }
 
 /* section figures: the process diagram and the tool's before/after proof */
-.split figcaption {
+.split figcaption,
+.bench-photo {
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.proof-row figcaption {
   font-size: 0.9rem;
   line-height: 1.5;
   color: var(--ink-muted);
@@ -1573,9 +1607,17 @@ table.account-table td {
   flex-direction: column;
   gap: 10px;
 }
+
+.proof-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+  margin-top: clamp(28px, 4vw, 44px);
+}
 .proof-cells {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 .proof-cells img {

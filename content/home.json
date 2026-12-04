@@ -27,34 +27,11 @@
         },
         {
           "title": "Mark the watermark",
-          "body": "Brush over the logo watermark, date stamp or text you want gone — or switch to Auto and let the tool find likely marks and overlay them for you. A rough outline is enough; add to it or erase from it until it covers the mark."
+          "body": "Brush over the logo watermark, date stamp or text you want gone — or switch to Auto and let the tool find likely marks and overlay them for you. A rough outline is enough; add to it or erase from it until it covers the mark. The [step-by-step guide](/how-to-remove-watermark-from-photo/) has the brush habits that keep a repair invisible."
         },
         {
           "title": "Export clean",
           "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size — a photo wider than the 4000px export cap exports at 4000px. The export adds no watermark of its own, so the file is ready to publish as it is."
-        }
-      ]
-    },
-    {
-      "id": "tips",
-      "title": "Getting a clean result",
-      "body": "The fill rebuilds the patch from the pixels around it, so how you brush decides how invisible the repair is.",
-      "items": [
-        {
-          "title": "Brush close",
-          "body": "Trace the mark tightly. A wide brush rebuilds more of the picture than the job needs, and extra rebuilt area is extra room for small errors."
-        },
-        {
-          "title": "Erase any slip",
-          "body": "Overshot the mark? Flip the brush to Erase and take the pink overlay back off the areas you want kept. Only what stays pink gets rebuilt."
-        },
-        {
-          "title": "Run a second pass",
-          "body": "If a texture still looks smudged, brush just that patch again. Each pass rebuilds the area, and uneven spots usually settle by the second or third."
-        },
-        {
-          "title": "Check it at full size",
-          "body": "Look at the repair at 100% before you export, not just the small preview. Details that hide when the photo is small show up once it is printed or posted."
         }
       ]
     },
@@ -65,7 +42,7 @@
       "items": [
         {
           "title": "Logo watermarks",
-          "body": "Semi-transparent or solid marks sitting over a product shot, a screenshot or a portrait. Flat marks over plain backgrounds come out cleanly; marks over busy textures are where the paid model earns its keep."
+          "body": "Semi-transparent or solid marks sitting over a product shot, a screenshot or a portrait — the everyday cleanup the on-device fill handles best."
         },
         {
           "title": "Date stamps",
@@ -73,15 +50,7 @@
         },
         {
           "title": "Text and captions",
-          "body": "Overlaid words, subtitles and small labels that a clean fill can take out without touching the subject."
-        },
-        {
-          "title": "Marks on licensed stock",
-          "body": "Preview watermarks on stock images you have licensed for use. Check your license allows edits — most do — and keep the license receipt with the cleaned file."
-        },
-        {
-          "title": "Screenshots and app captures",
-          "body": "Interface labels, trial-version overlays and viewer marks on captures of your own software or documents."
+          "body": "Overlaid words, subtitles, interface labels and trial overlays on screenshots and app captures — text a clean fill can take out without touching the subject."
         },
         {
           "title": "Tough backgrounds",
@@ -92,7 +61,7 @@
     {
       "id": "privacy",
       "title": "Your photo stays yours",
-      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nThe free tool keeps no count of your uses and asks for nothing in return.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
+      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create — the tool keeps no count of your uses, either. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
     },
     {
       "id": "faq",
@@ -106,16 +75,8 @@
       "answer": "It is when the photo is yours or you have the rights to edit it. Removing a watermark from someone else's work can break the law: in the US, taking out copyright information carries penalties under 17 U.S.C. §1202. Use this tool on your own photos, licensed stock you may edit, or material you otherwise have image usage rights to. [17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html)"
     },
     {
-      "question": "What is AI inpainting?",
-      "answer": "It is the technique behind the cleanup: the tool looks at the pixels around the mark you brushed and rebuilds that patch so it fits the picture. Open-source image-repair models like IOPaint run this way in a browser, and the same idea powers the stronger cloud model on the paid plans. [IOPaint, an open-source image-repair project](https://github.com/Sanster/IOPaint)"
-    },
-    {
-      "question": "What do the paid plans add?",
-      "answer": "Cloud restorations: a stronger model that handles busy backgrounds and large images better than the on-device fill, plus batch processing and bigger exports. Pro starts at 50 cloud restorations a month, and a one-time pass covers a single batch without a subscription. Full prices and limits are on the pricing page."
-    },
-    {
       "question": "How much does Watermark Remover cost?",
-      "answer": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account, no use count, and an export that adds no watermark. Paid plans are coming soon — they begin at $7 a month (first month $3) for 50 cloud restorations; Studio is $19 a month for 150, and a Cloud Pass is $14 once for 80 restorations across 30 days. Yearly billing costs less per month. Every plan, limit and extra is spelled out on the [pricing page](/pricing/)."
+      "answer": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account, no use count, and an export that adds no watermark. Paid plans are coming soon — they add cloud restorations, batch cleanup and larger exports on top of the free tool. Every plan, price and limit is on the [pricing page](/pricing/)."
     },
     {
       "question": "Will the removal look natural?",
@@ -128,12 +89,15 @@
     {
       "question": "Does it work on phones and tablets?",
       "answer": "Yes. Because the free tool runs in your browser on your device, it works on a recent phone or tablet as well as a desktop. Large files finish faster on a desktop, and the paid cloud model handles the heavy cases either way."
-    },
-    {
-      "question": "Who runs Watermark Remover?",
-      "answer": "The site is run by its owner and is not connected to any of the watermark-removal tools it is compared with. If something here does not work for you or you want a feature the tool does not have yet, the contact page takes messages directly."
     }
   ],
+  "closing": {
+    "text": "That is the whole job: add a photo, brush the mark, export clean — nothing leaves your device.",
+    "action": {
+      "label": "Add a photo to start",
+      "href": "#tool"
+    }
+  },
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
@@ -162,10 +126,10 @@
           },
           {
             "@type": "Question",
-            "name": "What is AI inpainting?",
+            "name": "How much does Watermark Remover cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The tool rebuilds the pixels around the mark so the patch fits the picture. Open-source image-repair models run this way in a browser."
+              "text": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account and no use count. Paid plans are coming soon; they add cloud restorations, batch cleanup and larger exports."
             }
           }
         ]

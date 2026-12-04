@@ -18,11 +18,11 @@
       "items": [
         {
           "title": "Free",
-          "body": "The browser tool itself. No account, no count, nothing to buy — the paid plans add to it, they never replace it."
+          "body": "The browser tool itself. No account, no count and nothing to buy — the paid plans add to it."
         },
         {
           "title": "Pro",
-          "body": "Suits creators who clean photos every week and want a stronger model for busy backgrounds."
+          "body": "For people who clean a big set of shots each week and want the deeper fill on busy scenes."
         },
         {
           "title": "Pro yearly",
@@ -30,11 +30,11 @@
         },
         {
           "title": "Studio",
-          "body": "For sellers who clean product shots daily and need bigger batches, larger exports and short video clips."
+          "body": "For sellers who clean product shots in daily batches and need room for a steady order flow."
         },
         {
           "title": "Studio yearly",
-          "body": "The daily-workflow plan for people who would rather not think about a monthly charge."
+          "body": "The daily-workflow plan, without a monthly bill to keep track of."
         },
         {
           "title": "Cloud Pass",
@@ -145,7 +145,7 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "How payment, renewal and cancellation work."
+      "body": "How payment, renewal and cancellation work — the short answers below."
     }
   ],
   "faq": [

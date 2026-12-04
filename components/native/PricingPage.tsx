@@ -126,9 +126,9 @@ function priceBlock(tierId: string): ReactNode {
   );
 }
 
-function planCard(item: { title: string; body: string }, tierId: string, featured: boolean): ReactNode {
+function planCard(item: { title: string; body: string }, tierId: string, featured: boolean, extraClass = ""): ReactNode {
   return (
-    <div className="plan-card" data-featured={featured || undefined}>
+    <div className={extraClass ? `plan-card ${extraClass}` : "plan-card"} data-featured={featured || undefined}>
             <h2>{item.title}</h2>
       {priceBlock(tierId)}
       {featured ? (
@@ -261,7 +261,7 @@ export default function PricingPage({ content }: { content?: unknown }) {
                 monthly={monthlyGroup}
                 yearly={yearlyGroup}
               />
-              {passItem ? planCard(passItem, "cloud-pass", false) : null}
+              {passItem ? planCard(passItem, "cloud-pass", false, "plan-card--wide") : null}
               {plansSection.table ? dataTable(plansSection.table, false) : null}
               {plansSection.table ? checkedNote(plansSection.table) : null}
               <PlannedPhoto
