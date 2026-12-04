@@ -98,7 +98,7 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
             <figure className="guide-figure">
               <GuideFigure />
               <figcaption>
-                A worked example from the tool: the mark above (before), and the same photo after the fill (after). Photo: Kampus Production via Pexels (Pexels license). Demo mark added by this site.
+                A worked example from the tool: the mark above (before), and the same photo after the fill (after). Photo: Jarosław Ceborski (CC0) via Wikimedia Commons. Demo mark added by this site.
               </figcaption>
             </figure>
             <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
