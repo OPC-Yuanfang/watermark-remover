@@ -218,12 +218,14 @@ export default function PricingPage({ content }: { content?: unknown }) {
         {planCard(passItem, "cloud-pass", false)}
       </div>
     ) : null;
+  // Cloud Pass is a one-time purchase and shows in the default (monthly)
+  // group only: the billing switch keeps both groups in the HTML, so adding
+  // it here as well would state its price and quota twice on the page.
   const yearlyGroup =
-    itemByTitle.has("Pro yearly") && itemByTitle.has("Studio yearly") && passItem ? (
+    itemByTitle.has("Pro yearly") && itemByTitle.has("Studio yearly") ? (
       <div className="plan-grid">
         {planCard(itemByTitle.get("Pro yearly")!, "pro-annual", true)}
         {planCard(itemByTitle.get("Studio yearly")!, "studio-annual", false)}
-        {planCard(passItem, "cloud-pass", false)}
       </div>
     ) : null;
 
