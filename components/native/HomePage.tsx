@@ -29,6 +29,7 @@ type SampleEntry = {
   altKey: string;
   labelKey: string;
   credit: string;
+  sourceUrl: string;
 };
 
 const strings = uiStringsFor(siteConfig.language ?? "en");
@@ -128,6 +129,7 @@ export default function HomePage() {
     title: s[entry.titleKey] ?? "",
     alt: s[entry.altKey] ?? "",
     credit: entry.credit,
+    sourceUrl: entry.sourceUrl,
   }));
 
   const faqTitle = sections.find((sec) => sec.id === "faq")?.title ?? s.faqHeading;
@@ -141,20 +143,14 @@ export default function HomePage() {
           <div className="container bench-grid">
             <h1 className="bench-h1">{home.h1}</h1>
             <div className="bench-tool">
-              <WatermarkTool
-                ref={toolRef}
-                strings={strings}
-                side={
-                  <SampleTiles
-                    samples={samples}
-                    toolRef={toolRef}
-                    heading={s.samplesHeading}
-                    intro={s.samplesIntro}
-                    loadLabel={s.sampleLoad}
-                  />
-                }
-              />
+              <WatermarkTool ref={toolRef} strings={strings} />
             </div>
+            <SampleTiles
+              samples={samples}
+              toolRef={toolRef}
+              heading={s.samplesHeading}
+              intro={s.samplesIntro}
+            />
             <div className="bench-foot">
               <p className="lede bench-lede">{home.heroText}</p>
               <div className="hero-ctas">

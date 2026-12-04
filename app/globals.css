@@ -737,6 +737,26 @@ select.field {
   gap: 14px;
   margin-top: 14px;
 }
+.sample-tile-wrap {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sample-tile-wrap .sample-credit {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  padding: 6px 10px;
+}
+.bench .bench-side .sample-tile-wrap .sample-credit a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .sample-tile {
   appearance: none;
   border: 0;
@@ -1824,9 +1844,17 @@ table.account-table td {
   gap: 10px;
   align-self: start;
   min-width: 0;
+  /* the samples strip sits below the tool on the dark bench band: paint the
+     light surface on the whole card so its ink text passes contrast at both
+     widths, instead of relying on each inner element */
+  background: var(--surface);
+  color: var(--text);
+  padding: 16px;
+  border-radius: var(--radius-inner);
 }
 .bench-side .samples-head h2 {
   font-size: 1.05rem;
+  margin: 0;
 }
 .bench-side .samples-head p {
   margin: 0;
@@ -1894,7 +1922,7 @@ table.account-table td {
 .sample-tile {
   padding: 12px;
   background: var(--surface);
-  color: var(--ink);
+  color: var(--text);
   border: 1px solid var(--line);
 }
 .sample-tile:hover {
@@ -1902,7 +1930,7 @@ table.account-table td {
 }
 .sample-kind,
 .sample-label {
-  color: var(--ink);
+  color: var(--text);
 }
 .sample-credit {
   color: var(--ink-muted);

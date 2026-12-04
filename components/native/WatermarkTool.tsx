@@ -24,6 +24,7 @@ export type ToolSample = {
   title: string;
   alt: string;
   credit: string;
+  sourceUrl: string;
 };
 
 export type WatermarkToolHandle = {
