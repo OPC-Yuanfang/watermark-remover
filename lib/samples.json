@@ -9,7 +9,7 @@
       "titleKey": "sampleTitleLogo",
       "altKey": "sampleAltLogo",
       "labelKey": "sampleLabelLogo",
-      "credit": "Photo: W.carter (CC BY 4.0) via Wikimedia Commons. Demo mark added by this site.",
+      "credit": "Photo “Silver necklace with redcurrants” by W.carter (CC BY 4.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_necklace_with_redcurrants_by_ASQ.jpg"
     },
     {
@@ -20,7 +20,7 @@
       "titleKey": "sampleTitleStamp",
       "altKey": "sampleAltStamp",
       "labelKey": "sampleLabelStamp",
-      "credit": "Photo: Kenny Muir (CC BY 2.0) via Wikimedia Commons. Demo mark added by this site.",
+      "credit": "Photo “Jokulsarlon lake, Iceland” by Kenny Muir (CC BY 2.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jokulsarlon_lake,_Iceland.jpg"
     },
     {
@@ -31,7 +31,7 @@
       "titleKey": "sampleTitleCaption",
       "altKey": "sampleAltCaption",
       "labelKey": "sampleLabelCaption",
-      "credit": "Photo: Rob Hanson (CC BY 2.0) via Wikimedia Commons. Demo mark added by this site.",
+      "credit": "Photo “Labrador Retriever Hershey” by Rob Hanson (CC BY 2.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_Hershey_chocolate.jpg"
     },
     {
@@ -42,7 +42,7 @@
       "titleKey": "sampleTitleCorner",
       "altKey": "sampleAltCorner",
       "labelKey": "sampleLabelCorner",
-      "credit": "Photo: Jarosław Ceborski (CC0) via Wikimedia Commons. Demo mark added by this site.",
+      "credit": "Photo “Living room” by Jarosław Ceborski (CC0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_room_(Unsplash).jpg"
     }
   ]
