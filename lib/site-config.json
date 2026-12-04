@@ -1196,24 +1196,6 @@
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/cmp-video.svg",
-      "subject": "Video clips",
-      "purpose": "",
-      "alt": "Video clips",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "cmp-video",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
       "path": "/images/entities/cmp-renewal.svg",
       "subject": "Renews",
       "purpose": "",
