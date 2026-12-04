@@ -212,6 +212,26 @@ export default function HomePage() {
                 </section>
               );
             }
+            if (sec.id === "tips") {
+              return (
+                <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
+                  <div className="container">
+                    <div className="section-head">
+                      <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                      {typeof sec.body === "string" ? <p className="section-lede">{sec.body}</p> : null}
+                    </div>
+                    <div className="panel-grid">
+                      {(sec.items ?? []).map((item) => (
+                        <div className="panel" key={item.title}>
+                          <h3>{item.title}</h3>
+                          <p>{inlineLinks(item.body)}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </section>
+              );
+            }
             if (sec.id === "what-you-can-remove") {
               return (
                 <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
@@ -233,7 +253,7 @@ export default function HomePage() {
                         alt="Product shots of handmade goods laid out on a wooden table"
                         caption="Product shots of handmade goods laid out on a wooden table."
                         ratio="16 / 9"
-                        sizes="(min-width: 1180px) 544px, calc(100vw - 48px)"
+                        sizes="(min-width: 1180px) 740px, calc(100vw - 48px)"
                       />
                       <ProofPair />
                     </div>

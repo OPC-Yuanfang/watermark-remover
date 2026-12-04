@@ -141,7 +141,7 @@ const primary = {
   planIncCloudYearStudio: "{n} cloud restorations a month for Studio, three times Pro's 50, billed yearly",
   planIncExportFullYear: "Full-resolution exports, no size cap",
   planIncExportCapYear: "Exports up to {px}px",
-  planIncVideoAny: "Video cleanup on clips up to {s} seconds",
+  planIncVideoAny: "Video cleanup on clips, same limits as the monthly plan",
   planIncExportFullPass: "Exports at the photo's full resolution",
   mostPopularAnnual: "Best yearly value",
   planIncCloudMonth: "{n} cloud restorations a month",

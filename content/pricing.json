@@ -49,6 +49,7 @@
       "table": {
         "caption": "Plan comparison",
         "columns": [
+          "Plan",
           "Free",
           "Pro",
           "Studio",
@@ -150,8 +151,8 @@
   ],
   "faq": [
     {
-      "question": "How does the $3 first month work?",
-      "answer": "New customers pay $3 for their first month of Pro instead of $7. From the second month the normal $7 monthly price applies. The offer applies once per customer, so cancelling and buying again brings back the regular price."
+      "question": "How does the first-month offer work?",
+      "answer": "New customers get an introductory price on their first month of Pro, shown on the Pro card above. From the second month the normal monthly price applies. The offer applies once per customer, so cancelling and buying again brings back the regular price."
     },
     {
       "question": "How do I cancel a subscription?",
@@ -220,10 +221,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How does the $3 first month work?",
+            "name": "How does the first-month offer work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "New customers pay $3 for their first month of Pro instead of $7. From the second month the normal $7 monthly price applies."
+              "text": "New customers get an introductory price on their first month of Pro, shown on the Pro card above. From the second month the normal monthly price applies."
             }
           },
           {

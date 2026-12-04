@@ -161,11 +161,6 @@ function dataTable(table: PlanTable, rowLabels: boolean): ReactNode {
         {table.caption ? <caption className="visually-hidden">{table.caption}</caption> : null}
         <thead>
           <tr>
-            {rowLabels ? (
-              <th scope="col">
-                <span className="visually-hidden">{strings.tablePlanLabel}</span>
-              </th>
-            ) : null}
             {columns.map((column) => (
               <th key={column} scope="col">
                 {column}
