@@ -61,9 +61,22 @@ export function LegalDoc({
                 <h2>{section.title}</h2>
                 {section.body
                   .split(/\n{2,}/)
-                  .map((para, index) => (
-                    <p key={index}>{renderInline(para)}</p>
-                  ))}
+                  .map((chunk, index) => {
+                    const lines = chunk
+                      .split("\n")
+                      .map((line) => line.trim())
+                      .filter(Boolean);
+                    if (lines.length > 0 && lines.every((line) => line.startsWith("- "))) {
+                      return (
+                        <ul key={index}>
+                          {lines.map((line, i) => (
+                            <li key={i}>{renderInline(line.slice(2))}</li>
+                          ))}
+                        </ul>
+                      );
+                    }
+                    return chunk.trim() ? <p key={index}>{renderInline(chunk)}</p> : null;
+                  })}
               </section>
             ))}
           </article>

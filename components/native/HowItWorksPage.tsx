@@ -15,7 +15,13 @@ import { FaqList } from "./shared/Faq";
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
 type GuideItem = { title: string; body: string };
-type GuideSection = { id: string; title: string; body: string; items?: GuideItem[] };
+type GuideSection = {
+  id: string;
+  title: string;
+  body: string;
+  items?: GuideItem[];
+  table?: { head: string[]; rows: string[][] };
+};
 type GuideCta = { label: string; href: string; primary?: boolean };
 type GuideContent = {
   h1?: string;
@@ -67,9 +73,40 @@ export default function HowItWorksPage({ content }: { content?: unknown }) {
                   <h2>{section.title}</h2>
                   {section.body
                     .split(/\n{2,}/)
+                    .filter((para) => para.trim().length > 0)
                     .map((para, index) => (
                       <p key={index}>{renderInline(para)}</p>
                     ))}
+                  {section.table ? (
+                    <div className="table-scroll">
+                      <table className="compare marks-table">
+                        <thead>
+                          <tr>
+                            {section.table.head.map((cell) => (
+                              <th key={cell} scope="col">
+                                {cell}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {section.table.rows.map((row) => (
+                            <tr key={row[0]}>
+                              {row.map((cell, cellIndex) =>
+                                cellIndex === 0 ? (
+                                  <th key={cellIndex} scope="row">
+                                    {renderInline(cell)}
+                                  </th>
+                                ) : (
+                                  <td key={cellIndex}>{renderInline(cell)}</td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : null}
                   {(section.items ?? []).map((item) => (
                     <Fragment key={item.title}>
                       <h3>{item.title}</h3>

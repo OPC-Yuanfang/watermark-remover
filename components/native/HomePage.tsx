@@ -132,8 +132,16 @@ export default function HomePage() {
     sourceUrl: entry.sourceUrl,
   }));
 
-  const faqTitle = sections.find((sec) => sec.id === "faq")?.title ?? s.faqHeading;
-  const faqItems = sections.find((sec) => sec.id === "faq")?.items ?? faq;
+  const faqSection = sections.find((sec) => sec.id === "faq");
+  const faqTitle = faqSection?.title ?? s.faqHeading;
+  const faqBody = faqSection?.body;
+  const faqItems = faqSection?.items ?? faq;
+
+  // The lead's first sentence sits under the headline, directly above the
+  // tool; the rest of the lead waits below it with the actions.
+  const leadSentences = home.heroText.split(/(?<=\.)\s+/);
+  const heroLead = leadSentences[0] ?? home.heroText;
+  const heroRest = leadSentences.slice(1).join(" ");
 
   return (
     <>
@@ -141,7 +149,10 @@ export default function HomePage() {
       <main id="main" className="site-main page-left">
         <div className="bench">
           <div className="container bench-grid">
-            <h1 className="bench-h1">{home.h1}</h1>
+            <div className="bench-head">
+              <h1 className="bench-h1">{home.h1}</h1>
+              <p className="lede bench-lede">{heroLead}</p>
+            </div>
             <div className="bench-tool">
               <WatermarkTool
                 ref={toolRef}
@@ -155,7 +166,7 @@ export default function HomePage() {
               intro={s.samplesIntro}
             />
             <div className="bench-foot">
-              <p className="lede bench-lede">{home.heroText}</p>
+              {heroRest ? <p className="lede bench-lede">{heroRest}</p> : null}
               <div className="hero-ctas">
                 {ctas.map((cta) => (
                   <a key={cta.href} className="quiet-link" href={cta.href}>
@@ -170,6 +181,7 @@ export default function HomePage() {
               caption="Photographs on a light table, the bench where marks are found and taken out."
               ratio="3 / 1"
               className="bench-photo"
+              priority
             />
           </div>
         </div>
@@ -183,6 +195,7 @@ export default function HomePage() {
                   <div className="container">
                     <div className="section-head">
                       <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                      {typeof sec.body === "string" ? <p className="section-lede">{sec.body}</p> : null}
                     </div>
                     <div className="split">
                       <div>
@@ -237,23 +250,28 @@ export default function HomePage() {
                   <div className="container">
                     <div className="section-head">
                       <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                      {typeof sec.body === "string" ? <p className="section-lede">{sec.body}</p> : null}
                     </div>
-                    <div className="remove-grid">
-                      {(sec.items ?? []).map((item) => (
-                        <div className="remove-item" key={item.title}>
-                          <h3>{item.title}</h3>
-                          <p>{inlineLinks(item.body)}</p>
-                        </div>
-                      ))}
+                    <div className="remove-split">
+                      <div className="remove-grid">
+                        {(sec.items ?? []).map((item) => (
+                          <div className="remove-item" key={item.title}>
+                            <h3>{item.title}</h3>
+                            <p>{inlineLinks(item.body)}</p>
+                          </div>
+                        ))}
+                      </div>
+                      <div className="media-col">
+                        <PlannedPhoto
+                          src="/images/section-product-shots.png"
+                          alt="Product shots of handmade goods laid out on a wooden table"
+                          caption="Product shots of handmade goods laid out on a wooden table."
+                          ratio="16 / 9"
+                          sizes="(min-width: 1180px) 560px, calc(100vw - 48px)"
+                        />
+                      </div>
                     </div>
                     <div className="proof-row">
-                      <PlannedPhoto
-                        src="/images/section-product-shots.png"
-                        alt="Product shots of handmade goods laid out on a wooden table"
-                        caption="Product shots of handmade goods laid out on a wooden table."
-                        ratio="16 / 9"
-                        sizes="(min-width: 1180px) 740px, calc(100vw - 48px)"
-                      />
                       <ProofPair />
                     </div>
                   </div>
@@ -290,6 +308,7 @@ export default function HomePage() {
           <div className="container">
             <div className="section-head">
               <h2 id="faq-heading">{faqTitle}</h2>
+              {typeof faqBody === "string" ? <p className="section-lede">{faqBody}</p> : null}
             </div>
             <div className="faq-list">
               {faqItems.map((item) => (

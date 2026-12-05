@@ -144,7 +144,7 @@
     },
     {
       "question": "How do I cancel a subscription?",
-      "answer": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+      "answer": "Cancel any time from your billing portal: your plan stays active until the end of the period you already paid for, and after that nothing renews and nothing is charged again. Monthly and yearly plans follow the same terms."
     },
     {
       "question": "What happens when I run out of cloud restorations?",
@@ -220,7 +220,7 @@
             "name": "How do I cancel a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+              "text": "Cancel any time from your billing portal: your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
             }
           }
         ]

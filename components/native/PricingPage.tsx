@@ -267,6 +267,7 @@ export default function PricingPage({ content }: { content?: unknown }) {
                 caption="A small studio desk with a screen and parcels being packed."
                 ratio="3 / 1"
                 className="plans-photo"
+                priority
               />
             </div>
           </section>

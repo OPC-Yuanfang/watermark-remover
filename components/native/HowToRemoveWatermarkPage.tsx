@@ -36,7 +36,14 @@ function GuideFigure() {
       {(derived?.sources ?? []).map((source) => (
         <source key={source.type} type={source.type} srcSet={source.srcSet} />
       ))}
-      <img src={src} width={720} height={574} alt={alt} loading="lazy" />
+      <img
+        src={src}
+        width={720}
+        height={574}
+        alt={alt}
+        loading="eager"
+        fetchPriority="high"
+      />
     </picture>
   );
 }

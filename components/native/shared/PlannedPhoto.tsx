@@ -10,6 +10,8 @@ type PlannedPhotoProps = {
   /** srcset sizes hint matching the width the photo renders at. */
   sizes?: string;
   className?: string;
+  /** Load eagerly at high priority: for the photo that paints on the first screen. */
+  priority?: boolean;
 };
 
 const BAND_SIZES = "(min-width: 1180px) 1136px, calc(100vw - 48px)";
@@ -24,6 +26,7 @@ export default function PlannedPhoto({
   ratio,
   sizes = BAND_SIZES,
   className,
+  priority = false,
 }: PlannedPhotoProps) {
   const derived = imageDerivatives(src);
   return (
@@ -37,7 +40,8 @@ export default function PlannedPhoto({
           alt={alt}
           width={derived?.width ?? 1880}
           height={derived?.height ?? 1253}
-          loading="lazy"
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
           decoding="async"
           style={ratio ? { aspectRatio: ratio } : undefined}
         />

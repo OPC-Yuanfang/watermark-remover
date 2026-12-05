@@ -14,7 +14,7 @@
     {
       "id": "why-it-works",
       "title": "Why it works",
-      "body": "Logos, date stamps and text sit on top of a photo: they are a layer over the image, not part of it. That layer is also the short answer to how does watermark removal work, and the rest of this page unpacks it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there. Want the steps instead of the theory? The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) takes you from marking to download, one step at a time."
+      "body": "Logos, date stamps and text sit on top of a photo: they are a layer over the image, not part of it. That layer is also the short answer to how does watermark removal work, and the rest of this page unpacks it.\n\nUnderneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there.\n\nWant the steps instead of the theory? The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) takes you from marking to download, one step at a time."
     },
     {
       "id": "steps",
@@ -31,7 +31,7 @@
         },
         {
           "title": "3. Run the fill",
-          "body": "Inpainting rebuilds the marked pixels from the texture around them."
+          "body": "One click runs the fill over your outline; on a normal photo it finishes in seconds, entirely on your device."
         },
         {
           "title": "4. Compare and export",
@@ -42,7 +42,7 @@
     {
       "id": "marking",
       "title": "How marking works",
-      "body": "You don't select the watermark pixel by pixel. You brush a rough outline over it, and the tool rebuilds only the pixels inside that outline. A rough shape is fine: covering the mark completely is what matters. What to avoid is going wide: a brush much larger than the mark rebuilds more of the photo than the job needs, which asks the fill to invent more texture than the surroundings can supply. Brush just past the edges of the mark and let the surrounding photo do the work."
+      "body": "You don't select the watermark pixel by pixel. You brush a rough outline over it, and the tool rebuilds only the pixels inside that outline. A rough shape is fine: covering the mark completely is what matters.\n\nWhat to avoid is going wide: a brush much larger than the mark rebuilds more of the photo than the job needs, which asks the fill to invent more texture than the surroundings can supply. Brush just past the edges of the mark and let the surrounding photo do the work."
     },
     {
       "id": "auto-mode",
@@ -57,12 +57,12 @@
     {
       "id": "limits",
       "title": "What comes out cleanest",
-      "body": "Flat backgrounds come out cleanest: smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue. Busy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help."
+      "body": "Flat backgrounds come out cleanest: smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue.\n\nBusy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help."
     },
     {
       "id": "where-it-runs",
       "title": "Where the work runs",
-      "body": "The free run happens in your browser, on your own device. Nothing uploads: your photo never leaves it, which you can verify by watching the network requests. The trade is speed and ceiling: tougher marks on busy backgrounds get better results through the paid cloud restoration, which runs a stronger model on our servers. Everyday marks on ordinary photos are what the browser run is for. That is the practical half of “how does watermark removal work”: the fill is real computation, and running it on the chip in front of you is what keeps it free and instant."
+      "body": "The free run happens in your browser, on your own device. Nothing uploads: your photo never leaves it, which you can verify by watching the network requests.\n\nThe trade is speed and ceiling: tougher marks on busy backgrounds get better results through the paid cloud restoration, which runs a stronger model on our servers. Everyday marks on ordinary photos are what the browser run is for.\n\nThat is the practical half of “how does watermark removal work”: the fill is real computation, and running it on the chip in front of you is what keeps it free and instant."
     },
     {
       "id": "export",
