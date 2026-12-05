@@ -161,7 +161,9 @@ try {
     await page.mouse.up();
   };
   try {
-    const tile = page.locator(".bench-side button, #tool button", { hasText: /load|sample|demo/i }).first();
+    // The sample chips render inside the tool's surface (SampleTileButtons):
+    // buttons with data-shipsite-example, labelled by subject, not "sample".
+    const tile = page.locator("#tool button[data-shipsite-example], [data-shipsite-example]").first();
     if (await tile.count()) {
       await tile.click();
       // the brush bar only exists in editing state; [data-canvas] also matches the result comparison canvas, so it cannot tell the states apart
@@ -264,7 +266,7 @@ try {
       (tool && tool.y < 844 ? pass : fail)("phone first screen: tool", tool ? `top ${Math.round(tool.y)}` : "missing");
       const prim = await ppage.locator("button[data-tool-primary]").first().boundingBox();
       (prim && prim.y + prim.height <= 846 ? pass : fail)("phone first screen: primary", prim ? `bottom ${Math.round(prim.y + prim.height)}` : "missing");
-      const tile = ppage.locator(".bench-side button, #tool button", { hasText: /load|sample|demo/i }).first();
+      const tile = ppage.locator("#tool button[data-shipsite-example], [data-shipsite-example]").first();
       if (await tile.count()) await tile.click();
       await ppage.waitForSelector('#tool input[type="range"]', { timeout: 20000 });
       const w = await runToolAndResult(ppage, "phone sample run", 300000);
