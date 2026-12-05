@@ -305,7 +305,7 @@
     "firstScreenBrief": "",
     "brandVoice": {
       "headline": "One brush pass, and the mark is gone.",
-      "lede": "Drop a photo, brush the mark, download it clean — right in your browser, nothing uploaded."
+      "lede": "Drop a photo, brush the mark, download it clean: right in your browser, nothing uploaded."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -951,7 +951,7 @@
       "fallbackQuery": null,
       "treatment": "A wide rounded band one tone step off the paper ground, captioned in one line; it sits under the bench field and never competes with the tool",
       "shape": "wide rounded-corner band, 3:1",
-      "caption": "Photographs on a light table — the bench where marks are found and taken out."
+      "caption": "Photographs on a light table, the bench where marks are found and taken out."
     },
     {
       "path": "/images/section-product-shots.png",

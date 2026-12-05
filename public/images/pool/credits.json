@@ -1,6 +1,27 @@
 {
-  "note": "Spare base-photo pool. Openly licensed (CC0 / CC BY / public domain). Credit the creator as the licence asks whenever a pool photo is published on the site.",
+  "note": "Spare base-photo pool. Openly licensed (CC0 / CC BY / CC BY-SA / public domain, never NC or ND). Credit the creator as the licence asks whenever a pool photo is published on the site.",
   "photos": [
+    {
+      "path": "/images/pool/pool-beach-shore.jpg",
+      "file": "File:Sandy shore.jpg",
+      "creator": "Kaensu",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASandy_shore.jpg"
+    },
+    {
+      "path": "/images/pool/pool-brick-wall.jpg",
+      "file": "File:White wall (Savvino-Storozhevsky Monastery).jpg",
+      "creator": "shakko",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AWhite_wall_(Savvino-Storozhevsky_Monastery).jpg"
+    },
+    {
+      "path": "/images/pool/pool-city-street.jpg",
+      "file": "File:Venezia Venice Italy - Creative Commons by gnuckx (5022883946).jpg",
+      "creator": "gnuckx",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVenezia_Venice_Italy_-_Creative_Commons_by_gnuckx_(5022883946).jpg"
+    },
     {
       "path": "/images/pool/pool-coffee-table.jpg",
       "file": "File:Rochester, United States (Unsplash d44Vd16m0LM).jpg",
@@ -23,6 +44,34 @@
       "source": "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_Hershey_chocolate.jpg"
     },
     {
+      "path": "/images/pool/pool-fabric-textile.jpg",
+      "file": "File:Gorskii 03948u.jpg",
+      "creator": "Sergei Prokudin-Gorskii",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGorskii_03948u.jpg"
+    },
+    {
+      "path": "/images/pool/pool-flower-bouquet.jpg",
+      "file": "File:Root44 25.jpg",
+      "creator": "HelenOnline",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARoot44_25.jpg"
+    },
+    {
+      "path": "/images/pool/pool-food-plate.jpg",
+      "file": "File:HK Shek Tong Tsui Hill Road Treasure Lake Restaurant food baby pork pig meat full dish Aug-2012.JPG",
+      "creator": "Woothauporki",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHK_Shek_Tong_Tsui_Hill_Road_Treasure_Lake_Restaurant_food_baby_pork_pig_meat_full_dish_Aug-2012.JPG"
+    },
+    {
+      "path": "/images/pool/pool-laptop-desk.jpg",
+      "file": "File:Young woman enjoying breakfast while reading a book at a cozy home workspace.jpg",
+      "creator": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AYoung_woman_enjoying_breakfast_while_reading_a_book_at_a_cozy_home_workspace.jpg"
+    },
+    {
       "path": "/images/pool/pool-living-room.jpg",
       "file": "File:Living room (Unsplash).jpg",
       "creator": "Jarosław Ceborski",
@@ -42,6 +91,13 @@
       "creator": "Kenny Muir",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jokulsarlon_lake,_Iceland.jpg"
+    },
+    {
+      "path": "/images/pool/pool-vintage-car.jpg",
+      "file": "File:Yellow vintage car Havana (Unsplash).jpg",
+      "creator": "Wolf Schram wolfbroadcast",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AYellow_vintage_car_Havana_(Unsplash).jpg"
     }
   ]
 }

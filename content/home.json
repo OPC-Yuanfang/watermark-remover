@@ -1,7 +1,7 @@
 {
   "title": "Watermark Remover — Remove Watermarks from Photos Free Online",
   "description": "Remove a watermark from your photo right in your browser. Free, no sign-up, nothing uploaded, and the export carries no added watermark.",
-  "h1": "Watermark Remover — remove watermarks from photos",
+  "h1": "Watermark Remover: remove watermarks from photos",
   "heroText": "Clean logo watermarks, date stamps and text out of your photos right here. Nothing uploads, no sign-up, and the export adds no watermark.",
   "ctas": [
     {
@@ -19,7 +19,7 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Three steps, all of them on this page, and each one finishes in seconds on an ordinary laptop.",
+      "body": "Three steps, all of them on this page, and each one finishes in seconds on an ordinary laptop. A watermark remover that runs on your own device skips the upload entirely, so those seconds are all fill time, not transfer time.",
       "steps": [
         {
           "title": "Add your photo",
@@ -27,11 +27,11 @@
         },
         {
           "title": "Mark the watermark",
-          "body": "Brush over the logo watermark, date stamp or text you want gone — or switch to Auto and let the tool find likely marks and overlay them for you. A rough outline is enough; add to it or erase from it until it covers the mark. The [step-by-step guide](/how-to-remove-watermark-from-photo/) has the brush habits that keep a repair invisible."
+          "body": "Brush over the logo watermark, date stamp or text you want gone, or switch to Auto and let the tool find likely marks and overlay them for you. A rough outline is enough; add to it or erase from it until it covers the mark. The [step-by-step guide](/how-to-remove-watermark-from-photo/) has the brush habits that keep a repair invisible."
         },
         {
           "title": "Export clean",
-          "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size — a photo wider than the 4000px export cap exports at 4000px. The export adds no watermark of its own, so the file is ready to publish as it is."
+          "body": "Compare before and after on the slider, pick PNG, JPG or WebP, and download at the original size. A photo wider than the 4000px export cap exports at 4000px. The export adds no watermark of its own, so the file is ready to publish as it is."
         }
       ]
     },
@@ -53,11 +53,11 @@
     {
       "id": "what-you-can-remove",
       "title": "What you can remove",
-      "body": "Brush the mark, clean it, and compare the before and after at full size before you export.",
+      "body": "Brush the mark, clean it, and compare the before and after at full size before you export. One watermark remover handles all three, and the steps never change from mark to mark.",
       "items": [
         {
           "title": "Logo watermarks",
-          "body": "Semi-transparent or solid marks over a product shot, a screenshot or a portrait — the everyday cleanup the on-device fill handles best."
+          "body": "Semi-transparent or solid marks over a product shot, a screenshot or a portrait: the everyday cleanup the on-device fill handles best."
         },
         {
           "title": "Date stamps",
@@ -65,14 +65,14 @@
         },
         {
           "title": "Text and captions",
-          "body": "Overlaid words, subtitles and trial overlays on screenshots — text a clean fill can take out without touching the subject."
+          "body": "Overlaid words, subtitles and trial overlays on screenshots, text a clean fill can take out without touching the subject."
         }
       ]
     },
     {
       "id": "privacy",
       "title": "Your photo stays yours",
-      "body": "The free run happens on your device, so your file is never uploaded anywhere and there is no account to create — the tool keeps no count of your uses, either. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
+      "body": "The free run happens on your device: this watermark remover never uploads your file, and there is no account to create. The tool keeps no count of your uses, either. Only the paid cloud restoration sends your input to this site's server, does the work your device cannot, and happens only when you choose it.\n\nIf a result looks wrong or a mark will not come out, write through the form on the [contact page](/contact/) and include the photo you put in and the result you expected."
     },
     {
       "id": "faq",
@@ -87,23 +87,23 @@
     },
     {
       "question": "How much does Watermark Remover cost?",
-      "answer": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account, no use count, and an export that adds no watermark. Paid plans are coming soon — they add cloud restorations, batch cleanup and larger exports on top of the free tool. Every plan, price and limit is on the [pricing page](/pricing/)."
+      "answer": "Watermark Remover pricing starts at $0: the browser tool is free, with no account, no use count, and an export that adds no watermark. Paid plans are coming soon. They add cloud restorations, batch cleanup and larger exports on top of the free tool. Every plan, price and limit is on the [pricing page](/pricing/)."
     },
     {
       "question": "Will the removal look natural?",
-      "answer": "Marks over plain or softly graded backgrounds come out seamless in the on-device pass. Marks over detailed textures — grass, water, fabric weave — can keep a faint ghost, because your device rebuilds from limited nearby pixels. That is what the paid cloud model is for: it rebuilds the same patch from far more of the picture, and most hard backgrounds come out with no visible trace."
+      "answer": "Marks over plain or softly graded backgrounds come out seamless in the on-device pass. Marks over detailed textures such as grass, water and fabric weave can keep a faint ghost, because your device rebuilds from limited nearby pixels. That is what the paid cloud model is for: it rebuilds the same patch from far more of the picture, and most hard backgrounds come out with no visible trace."
     },
     {
       "question": "Can I use cleaned photos commercially?",
-      "answer": "If you had the rights to edit the photo, the cleaned file is yours to use the way you used the original — on a store listing, in an ad or in print. The tool changes pixels; it does not create rights you did not have. The [terms page](/terms/) spells out what the tool may and may not be used for."
+      "answer": "If you had the rights to edit the photo, the cleaned file is yours to use the way you used the original, on a store listing, in an ad or in print. The tool changes pixels; it does not create rights you did not have. The [terms page](/terms/) spells out what the tool may and may not be used for."
     },
     {
       "question": "Does it work on phones and tablets?",
-      "answer": "Yes. Because the free tool runs in your browser on your device, it works on a recent phone or tablet as well as a desktop. Large files finish faster on a desktop, and the paid cloud model handles the heavy cases either way."
+      "answer": "Yes. Because the free tool runs in your browser on your device, it works on a recent phone or tablet as well as a desktop. Large files finish faster on a desktop, and the paid cloud model handles the heavy cases either way. A watermark remover with nothing to install is the same tool on every screen: open the page, add the photo, brush, export."
     }
   ],
   "closing": {
-    "text": "That is the whole job: add a photo, brush the mark, export clean — nothing leaves your device.",
+    "text": "That is the whole job: add a photo, brush the mark, export clean, and nothing leaves your device. A watermark remover that lives entirely in a browser tab keeps the loop this short, with nothing to install.",
     "action": {
       "label": "Add a photo to start",
       "href": "#tool"
@@ -140,7 +140,7 @@
             "name": "How much does Watermark Remover cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Watermark Remover pricing starts at $0 — the browser tool is free, with no account and no use count. Paid plans are coming soon; they add cloud restorations, batch cleanup and larger exports."
+              "text": "Watermark Remover pricing starts at $0: the browser tool is free, with no account and no use count. Paid plans are coming soon. They add cloud restorations, batch cleanup and larger exports."
             }
           }
         ]

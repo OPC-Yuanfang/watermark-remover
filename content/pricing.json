@@ -18,7 +18,7 @@
       "items": [
         {
           "title": "Free",
-          "body": "The browser tool itself. No account, no count and nothing to buy — the paid plans add to it."
+          "body": "The browser tool itself. No account, no count and nothing to buy: the paid plans add to it."
         },
         {
           "title": "Pro",
@@ -38,7 +38,7 @@
         },
         {
           "title": "Cloud Pass",
-          "body": "One payment, one window of use — sized for a single big clearing job or a seasonal restock. Never renews."
+          "body": "One payment, one window of use, sized for a single big clearing job or a seasonal restock. Never renews."
         }
       ]
     },
@@ -71,10 +71,10 @@
           {
             "cells": [
               "Yearly option",
-              "—",
+              "None",
               "$6/mo, billed $72 yearly",
               "$16.67/mo, billed $200 yearly",
-              "—"
+              "None"
             ],
             "status": "working",
             "recordKey": "cmp-annual",
@@ -134,7 +134,7 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "How payment, renewal and cancellation work — the short answers below."
+      "body": "How payment, renewal and cancellation work: the short answers below."
     }
   ],
   "faq": [

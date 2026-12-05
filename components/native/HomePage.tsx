@@ -99,7 +99,7 @@ function ProofPair() {
           ))}
           <img
             src="/images/made-clean-desk-corner.jpg"
-            alt="After: the same top-left corner after the tool's fill rebuilt the pixels — the caption mark is gone"
+            alt="After: the same top-left corner after the tool's fill rebuilt the pixels: the caption mark is gone"
             width={1600}
             height={1068}
             loading="lazy"
@@ -167,7 +167,7 @@ export default function HomePage() {
             <PlannedPhoto
               src="/images/hero-reveal-bench.png"
               alt="Hands sorting printed photographs over a light table in a dim room"
-              caption="Photographs on a light table — the bench where marks are found and taken out."
+              caption="Photographs on a light table, the bench where marks are found and taken out."
               ratio="3 / 1"
               className="bench-photo"
             />

@@ -20,7 +20,7 @@ const primary = {
   footerUpdated: "Content last updated",
   signOut: "Sign out",
   comingSoon: "Coming soon",
-  brandHome: "Watermark Remover — free browser tool",
+  brandHome: "Watermark Remover: free browser tool",
   lastUpdated: "Last updated {date}",
 
   // ---- tool: input ----
@@ -28,7 +28,7 @@ const primary = {
   dropTitle: "Drop your photo here",
   dropOr: "or",
   dropBrowse: "Choose photo",
-  dropFormats: "JPG, PNG or WebP up to 4000px — drag, choose or paste.",
+  dropFormats: "JPG, PNG or WebP up to 4000px: drag, choose or paste.",
   privacyLine: "Your photo never uploads.",
   fileInputLabel: "Choose a photo to clean",
   photoLoaded: "Photo loaded. Brush over the mark you want gone.",
@@ -40,11 +40,11 @@ const primary = {
   primaryWorking: "Removing the mark…",
 
   // ---- tool: errors ----
-  errorNoPhoto: "Add a photo to start — the tool needs a picture before it can remove a mark.",
+  errorNoPhoto: "Add a photo to start: the tool needs a picture before it can remove a mark.",
   errorNotImage: "That file is not a photo this tool can read. Try a JPG, PNG or WebP image.",
   errorTooBig: "That photo is over {limit}. Trim it or pick a smaller file.",
-  errorNoMask: "Brush over the mark first — the pink overlay shows what gets rebuilt.",
-  overSizeWarning: "Photo is {w}px — over the free {cap}px export cap.",
+  errorNoMask: "Brush over the mark first: the pink overlay shows what gets rebuilt.",
+  overSizeWarning: "Photo is {w}px: over the free {cap}px export cap.",
   overSizeDownscale: "Continue at {cap}px",
   overSizePlans: "Full-size export needs a cloud plan",
 
@@ -59,21 +59,21 @@ const primary = {
   clearMarks: "Clear marks",
   moreOptions: "More options",
   markModeLabel: "How do you want to mark it?",
-  markModeManual: "Manual — I brush the mark myself",
-  markModeAuto: "Auto — find the mark for me",
+  markModeManual: "Manual: I brush the mark myself",
+  markModeAuto: "Auto: find the mark for me",
   autoRun: "Find the mark",
-  autoFound: "Found {count} likely mark region{s} — the pink overlay shows where. Add to it or erase from it, then remove.",
+  autoFound: "Found {count} likely mark region{s}: the pink overlay shows where. Add to it or erase from it, then remove.",
   autoNone: "No obvious mark found. Brush over it yourself, then remove.",
   autoNoneResult:
     "No obvious mark found, so the photo came back unchanged. Brush over the mark and remove again.",
-  editHint: "Paint over the mark — or pick Auto — then press Remove the mark.",
-  loadFailed: "That sample did not load — try again, or pick another one.",
+  editHint: "Paint over the mark, or pick Auto, then press Remove the mark.",
+  loadFailed: "That sample did not load: try again, or pick another one.",
   faqHeading: "Frequently asked questions",
   maskHint: "A rough outline is enough.",
   canvasLabel: "Your photo with the brush overlay",
   brushGroupLabel: "Paint or erase the mask",
-  toolFailed: "Something went wrong while rebuilding that patch — try again, or brush a slightly wider outline.",
-  cancelledNote: "Cancelled — your marks are still here.",
+  toolFailed: "Something went wrong while rebuilding that patch: try again, or brush a slightly wider outline.",
+  cancelledNote: "Cancelled: your marks are still here.",
 
   // ---- tool: working ----
   stageRead: "Reading the photo",
@@ -84,7 +84,7 @@ const primary = {
   runEstimate: "About {lo}–{hi} s on an ordinary laptop.",
 
   // ---- tool: result ----
-  resultCaption: "Cleaned photo — drag the divider to compare.",
+  resultCaption: "Cleaned photo: drag the divider to compare.",
   before: "Before",
   after: "After",
   download: "Download clean photo",
@@ -94,8 +94,8 @@ const primary = {
   originalKept: "Original size kept",
   startOver: "Start over",
   nextStepBrush: "Still a trace? Brush it and remove again",
-  secondPassHint: "The cleaned photo is now the working copy — brush any patch that still shows a mark.",
-  cloudLine: "Busy texture under the patch — the paid cloud model handles tough marks better.",
+  secondPassHint: "The cleaned photo is now the working copy: brush any patch that still shows a mark.",
+  cloudLine: "Busy texture under the patch: the paid cloud model handles tough marks better.",
   cloudLink: "See cloud plans",
 
   // ---- tool: samples ----
@@ -133,7 +133,7 @@ const primary = {
   mostPopular: "Best value",
   unitPrice: "≈ {price} per cloud restoration",
   priceOnce: "one-time",
-  planIncTool: "The full browser tool — free, no account",
+  planIncTool: "The full browser tool: free, no account",
   planIncBatchFree: "Processes one photo at a time",
   planIncBatchAny: "Up to {n} photos per batch",
   planIncBatchPass: "Batches of up to {n} photos",
@@ -155,7 +155,7 @@ const primary = {
   pricePerMo: "/mo",
   planIntroNote: "First month for new customers",
   seePlans: "See plans",
-  accountNoPlan: "Free — the browser tool, nothing to manage yet",
+  accountNoPlan: "Free: the browser tool, nothing to manage yet",
   renewNote: "Subscriptions renew at the listed price until you cancel. Cancel any time from your account page.",
   renewNoteLink: "Read the refund & cancellation policy",
   compareHeading: "Plans side by side",
@@ -166,13 +166,13 @@ const primary = {
   formMessage: "Your message",
   formSend: "Send message",
   formSending: "Sending…",
-  formSent: "Thanks — your message is with the site owner. Replies go to {email}.",
+  formSent: "Thanks, your message is with the site owner. Replies go to {email}.",
   formFailed: "That did not go through: {detail}",
   formRequired: "Both an email and a message, please.",
 
   // ---- account ----
   accountLoading: "Checking your session…",
-  accountSignedOut: "The free tool needs no account. Sign-in arrives with the first paid plan — until checkout opens, this page shows what the account area will hold.",
+  accountSignedOut: "The free tool needs no account. Sign-in arrives with the first paid plan, and until checkout opens, this page shows what the account area will hold.",
   accountError: "Your account could not be loaded: {detail}",
   accountSessionExpired: "Your session expired. Sign in again to continue.",
   accountPlan: "Plan",
@@ -186,7 +186,7 @@ const primary = {
   openTool: "Open the tool",
   navMain: "Main navigation",
   footerBlurb:
-    "Remove watermarks, date stamps and text from photos right in the browser — the free tool keeps your file on your own device.",
+    "Remove watermarks, date stamps and text from photos right in the browser: the free tool keeps your file on your own device.",
   dismiss: "Dismiss",
 } satisfies Record<string, string>;
 

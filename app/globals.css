@@ -49,7 +49,7 @@
   padding-inline: clamp(16px, 4vw, 32px);
 }
 .reading {
-  max-width: 72ch;
+  max-width: 60ch;
   margin-inline: auto;
 }
 .reading-wide {
@@ -951,7 +951,7 @@ select.field {
 
 /* prose (privacy, legal) */
 .prose {
-  max-width: 72ch;
+  max-width: 60ch;
 }
 .prose > * + * {
   margin-top: 1em;
@@ -987,7 +987,7 @@ select.field {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 76ch;
+  max-width: 64ch;
   margin-inline: auto;
 }
 .faq-item {
@@ -1495,7 +1495,7 @@ table.account-table td {
 .footer-brand p {
   font-size: 0.92rem;
   color: var(--bench-faint);
-  max-width: 34ch;
+  max-width: 40ch;
   margin: 10px 0 0;
   line-height: 1.55;
 }
@@ -1530,12 +1530,13 @@ table.account-table td {
   font-size: 0.9rem;
   line-height: 1.6;
   color: var(--bench-faint);
-  max-width: 88ch;
+  max-width: 62ch;
 }
 .footer-line {
   margin-top: 18px;
   font-size: 0.9rem;
   color: var(--bench-faint);
+  max-width: 60ch;
 }
 
 /* ---------- motion ---------- */
@@ -1852,7 +1853,7 @@ table.account-table td {
 
 /* FAQ items share the reading column the section heads use. */
 .faq-list {
-  max-width: 72ch;
+  max-width: 64ch;
   margin-inline: auto;
 }
 
