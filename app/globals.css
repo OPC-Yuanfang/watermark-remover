@@ -1054,10 +1054,48 @@ select.field {
 
 /* ---------- pricing ---------- */
 .page-hero-tight .container {
-  padding-block: clamp(24px, 3.4vw, 40px);
+  padding-block: clamp(10px, 1.6vw, 18px);
 }
 .page-hero-tight h1 {
+  margin-bottom: 6px;
+}
+.section-plans {
+  padding-block: clamp(8px, 1.4vw, 14px) clamp(48px, 7vw, 72px);
+}
+.section-plans .section-head {
   margin-bottom: 8px;
+}
+.section-plans .billing-toggle {
+  margin-bottom: 10px;
+}
+.plan-grid-monthly .plan-card {
+  padding: 12px;
+  gap: 5px;
+}
+.plan-grid-monthly .plan-card h2 {
+  font-size: 1.15rem;
+}
+.plan-grid-monthly .plan-price {
+  gap: 2px;
+}
+.plan-grid-monthly .plan-price .price-after,
+.plan-grid-monthly .plan-price .price-save {
+  line-height: 1.3;
+}
+.plan-grid-monthly .plan-price .price-now {
+  font-size: 1.5rem;
+}
+.plan-grid-monthly .plan-for {
+  line-height: 1.5;
+}
+.plan-grid-monthly .plan-includes {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  gap: 4px;
+}
+.plan-grid-monthly .plan-card .btn {
+  min-height: 44px;
+  padding-block: 8px;
 }
 .billing-toggle {
   display: flex;
@@ -1103,7 +1141,14 @@ select.field {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .plan-grid-monthly {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+@media (max-width: 1080px) {
+  .plan-grid-monthly {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(18px, 2.6vw, 28px);
+  }
 }
 .plan-grid:not(.plan-grid-annual) .plan-for {
   font-size: 0.85rem;
