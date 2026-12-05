@@ -246,7 +246,7 @@ export default function PricingPage({ content }: { content?: unknown }) {
         </div>
 
         {plansSection ? (
-          <section className="section" id={plansSection.id}>
+          <section className="section section-plans" id={plansSection.id}>
             <div className="container">
               <div className="section-head">
                 <h2>{plansSection.title}</h2>
