@@ -72,24 +72,28 @@
   ],
   "faq": [
     {
-      "question": "Does the watermark need to be a specific size or type?",
-      "answer": "No. Any mark you can cover with the brush — a logo, a date stamp, overlaid text, a small object — can be filled, because inpainting works from the surrounding photo rather than from anything about the mark itself."
+      "answer": "No. Any mark you can cover with the brush — a logo, a date stamp, overlaid text, a small object — can be filled, because inpainting works from the surrounding photo rather than from anything about the mark itself.",
+      "question": "Does the watermark need to be a specific size or type?"
     },
     {
-      "question": "Will the result look different from the rest of the photo?",
-      "answer": "Not on typical photos. The fill is built from the texture around the mark, so tone and pattern carry through. On busy textures like grass or foliage a faint trace can remain, and a second pass over just that patch usually settles it."
+      "answer": "Not on typical photos. The fill is built from the texture around the mark, so tone and pattern carry through. On busy textures like grass or foliage a faint trace can remain, and a second pass over just that patch usually settles it.",
+      "question": "Will the result look different from the rest of the photo?"
     },
     {
-      "question": "Can I undo a fill I don't like?",
-      "answer": "Yes. Each fill only replaces the pixels you marked, so you can brush that patch again and run a new fill over it — the rest of the photo stays exactly as it was."
+      "answer": "Yes. Each fill only replaces the pixels you marked, so you can brush that patch again and run a new fill over it — the rest of the photo stays exactly as it was.",
+      "question": "Can I undo a fill I don't like?"
     },
     {
-      "question": "Does it cost anything?",
-      "answer": "The fill in your browser is free and needs no account. The only paid option is the optional cloud restoration for tough marks on busy backgrounds, and you choose it after seeing your free result."
+      "answer": "The fill in your browser is free and needs no account. The only paid option is the optional cloud restoration for tough marks on busy backgrounds, and you choose it after seeing your free result.",
+      "question": "Does it cost anything?"
     },
     {
-      "question": "Why not just blur or crop the watermark out?",
-      "answer": "Cropping only works when the mark sits at the very edge, and it throws away part of the photo. Blurring leaves an obvious smudge where the mark was. The fill does neither: it rebuilds the marked pixels from the texture around them, so the photo keeps its full size and the patched area blends with the rest of the picture."
+      "answer": "Cropping only works when the mark sits at the very edge, and it throws away part of the photo. Blurring leaves an obvious smudge where the mark was. The fill does neither: it rebuilds the marked pixels from the texture around them, so the photo keeps its full size and the patched area blends with the rest of the picture.",
+      "question": "Why not just blur or crop the watermark out?"
+    },
+    {
+      "answer": "It follows the same idea — rebuilding the marked area from the pixels around it — but it runs in your browser with nothing to install, your photo never leaves your device, and the free run needs no account. Photoshop offers more manual control for complex scenes; for everyday marks on ordinary photos, the browser fill is the quicker route.",
+      "question": "How is this different from Photoshop's content-aware fill?"
     }
   ]
 }
