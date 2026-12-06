@@ -12,6 +12,7 @@ import RefundPolicyPage from "./RefundPolicyPage";
 import TermsPage from "./TermsPage";
 import HowItWorksPage from "./HowItWorksPage";
 import HowToRemoveWatermarkPage from "./HowToRemoveWatermarkPage";
+import RemoveTimestampFromPhotoPage from "./RemoveTimestampFromPhotoPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -28,6 +29,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/how-it-works/": HowItWorksPage,
   "/how-to-remove-watermark-from-photo/": HowToRemoveWatermarkPage,
+  "/remove-timestamp-from-photo/": RemoveTimestampFromPhotoPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund-policy/": RefundPolicyPage,

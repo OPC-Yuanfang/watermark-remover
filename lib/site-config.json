@@ -19,6 +19,10 @@
       "href": "/how-to-remove-watermark-from-photo/"
     },
     {
+      "label": "Remove a timestamp",
+      "href": "/remove-timestamp-from-photo/"
+    },
+    {
       "label": "Pricing",
       "href": "/pricing/"
     }
@@ -224,6 +228,17 @@
       "navLabel": "How to remove watermarks",
       "lastModified": "2026-12-01",
       "canonical": "/how-to-remove-watermark-from-photo/"
+    },
+    {
+      "path": "/remove-timestamp-from-photo/",
+      "contentKey": "remove-timestamp-from-photo",
+      "role": "guide",
+      "title": "How to Remove a Timestamp from a Photo (Free, No Signup)",
+      "description": "Remove a date or timestamp from a photo free in your browser: brush over the digits, AI rebuilds the background, and you download the clean photo — no signup.",
+      "index": true,
+      "navLabel": "Remove a timestamp",
+      "lastModified": "2026-12-06",
+      "canonical": "/remove-timestamp-from-photo/"
     }
   ],
   "navGroups": [],
@@ -1250,6 +1265,10 @@
         {
           "label": "How to remove watermarks",
           "href": "/how-to-remove-watermark-from-photo/"
+        },
+        {
+          "label": "Remove a timestamp",
+          "href": "/remove-timestamp-from-photo/"
         },
         {
           "label": "Contact",

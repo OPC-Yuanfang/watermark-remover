@@ -1,0 +1,68 @@
+{
+  "title": "How to Remove a Timestamp from a Photo (Free, No Signup)",
+  "description": "Remove a date or timestamp from a photo free in your browser: brush over the digits, AI rebuilds the background, and you download the clean photo — no signup.",
+  "h1": "How to Remove a Timestamp from a Photo (Free, In Your Browser)",
+  "heroText": "That orange date in the corner of an old photo is burned into the pixels, but it doesn't have to stay there. Brush over the digits, let the fill rebuild the background behind them, and download the clean photo — free, with no signup, right here in your browser.",
+  "ctas": [
+    {
+      "label": "Remove a timestamp now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-timestamps-are",
+      "title": "What a timestamp actually is",
+      "body": "Old cameras and early camera phones printed the date and time straight onto the image as they saved it. That's why the stamp survives copying, sharing and scanning: it isn't a layer you can switch off, it's part of the picture now, digit by digit.\n\nBecause it's baked into the pixels, removing it means filling the space where the digits sit — the same inpainting used for any watermark. Cropping the corner off works only when the stamp hugs the very edge, and it costs you part of the photo. Filling keeps the frame whole and rebuilds what was behind the digits from the photo around them. If you want the theory behind that fill, [how watermark removal works](/how-it-works/) explains it in a few paragraphs; this page stays on the task."
+    },
+    {
+      "id": "steps",
+      "title": "Remove the timestamp, step by step",
+      "body": "The whole job takes about a minute and runs on your device: your photo never uploads, the fill is free, and there's no account to create at any point. Here's the flow.",
+      "items": [
+        {
+          "title": "1. Open the photo",
+          "body": "Drop your JPG, PNG or WebP into the editor on the home page. It opens in your browser — nothing is sent anywhere."
+        },
+        {
+          "title": "2. Brush over the orange digits",
+          "body": "Paint a rough outline that covers every digit completely, with the brush reaching just past their edges. A wobbly outline is fine; missing a sliver of a digit is what leaves a trace."
+        },
+        {
+          "title": "3. Run the fill",
+          "body": "One click rebuilds the marked area from the surrounding photo — the sky gradient continues, the wall texture carries through — and the stamp is gone."
+        },
+        {
+          "title": "4. Download the clean photo",
+          "body": "Check the patch up close, then download at the original size with no added watermark."
+        }
+      ]
+    },
+    {
+      "id": "best-results",
+      "title": "Getting the cleanest result by scene",
+      "body": "The fill is only as good as the texture it has to continue, which is why the same stamp cleans up differently depending on what sits behind it.\n\nSkies, plain walls, water and skin are the friendly cases: their patterns are smooth or regular enough that the rebuilt patch blends in. Whatever the scene, the technique stays the same — brush slightly wider than the digits so nothing peeks out, but keep the strokes tight, because a much larger brush asks the fill to invent more texture than the photo around it can supply. If a spot comes out faintly smudged, go over just that patch a second time; each pass rebuilds only the small area you re-brush, and most stubborn spots settle there."
+    },
+    {
+      "id": "dates-and-other-marks",
+      "title": "Dates, timestamps, text and logos: one flow",
+      "body": "Removing a date from a photo is the same job as removing a timestamp — the words just describe the same burnt-in digits differently, and the brush doesn't care which you call it.\n\nThe same flow also clears any overlaid text or a logo watermark: brush over the mark, run the fill, download. So once you've cleaned the stamp off one photo, you already know how to handle a caption someone added or a watermark on another. The full walkthrough in [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) covers the same four moves from the watermark side, including auto mode for marks the tool can find on its own."
+    },
+    {
+      "id": "traces",
+      "title": "When traces remain",
+      "body": "A very large stamp over a busy texture — foliage, gravel, patterned fabric — can leave a faint mark where the rebuilt pattern doesn't quite line up with its surroundings.\n\nThat usually settles with a second, tighter pass over just the trace. If a trace survives that, [open the tool](/) and try the stamp on the strongest texture in the photo first: a quick patch there tells you in seconds how the whole stamp will behave."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the timestamp really gone from the file I download?",
+      "answer": "Yes. The fill replaces the pixels where the digits were, so the exported photo contains no stamp at all — not a faded one, not one hidden under a new watermark."
+    },
+    {
+      "question": "Does it work on stamps from phones as well as old cameras?",
+      "answer": "Both. Any date or time printed into the image by the device that took it can be brushed out the same way, whatever the camera or phone that put it there."
+    }
+  ]
+}
