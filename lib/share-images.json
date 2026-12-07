@@ -1,1 +1,8 @@
-{}
+{
+  "/images/hero-reveal-bench.png": {
+    "src": "/images/derived/share/hero-reveal-bench.3be655ff.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "3be655ff4157e1cb56ae61ca63052ae80daf347e369fcf1a604543e33e9d01d8"
+  }
+}
