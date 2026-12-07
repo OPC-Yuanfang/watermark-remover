@@ -6,1191 +6,342 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Watermark Remover — Remove Watermarks from Photos Online, Free",
-    "description": "Free watermark remover that runs in your browser. No sign-up, nothing uploaded, and no added watermark on your download. Paid plans add a stronger cloud model for tough cases.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "ec8c1adcafda799430848099ac4dca8397512650d6083928059038bc8c1160fa",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:d4629f43fcb16c0bec282fcfed96aa3e6686f5682029999adae3814ac3371ee9",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Watermark Remover Pricing & Plans",
-    "description": "See Watermark Remover plans: the free in-browser tool, Pro and Studio cloud image plans, and a 30-day Cloud Pass. Secure checkout, cancel anytime.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "a1ac63b86413541d468406357e2a4435df64c66480e0dd1c88938995e515dbf9",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:64e1641604a74bce2f1abdc6aa00d589a76743fa64827b509c8c32a0d090bd82",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/how-it-works/",
-    "contentKey": "how-it-works",
-    "title": "How Does Watermark Removal Work? Watermark Remover",
-    "description": "Watermark Remover explains how watermark removal works: free in-browser cleanup on your device, and an optional cloud model for harder marks. No sign-up.",
-    "index": true,
-    "canonical": "/how-it-works/",
-    "navLabel": "How it works",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/how-it-works/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "89ec510dc0d6264984d4c38efc93c14a0767d32175dbd36dd8afe024a3df4542",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e17fa36dd292a6919a5172b8a9ff297a6aae575b137e9c029cba19a14efe12ab",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/how-to-remove-watermark-from-photo/",
-    "contentKey": "how-to-remove-watermark-from-photo",
-    "title": "How to Remove a Watermark from a Photo Online for Free",
-    "description": "Remove a watermark from a photo free in your browser: logo marks, text and date stamps, step by step, with the clean image saved at original resolution.",
-    "index": true,
-    "canonical": "/how-to-remove-watermark-from-photo/",
-    "navLabel": "Remove a watermark",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/how-to-remove-watermark-from-photo/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "f86f1a8493397b061d0fa54de545ba94376218afec5ab06791370c6b88e3f5f5",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7d50a5ff3c55523a9a551cbcd800ae6775da331e578c10a4b69ec15e93a83196",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/remove-timestamp-from-photo/",
-    "contentKey": "remove-timestamp-from-photo",
-    "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
-    "description": "Remove a date or time stamp from a photo free, in your browser. Four steps, nothing uploaded, and the cleaned photo keeps its original resolution. No sign-up.",
-    "index": true,
-    "canonical": "/remove-timestamp-from-photo/",
-    "navLabel": "Remove a timestamp",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/remove-timestamp-from-photo/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3b5a4dc53670419376cb53cd7be1df7b0e39ef17ed621f38965314c2df1a089e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:1ed27a9695fc98257f5bf089c318447a82b417539473f0483cebb79ee5a1db87",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service — Watermark Remover",
-    "description": "The terms that apply when you use Watermark Remover: free browser use, paid cloud images, your responsibilities for image rights, and limits of liability.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "981714ed234e925b087ae178eafaab4b69174082742393c00699fc2f386ae90b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:8f8de1ce4638123b0fc3febab6bdbe458bea86b178b2f9508d09c8ebf30f1cb1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/refund-policy/",
-    "contentKey": "refund-policy",
-    "title": "Refund & Cancellation Policy — Watermark Remover",
-    "description": "How to cancel a Watermark Remover plan and when a refund is granted: subscription cancellations, first-month offer terms, and one-time passes.",
-    "index": false,
-    "canonical": "/refund-policy/",
-    "navLabel": "Refund policy",
-    "role": "legal",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund-policy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "92625a8e88411f5ec691d85762a6316f22d58b6b230ee4419aed6aa3739633e3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:f57a9ea5c0e90811a9c544a9d2aec0e591178746bbb168fde8d75e672e3f432d",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Us — Watermark Remover",
-    "description": "Reach the owner of Watermark Remover through the message form: wrong results, billing and refund requests, privacy questions, or feature ideas.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "488ab7887fda36c924ac73a31314b67bccb89176b8f26c4878e02d37e74d2a8b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4d3beef056d5e42bd2156ff9a75c26bae47ee223cd1adcd8637b683cd1ca2932",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-07"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Watermark Remover — Remove Watermarks from Photos Online, Free",
+      "description": "Free watermark remover that runs in your browser. No sign-up, nothing uploaded, and no added watermark on your download. Paid plans add a stronger cloud model for tough cases.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "ec8c1adcafda799430848099ac4dca8397512650d6083928059038bc8c1160fa",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:d4629f43fcb16c0bec282fcfed96aa3e6686f5682029999adae3814ac3371ee9",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Watermark Remover Pricing & Plans",
+      "description": "See Watermark Remover plans: the free in-browser tool, Pro and Studio cloud image plans, and a 30-day Cloud Pass. Secure checkout, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "a1ac63b86413541d468406357e2a4435df64c66480e0dd1c88938995e515dbf9",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:64e1641604a74bce2f1abdc6aa00d589a76743fa64827b509c8c32a0d090bd82",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "title": "How Does Watermark Removal Work? Watermark Remover",
+      "description": "Watermark Remover explains how watermark removal works: free in-browser cleanup on your device, and an optional cloud model for harder marks. No sign-up.",
+      "index": true,
+      "canonical": "/how-it-works/",
+      "navLabel": "How it works",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/how-it-works/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "89ec510dc0d6264984d4c38efc93c14a0767d32175dbd36dd8afe024a3df4542",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e17fa36dd292a6919a5172b8a9ff297a6aae575b137e9c029cba19a14efe12ab",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/how-to-remove-watermark-from-photo/",
+      "contentKey": "how-to-remove-watermark-from-photo",
+      "title": "How to Remove a Watermark from a Photo Online for Free",
+      "description": "Remove a watermark from a photo free in your browser: logo marks, text and date stamps, step by step, with the clean image saved at original resolution.",
+      "index": true,
+      "canonical": "/how-to-remove-watermark-from-photo/",
+      "navLabel": "Remove a watermark",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/how-to-remove-watermark-from-photo/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f86f1a8493397b061d0fa54de545ba94376218afec5ab06791370c6b88e3f5f5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7d50a5ff3c55523a9a551cbcd800ae6775da331e578c10a4b69ec15e93a83196",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/remove-timestamp-from-photo/",
+      "contentKey": "remove-timestamp-from-photo",
+      "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
+      "description": "Remove a date or time stamp from a photo free, in your browser. Four steps, nothing uploaded, and the cleaned photo keeps its original resolution. No sign-up.",
+      "index": true,
+      "canonical": "/remove-timestamp-from-photo/",
+      "navLabel": "Remove a timestamp",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/remove-timestamp-from-photo/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3b5a4dc53670419376cb53cd7be1df7b0e39ef17ed621f38965314c2df1a089e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:1ed27a9695fc98257f5bf089c318447a82b417539473f0483cebb79ee5a1db87",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service — Watermark Remover",
+      "description": "The terms that apply when you use Watermark Remover: free browser use, paid cloud images, your responsibilities for image rights, and limits of liability.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "981714ed234e925b087ae178eafaab4b69174082742393c00699fc2f386ae90b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8f8de1ce4638123b0fc3febab6bdbe458bea86b178b2f9508d09c8ebf30f1cb1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/refund-policy/",
+      "contentKey": "refund-policy",
+      "title": "Refund & Cancellation Policy — Watermark Remover",
+      "description": "How to cancel a Watermark Remover plan and when a refund is granted: subscription cancellations, first-month offer terms, and one-time passes.",
+      "index": false,
+      "canonical": "/refund-policy/",
+      "navLabel": "Refund policy",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund-policy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "92625a8e88411f5ec691d85762a6316f22d58b6b230ee4419aed6aa3739633e3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f57a9ea5c0e90811a9c544a9d2aec0e591178746bbb168fde8d75e672e3f432d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Us — Watermark Remover",
+      "description": "Reach the owner of Watermark Remover through the message form: wrong results, billing and refund requests, privacy questions, or feature ideas.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "488ab7887fda36c924ac73a31314b67bccb89176b8f26c4878e02d37e74d2a8b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4d3beef056d5e42bd2156ff9a75c26bae47ee223cd1adcd8637b683cd1ca2932",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-07"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "How it works",
-    "href": "/how-it-works/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "How it works",
+      "href": "/how-it-works/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#10141f",
-  "surface": "#1a2233",
-  "text": "#f2f5f8",
-  "accent": "#e84855",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A bench layout: one committed dark field, the tool card as t",
-  "navigationModel": "Slim header: brand mark and wordmark left, three grouped lin",
-  "heroComposition": "Display headline and one lede on the slate-ink field at the",
-  "radiusFamily": "One 14px family for cards and the tool card; nested controls",
-  "buttonGeometry": "Filled rounded rectangles, 48px minimum height; exactly one",
-  "surfaceTreatment": "Cards sit as flat fills one tone step off the slate-ink grou",
-  "backgroundTexture": "None — flat committed darkroom ground; the only texture is t",
-  "dataDisplay": "Facts as labelled rows with quiet left labels and right-alig",
-  "iconLanguage": "Sparse 2px-stroke line marks drawn in the palette ink — uplo",
-  "sectionSequence": [
-    "tool-first-first-screen",
-    "how-it-works-in-four-steps",
-    "what-it-removes",
-    "where-the-file-goes-privacy",
-    "remaining-questions-faq",
-    "back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The reveal sweep: on success, the red edge crosses the resul",
-    "Progress that names the stage in words with one bar and step",
-    "A press answers with a 2px deeper edge or a 0.98 scale, 125m"
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#10141f",
     "surface": "#1a2233",
     "text": "#f2f5f8",
     "accent": "#e84855",
-    "secondary": "#9ad1c7",
-    "gradient": {
-      "angle": 195,
-      "from": "#2a1a25",
-      "to": "#51242f"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A bench layout: one committed dark field, the tool card as t",
+    "navigationModel": "Slim header: brand mark and wordmark left, three grouped lin",
+    "heroComposition": "Display headline and one lede on the slate-ink field at the",
+    "radiusFamily": "One 14px family for cards and the tool card; nested controls",
+    "buttonGeometry": "Filled rounded rectangles, 48px minimum height; exactly one",
+    "surfaceTreatment": "Cards sit as flat fills one tone step off the slate-ink grou",
+    "backgroundTexture": "None — flat committed darkroom ground; the only texture is t",
+    "dataDisplay": "Facts as labelled rows with quiet left labels and right-alig",
+    "iconLanguage": "Sparse 2px-stroke line marks drawn in the palette ink — uplo",
+    "sectionSequence": [
+      "tool-first-first-screen",
+      "how-it-works-in-four-steps",
+      "what-it-removes",
+      "where-the-file-goes-privacy",
+      "remaining-questions-faq",
+      "back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The reveal sweep: on success, the red edge crosses the resul",
+      "Progress that names the stage in words with one bar and step",
+      "A press answers with a 2px deeper edge or a 0.98 scale, 125m"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#10141f",
+      "surface": "#1a2233",
+      "text": "#f2f5f8",
+      "accent": "#e84855",
+      "secondary": "#9ad1c7",
+      "gradient": {
+        "angle": 195,
+        "from": "#2a1a25",
+        "to": "#51242f"
+      },
+      "font": "'Public Sans',sans-serif",
+      "headingFont": "'Schibsted Grotesk',sans-serif"
     },
-    "font": "'Public Sans',sans-serif",
-    "headingFont": "'Schibsted Grotesk',sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "Display headline on the committed slate-ink field, left-alig",
-    "tool": "One bounded surface card holding the whole loop; the brighte",
-    "upload": "A bordered drop zone with a visible 2px edge at 3:1 (#4a5b82",
-    "cards": "Flat tone-step blocks, headings at text size, no icon tiles",
-    "media": "Quiet rounded photographs, dimmed one step into the ground,",
-    "button": "The primary is the one reveal-red filled box with ink label;"
-  },
-  "aestheticDirection": "darkroom bench",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "Display headline on the committed slate-ink field, left-alig",
+      "tool": "One bounded surface card holding the whole loop; the brighte",
+      "upload": "A bordered drop zone with a visible 2px edge at 3:1 (#4a5b82",
+      "cards": "Flat tone-step blocks, headings at text size, no icon tiles",
+      "media": "Quiet rounded photographs, dimmed one step into the ground,",
+      "button": "The primary is the one reveal-red filled box with ink label;"
     },
-    "headingTracking": "-0.02em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your photo, minus the mark.",
-    "lede": "Drop in a photo, wipe the watermark, and download it at full resolution — free, in your browser, nothing uploaded."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "darkroom bench",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.15
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "display headline on the committed slate-ink field, one lede",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "tool",
-                "variant": "one bounded bench card holding the whole loop: drop zone, pr",
-                "collapse": "stack",
-                "capability": "local-remover"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "four plainly numbered steps at text size",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "variant": "quiet rounded photograph with a one-line caption",
-                "source": "how-it-works"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "flat tone-step panels, headings at text size",
-                "source": "what-you-can-remove"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "quiet rounded photograph with a one-line caption",
-                "source": "what-you-can-remove"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "source": "privacy"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "quiet rounded photograph, dimmed one step into the ground",
-                "source": "privacy"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "faq",
-                "variant": "question list, first answer expanded",
-                "source": "faq"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "actions",
-                "variant": "one action in the tool's own verb, linking to the tool secti",
-                "source": "closing"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.02em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "short headline over the plans",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph of a small seller at their desk",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "four plan cards side by side, Free quieter, Pro highlighted,",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "table",
-                  "variant": "one comparison table, mobilePresentation cards",
-                  "source": "comparison"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "faq",
-                  "source": "faq"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your photo, minus the mark.",
+      "lede": "Drop in a photo, wipe the watermark, and download it at full resolution — free, in your browser, nothing uploaded."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/how-it-works/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "reading column on the container's left edge",
-                  "source": "direct-answer"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "inpainting-explained"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph with a one-line caption",
-                  "source": "inpainting-explained"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "browser-privacy"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph, dimmed one step",
-                  "source": "browser-privacy"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "limits"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "faq",
-                  "source": "faq"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/how-to-remove-watermark-from-photo/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "reading column",
-                  "source": "quick-answer"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "numbered steps at text size",
-                  "source": "steps"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph with a one-line caption",
-                  "source": "watermark-types"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "watermark-types"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "manual-editors"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "faq",
-                  "source": "faq"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/remove-timestamp-from-photo/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "reading column",
-                  "source": "why-timestamps-show-up"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph of the instant camera",
-                  "source": "why-timestamps-show-up"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "numbered steps at text size",
-                  "source": "steps"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "before-you-publish"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "flat tone-step panels linking the sibling guides",
-                  "source": "related-jobs"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "what to send and when to expect an answer",
-                  "source": "what-to-include"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph",
-                  "source": "what-to-include"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-the-site-cannot-help-with"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "short page headline",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "quiet rounded photograph",
-                  "source": "what-you-see"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "dataGrid",
-                  "variant": "labelled fact rows: plan, monthly cloud images left, renewal",
-                  "source": "what-you-see"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "manage-subscription"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "free-reminder"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "plain legal document in the site's type and palette",
-                  "source": "what-the-service-does"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "your-content-and-rights"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "subscriptions"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "availability-and-liability"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "changes"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund-policy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "plain legal document in the site's type and palette",
-                  "source": "cancelling"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "refunds"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "passes"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "how-to-ask"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -1342,400 +493,1269 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [
-  {
-    "id": "local-remover",
-    "title": "Remove the mark",
-    "summary": "Mark-detect and inpaint a watermark, logo, timestamp or text on the visitor's photo entirely in their browser, then export the clean image at its original resolution with no new watermark.",
-    "operation": "file-transform",
-    "params": {
-      "targetMimeType": "image/png",
-      "targetExtension": "png",
-      "maxInputBytes": 26214400
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The free removal runs entirely in the visitor's browser; the photo never leaves their device. Each paid cloud image sends the input to the site's server and is kept for one day.",
-    "inputs": [
-      {
-        "id": "source",
-        "kind": "file",
-        "label": "Your photo",
-        "required": true,
-        "accept": [
-          "image/png",
-          "image/jpeg",
-          "image/webp"
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "short headline over the plans",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph of a small seller at their desk",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four plan cards side by side, Free quieter, Pro highlighted,",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "one comparison table, mobilePresentation cards",
+                    "source": "comparison"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "faq",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
         ]
       }
-    ],
-    "outputs": [
-      {
-        "kind": "file",
-        "label": "Clean photo, original resolution",
-        "downloadName": "{name}-clean.png",
-        "mimeType": "image/png"
-      }
-    ],
-    "states": {
-      "idle": "Drop zone with a visible edge, a Choose file button, and the primary action draw",
-      "working": "The visitor's own photo shown back as a preview with the marked regions outlined",
-      "success": "The result becomes a draggable before/after wipe with Before and After pill labe",
-      "error": "An inline message naming what failed (unsupported format, corrupt file) with a Retry that keeps the visitor's input",
-      "empty": "No result well or placeholder drawn before the visitor's own input exists"
     },
-    "validation": [
-      {
-        "id": "format",
-        "rule": "png, jpeg or webp only",
-        "message": "That format isn't supported — use PNG, JPEG or WebP."
+    "/how-it-works/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "reading column on the container's left edge",
+                    "source": "direct-answer"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "inpainting-explained"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph with a one-line caption",
+                    "source": "inpainting-explained"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "browser-privacy"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph, dimmed one step",
+                    "source": "browser-privacy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "faq",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/how-to-remove-watermark-from-photo/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "reading column",
+                    "source": "quick-answer"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "numbered steps at text size",
+                    "source": "steps"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph with a one-line caption",
+                    "source": "watermark-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "watermark-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "manual-editors"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "faq",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/remove-timestamp-from-photo/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "reading column",
+                    "source": "why-timestamps-show-up"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph of the instant camera",
+                    "source": "why-timestamps-show-up"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "numbered steps at text size",
+                    "source": "steps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "before-you-publish"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "flat tone-step panels linking the sibling guides",
+                    "source": "related-jobs"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "what to send and when to expect an answer",
+                    "source": "what-to-include"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph",
+                    "source": "what-to-include"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-the-site-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "short page headline",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph",
+                    "source": "what-you-see"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "dataGrid",
+                    "variant": "labelled fact rows: plan, monthly cloud images left, renewal",
+                    "source": "what-you-see"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "manage-subscription"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "free-reminder"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "plain legal document in the site's type and palette",
+                    "source": "what-the-service-does"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "your-content-and-rights"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "subscriptions"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "availability-and-liability"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "changes"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund-policy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "plain legal document in the site's type and palette",
+                    "source": "cancelling"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "refunds"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "passes"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-to-ask"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "display headline on the committed slate-ink field, one lede",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "one bounded bench card holding the whole loop: drop zone, pr",
+                    "collapse": "stack",
+                    "capability": "local-remover"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "four plainly numbered steps at text size",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph with a one-line caption",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "flat tone-step panels, headings at text size",
+                    "source": "what-you-can-remove"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph with a one-line caption",
+                    "source": "what-you-can-remove"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "privacy"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "quiet rounded photograph, dimmed one step into the ground",
+                    "source": "privacy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "faq",
+                    "variant": "question list, first answer expanded",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "actions",
+                    "variant": "one action in the tool's own verb, linking to the tool secti",
+                    "source": "closing"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "local-remover",
+      "title": "Remove the mark",
+      "summary": "Mark-detect and inpaint a watermark, logo, timestamp or text on the visitor's photo entirely in their browser, then export the clean image at its original resolution with no new watermark.",
+      "operation": "file-transform",
+      "params": {
+        "targetMimeType": "image/png",
+        "targetExtension": "png",
+        "maxInputBytes": 26214400
       },
-      {
-        "id": "size",
-        "rule": "at most 10 MB and 6000 × 6000 px",
-        "message": "This file is too large — keep it under 10 MB and 6000 × 6000 px."
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 10485760,
-      "notes": "Runs on the visitor's device; the file is never uploaded. Complex-background cases can be handed to the paid cloud model, offered as one line after the free result, never blocking it."
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete",
-      "export",
-      "upsell-click"
-    ]
-  }
-],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The free removal runs entirely in the visitor's browser; the photo never leaves their device. Each paid cloud image sends the input to the site's server and is kept for one day.",
+      "inputs": [
+        {
+          "id": "source",
+          "kind": "file",
+          "label": "Your photo",
+          "required": true,
+          "accept": [
+            "image/png",
+            "image/jpeg",
+            "image/webp"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "file",
+          "label": "Clean photo, original resolution",
+          "downloadName": "{name}-clean.png",
+          "mimeType": "image/png"
+        }
+      ],
+      "states": {
+        "idle": "Drop zone with a visible edge, a Choose file button, and the primary action draw",
+        "working": "The visitor's own photo shown back as a preview with the marked regions outlined",
+        "success": "The result becomes a draggable before/after wipe with Before and After pill labe",
+        "error": "An inline message naming what failed (unsupported format, corrupt file) with a Retry that keeps the visitor's input",
+        "empty": "No result well or placeholder drawn before the visitor's own input exists"
+      },
+      "validation": [
+        {
+          "id": "format",
+          "rule": "png, jpeg or webp only",
+          "message": "That format isn't supported — use PNG, JPEG or WebP."
+        },
+        {
+          "id": "size",
+          "rule": "at most 10 MB and 6000 × 6000 px",
+          "message": "This file is too large — keep it under 10 MB and 6000 × 6000 px."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 10485760,
+        "notes": "Runs on the visitor's device; the file is never uploaded. Complex-background cases can be handed to the paid cloud model, offered as one line after the free result, never blocking it."
+      },
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "export",
+        "upsell-click"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":true,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "file-transform"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "549e5e16f4f068ee090fc68a51f243a1a86763dd9287e7d08357119cc39eb6ad",
   "assetPlan": [
-  {
-    "path": "/images/hero-reveal-bench.png",
-    "subject": "Printed photographs — portraits and landscapes — spread across a light table.",
-    "purpose": "",
-    "alt": "Printed photographs spread across a light table",
-    "source": "https://images.pexels.com/photos/1226721/pexels-photo-1226721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-printed-photos-1226721/",
-    "license": "pexels-license",
-    "attribution": "Samer Daboul via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set as a quiet rounded panel dimmed one step into the slate ground, one-line caption; it never enters the tool's first screen."
-  },
-  {
-    "path": "/images/section-privacy-laptop.png",
-    "subject": "A person seen from behind working at a home desk on a laptop showing photo editing software.",
-    "purpose": "",
-    "alt": "A person editing photos on a laptop at a home desk",
-    "source": "https://images.pexels.com/photos/7014334/pexels-photo-7014334.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/busy-woman-editing-photos-on-laptop-7014334/",
-    "license": "pexels-license",
-    "attribution": "George Milton via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "privacy",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Rounded quiet photograph beside the privacy prose, dimmed one step into the ground."
-  },
-  {
-    "path": "/images/section-date-stamp.png",
-    "subject": "A brown and silver Fujifilm Instax Mini Evo instant camera lying on a blue leaf-patterned fabric.",
-    "purpose": "",
-    "alt": "An instant camera lying on patterned fabric",
-    "source": "https://images.pexels.com/photos/32784382/pexels-photo-32784382.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/vintage-camera-with-printed-photos-on-floral-background-32784382/",
-    "license": "pexels-license",
-    "attribution": "Hatice Kesnik via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/remove-timestamp-from-photo/",
-    "sectionId": "why-timestamps-show-up",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Rounded quiet photograph leading the timestamp guide's why section, dimmed one step."
-  },
-  {
-    "path": "/images/section-product-shots.png",
-    "subject": "Handmade wooden kitchen items — scoops and wine glass holders — displayed on a table.",
-    "purpose": "",
-    "alt": "Handmade wooden kitchen products displayed on a table",
-    "source": "https://images.pexels.com/photos/702597/pexels-photo-702597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/assorted-brown-wooden-hand-tools-702597/",
-    "license": "pexels-license",
-    "attribution": "Darcy Lawrey via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/how-to-remove-watermark-from-photo/",
-    "sectionId": "watermark-types",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Rounded quiet photograph beside the watermark types, dimmed one step."
-  },
-  {
-    "path": "/images/pricing-studio-desk.png",
-    "subject": "A woman packing a cardboard parcel at a wooden desk beside a laptop with a clipboard checklist.",
-    "purpose": "",
-    "alt": "A small seller packing an order at a desk beside a laptop",
-    "source": "https://images.pexels.com/photos/7857532/pexels-photo-7857532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/",
-    "license": "pexels-license",
-    "attribution": "Kampus Production via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/pricing/",
-    "sectionId": "plans",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A quiet rounded column beside the plans headline, dimmed one step; it never competes with the prices."
-  },
-  {
-    "path": "/images/entities/home-logo-corner.svg",
-    "subject": "Corner logo",
-    "purpose": "",
-    "alt": "Corner logo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "home-logo-corner",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/home-text-line.svg",
-    "subject": "Short text line",
-    "purpose": "",
-    "alt": "Short text line",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "home-text-line",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/home-date-stamp.svg",
-    "subject": "Date stamp",
-    "purpose": "",
-    "alt": "Date stamp",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "home-date-stamp",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/home-dense-pattern.svg",
-    "subject": "Tiled or dense pattern",
-    "purpose": "",
-    "alt": "Tiled or dense pattern",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "home-dense-pattern",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-images.svg",
-    "subject": "Cloud images",
-    "purpose": "",
-    "alt": "Cloud images",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Cloud images",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/billing.svg",
-    "subject": "Billing",
-    "purpose": "",
-    "alt": "Billing",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Billing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/intro-offer.svg",
-    "subject": "Intro offer",
-    "purpose": "",
-    "alt": "Intro offer",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Intro offer",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/where-it-runs.svg",
-    "subject": "Where it runs",
-    "purpose": "",
-    "alt": "Where it runs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Where it runs",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/renewal.svg",
-    "subject": "Renewal",
-    "purpose": "",
-    "alt": "Renewal",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Renewal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/hero-reveal-bench.png",
+      "subject": "Printed photographs — portraits and landscapes — spread across a light table.",
+      "purpose": "",
+      "alt": "Printed photographs spread across a light table",
+      "source": "https://images.pexels.com/photos/1226721/pexels-photo-1226721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-printed-photos-1226721/",
+      "license": "pexels-license",
+      "attribution": "Samer Daboul via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a quiet rounded panel dimmed one step into the slate ground, one-line caption; it never enters the tool's first screen."
+    },
+    {
+      "path": "/images/section-privacy-laptop.png",
+      "subject": "A person seen from behind working at a home desk on a laptop showing photo editing software.",
+      "purpose": "",
+      "alt": "A person editing photos on a laptop at a home desk",
+      "source": "https://images.pexels.com/photos/7014334/pexels-photo-7014334.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/busy-woman-editing-photos-on-laptop-7014334/",
+      "license": "pexels-license",
+      "attribution": "George Milton via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "privacy",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Rounded quiet photograph beside the privacy prose, dimmed one step into the ground."
+    },
+    {
+      "path": "/images/section-date-stamp.png",
+      "subject": "A brown and silver Fujifilm Instax Mini Evo instant camera lying on a blue leaf-patterned fabric.",
+      "purpose": "",
+      "alt": "An instant camera lying on patterned fabric",
+      "source": "https://images.pexels.com/photos/32784382/pexels-photo-32784382.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/vintage-camera-with-printed-photos-on-floral-background-32784382/",
+      "license": "pexels-license",
+      "attribution": "Hatice Kesnik via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/remove-timestamp-from-photo/",
+      "sectionId": "why-timestamps-show-up",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Rounded quiet photograph leading the timestamp guide's why section, dimmed one step."
+    },
+    {
+      "path": "/images/section-product-shots.png",
+      "subject": "Handmade wooden kitchen items — scoops and wine glass holders — displayed on a table.",
+      "purpose": "",
+      "alt": "Handmade wooden kitchen products displayed on a table",
+      "source": "https://images.pexels.com/photos/702597/pexels-photo-702597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/assorted-brown-wooden-hand-tools-702597/",
+      "license": "pexels-license",
+      "attribution": "Darcy Lawrey via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/how-to-remove-watermark-from-photo/",
+      "sectionId": "watermark-types",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Rounded quiet photograph beside the watermark types, dimmed one step."
+    },
+    {
+      "path": "/images/pricing-studio-desk.png",
+      "subject": "A woman packing a cardboard parcel at a wooden desk beside a laptop with a clipboard checklist.",
+      "purpose": "",
+      "alt": "A small seller packing an order at a desk beside a laptop",
+      "source": "https://images.pexels.com/photos/7857532/pexels-photo-7857532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/",
+      "license": "pexels-license",
+      "attribution": "Kampus Production via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "plans",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A quiet rounded column beside the plans headline, dimmed one step; it never competes with the prices."
+    },
+    {
+      "path": "/images/entities/home-logo-corner.svg",
+      "subject": "Corner logo",
+      "purpose": "",
+      "alt": "Corner logo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "home-logo-corner",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/home-text-line.svg",
+      "subject": "Short text line",
+      "purpose": "",
+      "alt": "Short text line",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "home-text-line",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/home-date-stamp.svg",
+      "subject": "Date stamp",
+      "purpose": "",
+      "alt": "Date stamp",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "home-date-stamp",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/home-dense-pattern.svg",
+      "subject": "Tiled or dense pattern",
+      "purpose": "",
+      "alt": "Tiled or dense pattern",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "home-dense-pattern",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-images.svg",
+      "subject": "Cloud images",
+      "purpose": "",
+      "alt": "Cloud images",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cloud images",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/billing.svg",
+      "subject": "Billing",
+      "purpose": "",
+      "alt": "Billing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Billing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/intro-offer.svg",
+      "subject": "Intro offer",
+      "purpose": "",
+      "alt": "Intro offer",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Intro offer",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/where-it-runs.svg",
+      "subject": "Where it runs",
+      "purpose": "",
+      "alt": "Where it runs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Where it runs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/renewal.svg",
+      "subject": "Renewal",
+      "purpose": "",
+      "alt": "Renewal",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Renewal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": "{--background:#10141f;--surface:#1a2233;--text:#f2f5f8;--text-quiet:#a9b4c4;--secondary:#9ad1c7;--edge:#33405c;--radius:14px;--radius-inner:10px;--font-display:'Schibsted Grotesk',sans-serif;--font-body:'Public Sans',sans-serif}body{background:var(--background);color:var(--text);font-family:var(--font-body);line-height:1.6}h1,h2,h3{font-family:var(--font-display);letter-spacing:-0.02em}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.reveal-edge{background:var(--accent)}@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "local-remover"
+    "executableCapabilityIds": [
+      "local-remover"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&display=swap"],
   "ogImage": "/images/hero-reveal-bench.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Remove a watermark",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "How it works",
-        "href": "/how-it-works/"
-      }
-    ]
-  },
-  {
-    "title": "Guides",
-    "links": [
-      {
-        "label": "Remove a watermark from a photo",
-        "href": "/how-to-remove-watermark-from-photo/"
-      },
-      {
-        "label": "Remove a timestamp",
-        "href": "/remove-timestamp-from-photo/"
-      }
-    ]
-  },
-  {
-    "title": "Trust",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Terms of service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund-policy/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Remove a watermark",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "How it works",
+          "href": "/how-it-works/"
+        }
+      ]
+    },
+    {
+      "title": "Guides",
+      "links": [
+        {
+          "label": "Remove a watermark from a photo",
+          "href": "/how-to-remove-watermark-from-photo/"
+        },
+        {
+          "label": "Remove a timestamp",
+          "href": "/remove-timestamp-from-photo/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Terms of service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund-policy/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Watermark Remover is an independent site run by its owner, not affiliated with WatermarkRemover.io, PixelBin, EzRemove, DeWatermark or any stock library whose marks appear on your photos. The free tool runs entirely in your browser and your file never leaves your device; each paid cloud image is kep",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "Watermark Remover is an independent site run by its owner, not affiliated with WatermarkRemover.io, PixelBin, EzRemove, DeWatermark or any stock library whose marks appear on your photos. The free tool runs entirely in your browser and your file never leaves your device; each paid cloud image is kep"
 }
