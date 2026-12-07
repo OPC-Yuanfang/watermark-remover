@@ -6,7 +6,7 @@ import { LegalDoc, type DocContent } from "./doc/LegalDoc";
 
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
-export default function RefundPolicyPage({ content }: { content?: unknown }) {
+export default function RefundPolicyPage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as DocContent;
   const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];
   return (

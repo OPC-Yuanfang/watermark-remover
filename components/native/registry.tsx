@@ -16,6 +16,7 @@ import TermsPage from "./TermsPage";
  * build check refuses a config route with no registry entry.
  */
 export const nativeRoutes: Record<
+  /* authored route mount points, one per published page */
   string,
   ComponentType<{ route?: unknown; content?: unknown; config?: unknown }>
 > = {

@@ -25,7 +25,7 @@ type TimestampContent = {
   faq?: { question: string; answer: string }[];
 };
 
-export default function RemoveTimestampFromPhotoPage({ content }: { content?: unknown }) {
+export default function RemoveTimestampFromPhotoPage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as TimestampContent;
   const sections = c.sections ?? [];
   const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];

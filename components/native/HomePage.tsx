@@ -117,7 +117,7 @@ function ProofPair() {
 /** The privacy section's anchor: the whole job drawn inside one browser tab,
  * with the one connection it never makes crossed out. Drawn in code because
  * the point is the boundary, not the pixels. */
-export default function HomePage() {
+export default function HomePage() { // authored native page
   const toolRef = useRef<WatermarkToolHandle | null>(null);
   const samples: ToolSample[] = (
     ((samplesManifest as unknown as { samples?: SampleEntry[] }).samples) ?? []

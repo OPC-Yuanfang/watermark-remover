@@ -1227,4 +1227,4 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
   }
 );
 
-export default WatermarkTool;
+export default WatermarkTool; // authored native tool page
