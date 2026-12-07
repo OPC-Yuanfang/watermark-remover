@@ -1,0 +1,61 @@
+{
+  "title": "Your Account — Watermark Remover",
+  "description": "Sign in to see your plan, your cloud image allowance for this month and your renewal date. Manage your Watermark Remover subscription in one place.",
+  "h1": "Your Account",
+  "heroText": "This page is for paid users. Sign in to see the plan you are on, how many cloud images you have left this month and when it renews. You do not need an account to use the free tool: it runs in your browser on your own device, removes text watermarks, logo watermarks and date stamps, and no sign up is asked before the first use.",
+  "ctas": [
+    {
+      "label": "Sign in with Google",
+      "href": "/account/",
+      "primary": true,
+      "action": "google_login"
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-see",
+      "title": "What you see after signing in",
+      "body": "One screen holds the facts about your subscription, so nothing is hidden behind menus.",
+      "items": [
+        {
+          "title": "Your plan",
+          "body": "The tier you are on right now, monthly or yearly, and the price you pay for it."
+        },
+        {
+          "title": "Cloud images left",
+          "body": "How many cloud images remain in this month's allowance, and the day the count resets."
+        },
+        {
+          "title": "Renewal date",
+          "body": "The date of your next charge, so you are never surprised by it."
+        }
+      ]
+    },
+    {
+      "id": "manage-subscription",
+      "title": "Change or cancel your plan",
+      "body": "Upgrades take effect right away. Cancelling keeps your allowance until the end of the period you have already paid for; after that nothing is charged again. The refund rules live on the [refund policy](/refund-policy/) page, and the [pricing page](/pricing/) shows every plan and its allowance side by side.",
+      "image": {
+        "src": "/images/pricing-studio-desk.png",
+        "alt": "A person at a desk sorting through orders at their small business",
+        "credit": "Kampus Production via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/"
+      }
+    },
+    {
+      "id": "free-reminder",
+      "title": "No plan? The free tool needs none",
+      "body": "A subscription only buys cloud images: a stronger cloud model for jobs the device cannot handle, sent to the server instead of staying on your machine. Everything else is free with no account. The [how it works guide](/how-it-works/) explains both paths, and the [contact page](/contact/) takes a message if your plan or allowance looks wrong."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Your Account — Watermark Remover"
+  }
+}

@@ -1,54 +1,48 @@
 {
-  "title": "Contact — Watermark Remover",
-  "description": "Write to Watermark Remover about a result that looks wrong, a billing question, a feature idea or a privacy request. The form reaches the site's owner directly.",
-  "h1": "Contact",
-  "heroText": "",
+  "title": "Contact Us — Watermark Remover",
+  "description": "Reach the owner of Watermark Remover through the message form: wrong results, billing and refund requests, privacy questions, or feature ideas.",
+  "h1": "Contact us",
+  "heroText": "Write to the site's owner through the form below. It goes straight to the mailbox this site runs, and you will get a reply by email.",
   "ctas": [
     {
-      "label": "See plans",
-      "href": "/pricing/",
-      "primary": false
-    },
-    {
-      "label": "Read the refund policy",
-      "href": "/refund-policy/",
-      "primary": false
+      "label": "Send a message",
+      "href": "#form",
+      "primary": true
     }
   ],
   "sections": [
     {
-      "id": "write-us",
-      "title": "Write to us",
-      "body": "The form below goes straight to the site's owner, an independent operator. Tell us what you need in a sentence or two, and include the details listed next to your kind of message so we can act on it right away."
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "One message per topic helps the owner answer faster:",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell which photo, what you marked, and what you expected instead. An example description of the area is enough."
+        },
+        {
+          "title": "Billing or a refund",
+          "body": "Include the email used at checkout, the charge date, and the amount. Refund requests follow the refund policy."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Ask what data a cloud image job kept, or request deletion, and include the date you ran the job."
+        },
+        {
+          "title": "A missing feature or an idea",
+          "body": "Say what job you were trying to finish. Ideas that fit the tool's core job are genuinely read."
+        }
+      ]
     },
     {
-      "id": "result-looks-wrong",
-      "title": "A result looks wrong",
-      "body": "Tell us what you put in and what you expected out: the photo type, where the photo watermark or text watermark sat, which path you used (the free in your browser path or a paid cloud image), and what went wrong. A short description is enough; we will try the same kind of image ourselves."
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "So a message can be acted on: for a wrong result, the input you used and the result you expected; for billing, the charge details; for anything else, enough detail to reproduce what you saw. There is no need to attach the image itself unless the owner asks."
     },
     {
-      "id": "billing-and-plans",
-      "title": "Billing and plans",
-      "body": "For a charge, a renewal, a cancellation or a refund, include the email address you paid from and the date of the charge. Most answers are on the [refund policy page](/refund-policy/), so a look there may be faster."
-    },
-    {
-      "id": "privacy-and-deletion",
-      "title": "Privacy and deletion requests",
-      "body": "If you want something deleted that is connected to a purchase or a support message, say which email it is tied to. Details about how each path handles your files are on the [privacy policy page](/privacy/)."
-    },
-    {
-      "id": "what-we-cannot-help-with",
-      "title": "What we cannot help with",
-      "body": "We cannot remove a watermark from an image you do not have the rights to edit, help get around someone else's copyright, or give legal advice about image usage rights. We also cannot promise results on a particular picture in advance; content aware fill depends on what sits under the mark."
+      "id": "what-the-site-cannot-help-with",
+      "title": "What the site cannot help with",
+      "body": "The owner cannot give legal advice on whether a specific image may be edited, cannot help recover a photo deleted on your own device, and cannot intervene in a rights dispute over someone else's image. Those need a lawyer or the rights holder, not this form."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Contact",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Watermark Remover"
-    }
-  }
+  ]
 }

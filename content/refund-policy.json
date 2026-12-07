@@ -1,52 +1,35 @@
 {
   "title": "Refund & Cancellation Policy — Watermark Remover",
-  "description": "How to cancel a Watermark Remover plan once paid plans launch, and when a payment can be refunded, covering monthly and yearly subscriptions and the 30-day Cloud Pass.",
-  "h1": "Refund & Cancellation Policy",
-  "heroText": "",
+  "description": "How to cancel a Watermark Remover plan and when a refund is granted: subscription cancellations, first-month offer terms, and one-time passes.",
+  "h1": "Refund & cancellation policy",
+  "heroText": "How cancelling works and when refunds are granted, in plain terms.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "cancelling",
       "title": "Cancelling a subscription",
-      "body": "Once paid plans are on sale, you can cancel any time from the account page, and the plan simply stops at the end of the period you already paid for. Monthly Pro is $7 a month and yearly Pro is $72 a year; Studio is $19 a month or $200 a year. Cancelling does not delete access you have already paid for: you keep your cloud images for the month, at the plan's allowance of 50 or 150 images."
+      "body": "You can cancel a monthly or yearly subscription at any time. Cancelling stops the next charge; your plan, including its monthly cloud images, stays active until the end of the period you have already paid for. The \"$3 for your first month\" intro offer applies to new customers only and prices their first month; the regular monthly price applies from the second month."
     },
     {
-      "id": "monthly-and-yearly",
-      "title": "Monthly and yearly plans",
-      "body": "Because subscriptions deliver their value over time, we do not refund months or years you have already used. If a payment went out twice by mistake, or a renewal hit a card you had already cancelled on our side, write to us through the contact form within 30 days and we will return the duplicate."
+      "id": "refunds",
+      "title": "When a refund is granted",
+      "body": "Refunds are handled personally through the contact page. A refund is granted for a duplicate charge, a charge made after you cancelled, or a technical failure that stopped you using the cloud images you paid for. Because free use of the tool needs no payment and the free result lets you judge removal quality before buying, change-of-mind refunds after substantial paid use are discretionary."
     },
     {
-      "id": "first-month-offer",
-      "title": "The first-month offer",
-      "body": "New customers get their first month of Pro for $3 instead of $7. The offer applies once, on the first payment only. A first month can be refunded within 14 days of the charge if you have used fewer than 10 cloud images; after that the month counts as delivered."
-    },
-    {
-      "id": "cloud-pass",
-      "title": "Cloud Pass",
-      "body": "The Cloud Pass is a one-time purchase of $14 for 80 cloud images over 30 days. Because it is sized for one job or one project, it can be refunded within 14 days only if fewer than 10 of the 80 images have been used. After 30 days the pass expires on its own; it does not renew and needs no cancellation."
+      "id": "passes",
+      "title": "One-time passes",
+      "body": "A Cloud Pass is a one-time purchase valid for 30 days from purchase and does not renew. Unused images on an expired pass do not carry over, and a pass is refunded only for the technical failures listed above, prorated by the images used."
     },
     {
       "id": "how-to-ask",
-      "title": "How to ask for a refund",
-      "body": "Write through the contact form with the email address you paid from and the date of the charge. We answer refund requests within 2 business days. Approved refunds go back to the original payment method. If the reason you are writing is a fill that came out uneven, try a second pass over just that patch first — [how watermark removal works](/how-it-works/) explains how the refining pass settles a patch. If you would rather start the removal over, [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) is the step-by-step guide to doing it with the free tool."
+      "title": "How to ask",
+      "body": "Send a message through the contact page with the email used at checkout, the date of the charge, and what went wrong. Refund requests are answered there; charges appear under the payment provider's name on your statement."
     }
-  ],
-  "faq": [
-    {
-      "question": "What happens to unused cloud images when I cancel?",
-      "answer": "You keep the full allowance of the month you paid for, and it runs to the end of that period. Unused images do not roll over into a later period, and a Cloud Pass expires at the end of its 30 days whether the images are used or not."
-    },
-    {
-      "question": "Can I switch from monthly to yearly billing?",
-      "answer": "Yes, from the account page. The yearly price takes over at your next renewal, and you keep the same cloud image allowance of 50 per month on Pro."
-    }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Refund & Cancellation Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Watermark Remover"
-    }
-  }
+  ]
 }

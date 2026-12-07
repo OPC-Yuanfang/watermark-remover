@@ -1,99 +1,146 @@
 {
-  "title": "How Does Watermark Removal Work? Inpainting Explained",
-  "description": "How watermark removal works: inpainting rebuilds the marked pixels from the photo around them, what comes out cleanly, and where the work runs — in your browser.",
-  "h1": "How Does Watermark Removal Work?",
-  "heroText": "Watermark removal works by rebuilding the pixels under the mark from the photo around them — a technique called inpainting. You mark the watermark, and the fill replaces just those pixels, leaving the rest of the photo untouched.",
+  "title": "How Does Watermark Removal Work? Watermark Remover",
+  "description": "Watermark Remover explains how watermark removal works: free in-browser cleanup on your device, and an optional cloud model for harder marks. No sign-up.",
+  "h1": "How does watermark removal work?",
+  "heroText": "A plain-English guide to what happens when you drop a photo into Watermark Remover: what the tool reads, how the marked pixels get rebuilt, what stays on your device, and where the honest limits are. No sign-up, and the free result never leaves your computer.",
   "ctas": [
     {
-      "label": "Try it on a photo",
+      "label": "Try the free tool",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "why-it-works",
-      "title": "Why it works",
-      "body": "Logos, date stamps and text sit on top of a photo — they are a layer over the image, not part of it. Underneath the mark, the photo simply has a gap. The surrounding texture usually carries enough information to fill that gap believably: the grass pattern continues, the sky gradient keeps going, the skin tone carries through. Inpainting reads that surrounding texture and rebuilds the marked area from it, so the result looks like the mark was never there. Want the steps instead of the theory? The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) takes you from marking to download, one step at a time."
+      "id": "direct-answer",
+      "title": "The short answer",
+      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the free stage runs entirely on your own device in your browser, so nothing is uploaded and there is no sign-up. For marks that need more reconstruction — a large logo watermark sitting over detailed areas, for example — the site also offers cloud images that run a stronger cloud model. The free path handles most text marks, date stamps and simple overlays; the paid plans exist for the hard cases."
     },
     {
-      "id": "steps",
-      "title": "The method, step by step",
-      "body": "The whole job is four moves. The walkthrough [How to remove a watermark from a photo](/how-to-remove-watermark-from-photo/) covers each one in detail.",
+      "id": "inpainting-explained",
+      "title": "How the marked pixels get rebuilt",
+      "body": "The technique behind the rebuild is AI inpainting, the same family of methods photo editors call content aware fill. It reads the pixels around the mark, estimates the texture, colour and lighting that continue from that surrounding area, and fills the marked region in so the result blends in. This is how the tool covers a date stamp on a sky or a caption on a wall: the sky and the wall around the mark supply everything the fill needs.",
       "items": [
         {
-          "title": "1. Add a photo",
-          "body": "Drop a JPG, PNG or WebP straight into the editor — it opens in your browser."
+          "title": "The surrounding pixels are the source",
+          "body": "Inpainting can only rebuild what it can learn from nearby detail. Smooth areas — sky, water, plain fabric — fill almost invisibly. Fine texture such as grass or knitted wool takes longer and may need a second pass."
         },
         {
-          "title": "2. Mark the watermark",
-          "body": "Brush an outline just past the mark's edges, or let auto mode select likely marks."
+          "title": "Simple marks are easy, dense marks are hard",
+          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A large logo watermark across a face or detailed background needs the surrounding image to carry more of the guesswork, which is where a stronger cloud model helps."
         },
         {
-          "title": "3. Run the fill",
-          "body": "Inpainting rebuilds the marked pixels from the texture around them."
-        },
-        {
-          "title": "4. Compare and export",
-          "body": "Check the patch on the before/after slider, then download as PNG, JPG or WebP at the original size."
+          "title": "The result depends on the photo, not just the tool",
+          "body": "Two photos with the same stamp can give different results: a stamp on a gradient sky disappears cleanly, the same stamp over a tiled roof shows reconstruction. That is a property of the method, not a setting to look for."
         }
       ]
     },
     {
-      "id": "marking",
-      "title": "How marking works",
-      "body": "You don't select the watermark pixel by pixel. You brush a rough outline over it, and the tool rebuilds only the pixels inside that outline. A rough shape is fine — covering the mark completely is what matters. What to avoid is going wide: a brush much larger than the mark rebuilds more of the photo than the job needs, which asks the fill to invent more texture than the surroundings can supply. Brush just past the edges of the mark and let the surrounding photo do the work."
-    },
-    {
-      "id": "auto-mode",
-      "title": "Auto mode",
-      "body": "If you would rather not brush by hand, the tool can find likely marks — logos, stamps, overlaid text — and overlay them for you. You review what it found, adjust or remove any selection that isn't wanted, then run the fill. Auto mode is the quick route when the marks are obvious; hand-brushing stays the route for faint or oddly shaped ones the detector misses."
-    },
-    {
-      "id": "refinement",
-      "title": "Refining a patch",
-      "body": "Some fills come out slightly uneven or smudged, usually over detailed areas. That settles by a second or third pass: re-brush just the patch that looks off, not the whole image, and run the fill again. Each pass rebuilds only that small area, so it gets closer to the surrounding texture every time. Most uneven spots clear up within a pass or two."
+      "id": "browser-privacy",
+      "title": "Your photo stays on your device",
+      "body": "The free result is computed on your device, in your browser. The file is never uploaded; close the tab and the work is gone. This is the privacy boundary most searchers actually care about: no account, no server copy of a personal photo, no count of your uses. The one case where data leaves your device is a cloud image: to run the stronger cloud model the site's server must receive your input. Both paths are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/), and the plans are listed on [pricing](/pricing/)."
     },
     {
       "id": "limits",
-      "title": "What comes out cleanest",
-      "body": "Flat backgrounds come out cleanest — smooth walls, skies, studio backdrops and plain product surfaces give the fill an easy pattern to continue. Busy textures are harder: grass, water, mesh and foliage repeat in small, irregular detail, and a fill over them can leave faint traces where the pattern doesn't quite line up. On those photos, a tighter brush and a refining pass help."
+      "title": "What removal can and cannot do",
+      "body": "Honest limits, so you know before you try:",
+      "items": [
+        {
+          "title": "Invisible watermarks are out of scope",
+          "body": "This tool removes visible marks: text, logos, stamps overlaid on the image. Invisible digital marks embedded across AI-generated images, such as Google's SynthID, are designed to survive editing and are not something this tool targets. See [Google SynthID](https://deepmind.google/science/synthid/) for how those are embedded and detected."
+        },
+        {
+          "title": "Image usage rights stay your responsibility",
+          "body": "Removing a visible mark does not give you rights to the picture. Owning a photo, having permission from its owner, or a licence that allows editing — check that before you remove anything. U.S. copyright law (Title 17, Chapter 12) also restricts circumventing technological protection measures on copyrighted works: [copyright.gov, Chapter 12](https://www.copyright.gov/title17/92chap12.html). Personal photos you took yourself, with a date stamp you want gone, are the clear case."
+        },
+        {
+          "title": "Quality follows the mark and the background",
+          "body": "Small marks on smooth areas come out clean. Large marks over detailed areas show their repair under close zoom. If the free result is not good enough for a big logo watermark, the cloud model on the paid plans usually handles it better."
+        },
+        {
+          "title": "No added watermark, ever",
+          "body": "The tool does not stamp its own mark on your result or force a downscaled export. You get the cleaned image back at its original resolution in the format you came with."
+        }
+      ]
     },
     {
-      "id": "where-it-runs",
-      "title": "Where the work runs",
-      "body": "The free run happens in your browser, on your own device. Nothing uploads — your photo never leaves it, which you can verify by watching the network requests. The trade is speed and ceiling: tougher marks on busy backgrounds get better results through the paid cloud restoration, which runs a stronger model on our servers. Everyday marks on ordinary photos are what the browser run is for."
-    },
-    {
-      "id": "export",
-      "title": "Compare and export",
-      "body": "When the fill is done, compare before and after on a slider to check the patch up close. Then pick PNG, JPG or WebP and download at the original size, capped at 4000px — no added watermark, no account needed. One thing worth stating plainly: only remove watermarks from photos you own or have rights to. If a purchase didn't go as expected, the terms are on the [refund policy page](/refund-policy/)."
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "The questions people ask after reading the sections above."
     }
   ],
   "faq": [
     {
-      "answer": "No. Any mark you can cover with the brush — a logo, a date stamp, overlaid text, a small object — can be filled, because inpainting works from the surrounding photo rather than from anything about the mark itself.",
-      "question": "Does the watermark need to be a specific size or type?"
+      "question": "Does the free tool work without signing up?",
+      "answer": "Yes. Drop a photo in and the result is made on your device, in your browser, with no account and no usage count. The only time sign-in happens is when you choose to buy cloud images on a paid plan, because those run on the site's server."
     },
     {
-      "answer": "Not on typical photos. The fill is built from the texture around the mark, so tone and pattern carry through. On busy textures like grass or foliage a faint trace can remain, and a second pass over just that patch usually settles it.",
-      "question": "Will the result look different from the rest of the photo?"
+      "question": "Will removing a watermark lower the image quality?",
+      "answer": "Outside the marked region, nothing changes: the rest of the photo is untouched and exported at its original resolution. Inside the region, quality depends on how much surrounding detail the fill had to work with. Small marks on smooth areas are effectively invisible."
     },
     {
-      "answer": "Yes. Each fill only replaces the pixels you marked, so you can brush that patch again and run a new fill over it — the rest of the photo stays exactly as it was.",
-      "question": "Can I undo a fill I don't like?"
+      "question": "Can I undo a removal after saving?",
+      "answer": "Not in the tool — the result is a finished image file, so keep your original photo untouched before you start. If you are not happy with a result, keep the original and re-run it; nothing is uploaded on the free path, so there is no history to manage."
     },
     {
-      "answer": "The fill in your browser is free and needs no account. The only paid option is the optional cloud restoration for tough marks on busy backgrounds, and you choose it after seeing your free result.",
-      "question": "Does it cost anything?"
-    },
-    {
-      "answer": "Cropping only works when the mark sits at the very edge, and it throws away part of the photo. Blurring leaves an obvious smudge where the mark was. The fill does neither: it rebuilds the marked pixels from the texture around them, so the photo keeps its full size and the patched area blends with the rest of the picture.",
-      "question": "Why not just blur or crop the watermark out?"
-    },
-    {
-      "answer": "It follows the same idea — rebuilding the marked area from the pixels around it — but it runs in your browser with nothing to install, your photo never leaves your device, and the free run needs no account. Photoshop offers more manual control for complex scenes; for everyday marks on ordinary photos, the browser fill is the quicker route.",
-      "question": "How is this different from Photoshop's content-aware fill?"
+      "question": "Is it legal to remove a watermark from a photo?",
+      "answer": "It depends on your rights to the image. Removing a date stamp from your own photo is fine. Removing a mark from a photo you do not own can infringe the owner's copyright and may break laws on circumventing protection measures. When in doubt, ask the rights holder. See the limits section above for the relevant law."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How does watermark removal work?",
+        "author": {
+          "@type": "Organization",
+          "name": "Watermark Remover"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Watermark Remover"
+        },
+        "about": "How watermark removal works: on-device free cleanup and AI inpainting, plus cloud images for harder marks."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How it works",
+            "item": "https://site.example/how-it-works/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the free tool work without signing up?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Drop a photo in and the result is made on your device, in your browser, with no account and no usage count."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it legal to remove a watermark from a photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on your rights to the image. Removing a date stamp from your own photo is fine; removing a mark from a photo you do not own can infringe copyright."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }
