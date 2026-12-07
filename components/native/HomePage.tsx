@@ -30,7 +30,7 @@ type SampleEntry = {
   labelKey: string;
   credit: string;
   sourceUrl: string;
-};
+  marks?: { x: number; y: number; w: number; h: number }[];};
 
 const strings = uiStringsFor(siteConfig.language ?? "en");
 const s = strings as unknown as Record<string, string>;
@@ -131,6 +131,7 @@ export default function HomePage() { // authored native page
     alt: s[entry.altKey] ?? "",
     credit: entry.credit,
     sourceUrl: entry.sourceUrl,
+    marks: entry.marks,
   }));
 
   const faqTitle = sections.find((sec) => sec.id === "faq")?.title ?? s.faqHeading;

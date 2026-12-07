@@ -66,6 +66,8 @@ const primary = {
   autoNone: "No obvious mark found. Brush over it yourself, then remove.",
   autoNoneResult:
     "No obvious mark found, so the photo came back unchanged. Brush over the mark and remove again.",
+  autoGuess:
+    "We marked the patch that looked most like a watermark and rebuilt it. Check the result — brush over any trace that remains and remove again.",
   editHint: "Paint over the mark — or pick Auto — then press Remove the mark.",
   loadFailed: "That sample did not load — try again, or pick another one.",
   faqHeading: "Frequently asked questions",
