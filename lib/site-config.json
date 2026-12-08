@@ -240,6 +240,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-07"
+    },
+    {
+      "path": "/remove-text-from-image/",
+      "contentKey": "remove-text-from-image",
+      "role": "guide",
+      "title": "How to Remove Text from an Image Online, Free",
+      "description": "Remove unwanted text from any image free in your browser. Mark the text, let AI inpainting fill it in, and download a clean picture with no signup.",
+      "index": true,
+      "navLabel": "Remove text from image",
+      "lastModified": "2026-12-08",
+      "canonical": "/remove-text-from-image/"
     }
   ],
   "nav": [
@@ -1728,6 +1739,10 @@
         {
           "label": "Remove a timestamp",
           "href": "/remove-timestamp-from-photo/"
+        },
+        {
+          "label": "Remove text from image",
+          "href": "/remove-text-from-image/"
         }
       ]
     },
