@@ -1010,31 +1010,41 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
           />
 
           {showStage && dims && (
-            <>
-              <div className="tool-stage-meta">
-                <span className="dims">
-                  {formatMessage(t.dims, { w: dims.w, h: dims.h })}
-                  {!secondPass ? `, ${t.originalKept}` : ""}
-                </span>
-                <button type="button" className="quiet-link" onClick={() => fileRef.current?.click()}>
-                  {t.replacePhoto}
-                </button>
-              </div>
-              <div className="tool-stage">
-                <canvas
-                  ref={displayRef}
-                  data-canvas
-                  data-masked={hasMask ? "true" : undefined}
-                  className="tool-canvas"
-                  role="img"
-                  aria-label={t.canvasLabel}
-                  onPointerDown={onCanvasPointerDown}
-                  onPointerMove={onCanvasPointerMove}
-                  onPointerUp={onCanvasPointerUp}
-                  onPointerCancel={onCanvasPointerUp}
-                />
-              </div>
+            <div className="tool-stage-meta">
+              <span className="dims">
+                {formatMessage(t.dims, { w: dims.w, h: dims.h })}
+                {!secondPass ? `, ${t.originalKept}` : ""}
+              </span>
+              <button type="button" className="quiet-link" onClick={() => fileRef.current?.click()}>
+                {t.replacePhoto}
+              </button>
+            </div>
+          )}
 
+          {/* The mark/brush canvas exists in the DOM from mount, hidden and
+              inert until a photo is loaded (pointer handlers no-op outside
+              editing mode), so the brush layer is always present. It is not
+              rendered in success mode, where the result canvas takes over
+              the same ref. */}
+          {mode !== "success" && (
+            <div className="tool-stage" hidden={!showStage || !dims}>
+              <canvas
+                ref={displayRef}
+                data-canvas
+                data-masked={showStage && dims && hasMask ? "true" : undefined}
+                className="tool-canvas"
+                role="img"
+                aria-label={t.canvasLabel}
+                onPointerDown={onCanvasPointerDown}
+                onPointerMove={onCanvasPointerMove}
+                onPointerUp={onCanvasPointerUp}
+                onPointerCancel={onCanvasPointerUp}
+              />
+            </div>
+          )}
+
+          {showStage && dims && (
+            <>
               {mode === "editing" && (
                 <>
                   <p className="tool-hint tool-edit-hint" data-edit-hint="true">
