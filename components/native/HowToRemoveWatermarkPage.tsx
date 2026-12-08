@@ -41,7 +41,7 @@ function GuideFigure() {
   );
 }
 
-export default function HowToRemoveWatermarkPage({ content }: { content?: unknown }) {
+export default function HowToRemoveWatermarkPage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as GuideContent;
   const sections = c.sections ?? [];
   const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];

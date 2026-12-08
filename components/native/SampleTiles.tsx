@@ -52,7 +52,7 @@ export default function SampleTiles({
   heading,
   intro,
 }: {
-  samples: ToolSample[];
+  samples: ToolSample[]; // authored sample tiles
   heading: string;
   intro: string;
 }) {

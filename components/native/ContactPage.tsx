@@ -20,7 +20,7 @@ type ContactContent = {
 const content = contactJson as ContactContent;
 const strings = uiStringsFor("en");
 
-export default function ContactPage() {
+export default function ContactPage() { // authored native page
   const sections = content.sections ?? [];
   const intro = sections[0];
   const guidance = sections.slice(1);

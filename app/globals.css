@@ -14,21 +14,39 @@
 }
 
 :root {
-  --ink-muted: #4c565b;
-  --paper-soft: #e9eeec;
-  --bench-soft: #2a333c;
-  --bench-muted: #c3cec9;
-  --bench-faint: #aeb9b6;
-  --link: #b7224e;
-  --link-on-bench: #f4bfcb;
-  --stamp-warn: #9a5b12;
-  --ok: #2e6b4f;
+  /* Darkroom bench palette (design decision 2026-12-07):
+     ground #10141f · panel #1a2233 · reveal red #e84855 (ink on buttons)
+     · quiet aqua #9ad1c7 · edge #33405c. */
+  --ink-muted: #a9b4c4;
+  --paper-soft: #202a3d;
+  --bench-soft: #212b3f;
+  --bench-muted: #a9b4c4;
+  --bench-faint: #8a96ab;
+  --link: #9ad1c7;
+  --link-on-bench: #9ad1c7;
+  --stamp-warn: #f2b544;
+  --ok: #6fcf9a;
+  --bench: #121a2b;
+  --bench-text: var(--text);
+  --line: var(--edge);
+  --border: var(--edge);
+  --font-head: var(--font-display);
+  --container: 1180px;
   --ease: cubic-bezier(0.3, 0, 0.2, 1);
   --type-display: clamp(2.15rem, 4.4vw, 3.25rem);
   --type-title: clamp(1.45rem, 2.6vw, 1.9rem);
   --type-heading: 1.22rem;
   --type-lead: 1.13rem;
   --header-h: 64px;
+}
+
+/* unstyled prose links (hero ledes, step cards, inline rich text) get the
+   site's aqua; chrome and component links override below */
+a {
+  color: var(--link);
+}
+a:hover {
+  color: var(--text);
 }
 
 /* ---------- shell ---------- */
@@ -150,22 +168,53 @@
 /* ---------- buttons ---------- */
 .btn {
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font: inherit;
+  font-weight: 700;
+  min-height: 48px;
+  padding: 10px 22px;
+  border-radius: var(--radius-inner);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+}
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  /* dark ink tuned to the red accent fill (≈5.2:1 on #e84855); kept local so no
+     page-ground token pair is left stale */
+  color: #10141f;
+}
+.btn-secondary {
+  background: transparent;
+  border-color: var(--edge);
+  color: var(--text);
+  min-height: 48px;
+}
+.btn-secondary:hover {
+  border-color: var(--text-quiet);
+}
+.btn-secondary:active {
+  background: rgba(154, 209, 199, 0.12);
 }
 .btn-primary:hover {
-  background: #a01e46;
+  background: #c2313d;
 }
 .btn-primary:active {
-  background: #85183a;
+  background: #a82833;
 }
 .btn-secondary {
   min-height: 48px;
 }
 .btn-secondary:hover {
-  background: #e3e9e6;
-  border-color: #5c6764;
+  background: #243044;
+  border-color: #33405c;
 }
 .btn-secondary:active {
-  background: #d5deda;
+  background: #2b3a55;
 }
 /* the same secondary control on a dark band keeps its shape, light edge */
 .page-hero .btn-secondary {
@@ -174,7 +223,7 @@
 }
 .page-hero .btn-secondary:hover {
   background: rgba(255, 255, 255, 0.1);
-  border-color: #d4dbe1;
+  border-color: #2b3a55;
 }
 .page-hero .btn-secondary:active {
   background: rgba(255, 255, 255, 0.16);
@@ -314,7 +363,7 @@
   width: 100%;
   height: auto;
   border-radius: var(--radius-inner);
-  background: #eef1ef;
+  background: #141a2b;
 }
 canvas.tool-canvas {
   cursor: crosshair;
@@ -345,7 +394,7 @@ canvas.tool-canvas {
 }
 .brush-toggle {
   display: inline-flex;
-  border: 2px solid #5c6764;
+  border: 2px solid #33405c;
   border-radius: var(--radius-inner);
   overflow: hidden;
 }
@@ -361,20 +410,20 @@ canvas.tool-canvas {
   cursor: pointer;
 }
 .brush-toggle button + button {
-  border-left: 2px solid #5c6764;
+  border-left: 2px solid #33405c;
 }
 .brush-toggle button[aria-pressed="true"] {
-  background: #33262b;
+  background: #3a232c;
   color: #ffffff;
 }
 .brush-toggle button:hover {
   background: var(--paper-soft);
 }
 .brush-toggle button[aria-pressed="true"]:hover {
-  background: #3f3036;
+  background: #452b35;
 }
 .tool-chip {
-  border: 2px solid #5c6764;
+  border: 2px solid #33405c;
   border-radius: var(--radius-inner);
   background: var(--surface);
   color: var(--text);
@@ -389,7 +438,7 @@ canvas.tool-canvas {
   background: var(--paper-soft);
 }
 .tool-chip:active {
-  background: #d5deda;
+  background: #2b3a55;
 }
 .brush-size {
   display: inline-flex;
@@ -420,14 +469,14 @@ input[type="range"].brush-range {
 input[type="range"].brush-range::-webkit-slider-runnable-track {
   height: 6px;
   border-radius: 3px;
-  background: #d7dedb;
-  border: 1px solid #9aa5a1;
+  background: #2b3a55;
+  border: 1px solid #6f819c;
 }
 input[type="range"].brush-range::-moz-range-track {
   height: 6px;
   border-radius: 3px;
-  background: #d7dedb;
-  border: 1px solid #9aa5a1;
+  background: #2b3a55;
+  border: 1px solid #6f819c;
 }
 input[type="range"].brush-range::-webkit-slider-thumb {
   -webkit-appearance: none;
@@ -438,7 +487,7 @@ input[type="range"].brush-range::-webkit-slider-thumb {
   border-radius: 50%;
   background: var(--accent);
   border: 2px solid #ffffff;
-  box-shadow: 0 0 0 1px #7c3049;
+  box-shadow: 0 0 0 1px #10141f;
 }
 input[type="range"].brush-range::-moz-range-thumb {
   width: 22px;
@@ -446,7 +495,7 @@ input[type="range"].brush-range::-moz-range-thumb {
   border-radius: 50%;
   background: var(--accent);
   border: 2px solid #ffffff;
-  box-shadow: 0 0 0 1px #7c3049;
+  box-shadow: 0 0 0 1px #10141f;
 }
 input[type="range"].brush-range:focus-visible {
   outline: 3px solid var(--accent);
@@ -502,12 +551,36 @@ input[type="range"].brush-range:focus-visible {
   font-weight: 600;
   font-size: 0.95rem;
 }
+.field {
+  background: #202a3d;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 10px 12px;
+  font: inherit;
+  width: 100%;
+  max-width: 100%;
+}
+.field::placeholder {
+  color: var(--bench-faint);
+}
+.field:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.field:hover {
+  border-color: var(--bench-faint);
+}
 select.field {
   min-height: 44px;
   padding: 8px 30px 8px 12px;
-  border: 1px solid #5c6764;
+  border: 1px solid #33405c;
   border-radius: 10px;
-  background-color: #ffffff;
+  background-color: #202a3d;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a9b4c4' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  appearance: none;
   color: var(--text);
   font-size: 0.95rem;
   max-width: 100%;
@@ -521,7 +594,7 @@ select.field {
   color: var(--ok);
 }
 .tool-note[data-tone="error"] {
-  color: #8c1d3f;
+  color: #ff8a93;
   font-weight: 600;
 }
 .tool-note[data-tone="warn"] {
@@ -531,18 +604,18 @@ select.field {
 /* the start button before the tool has a photo: same shape, quieter fill,
    the label says what it waits for, and a press still answers */
 .btn-primary[aria-disabled="true"] {
-  background: #c74b68;
-  border-color: #c74b68;
+  background: #8f2d38;
+  border-color: #8f2d38;
   color: #ffffff;
   cursor: not-allowed;
 }
 .btn-primary[aria-disabled="true"]:hover {
-  background: #c74b68;
-  border-color: #c74b68;
+  background: #8f2d38;
+  border-color: #8f2d38;
 }
 .btn-primary[aria-disabled="true"]:active {
-  background: #b73a57;
-  border-color: #b73a57;
+  background: #7d2630;
+  border-color: #7d2630;
 }
 
 /* primary + progress */
@@ -607,7 +680,7 @@ select.field {
   font-weight: 600;
 }
 .stage-chips li[data-current="true"] {
-  background: #33262b;
+  background: #3a232c;
   color: #ffffff;
   font-weight: 600;
 }
@@ -772,10 +845,10 @@ select.field {
   font: inherit;
 }
 .sample-tile:hover {
-  background: #333e48;
+  background: #2a3346;
 }
 .sample-tile:active {
-  background: #3c4854;
+  background: #313d54;
 }
 .sample-tile img {
   width: 100%;
@@ -1101,7 +1174,7 @@ select.field {
   display: flex;
   width: max-content;
   margin-inline: auto;
-  border: 2px solid #5c6764;
+  border: 2px solid #33405c;
   border-radius: 999px;
   overflow: hidden;
   margin-bottom: clamp(20px, 3vw, 28px);
@@ -1119,17 +1192,17 @@ select.field {
   cursor: pointer;
 }
 .billing-toggle button + button {
-  border-left: 2px solid #5c6764;
+  border-left: 2px solid #33405c;
 }
 .billing-toggle button[aria-pressed="true"] {
-  background: #33262b;
+  background: #3a232c;
   color: #ffffff;
 }
 .billing-toggle button:hover {
   background: var(--paper-soft);
 }
 .billing-toggle button[aria-pressed="true"]:hover {
-  background: #3f3036;
+  background: #452b35;
 }
 .plan-grid {
   display: grid;
@@ -1174,7 +1247,7 @@ select.field {
   top: -13px;
   left: 22px;
   background: var(--accent);
-  color: #ffffff;
+  color: #10141f;
   font-weight: 700;
   font-size: 0.88rem;
   padding: 4px 12px;
@@ -1372,7 +1445,7 @@ table.compare td {
   color: var(--ok);
 }
 .contact-status[data-tone="error"] {
-  color: #8c1d3f;
+  color: #ff8a93;
   font-weight: 600;
 }
 .contact-aside {
@@ -1404,7 +1477,7 @@ table.compare td {
   margin: 0;
 }
 .account-status[data-tone="error"] {
-  color: #8c1d3f;
+  color: #ff8a93;
   font-weight: 600;
 }
 
@@ -1417,7 +1490,7 @@ table.compare td {
 .btn-soon:hover,
 .btn-soon:active {
   background: var(--surface);
-  border-color: #5c6764;
+  border-color: #33405c;
 }
 
 /* legal documents: a compact on-this-page line above the article */
@@ -1732,9 +1805,6 @@ table.account-table td {
 }
 
 /* ---------- tool polish ---------- */
-:root {
-  --ink-muted: #4c565b;
-}
 .tool-body {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
@@ -1769,7 +1839,7 @@ table.account-table td {
   min-height: 40px;
   padding: 6px 10px;
   border-radius: 10px;
-  border: 1px solid #8b9693;
+  border: 1px solid #33405c;
   color: var(--text);
   font-size: 0.95rem;
 }
@@ -2046,4 +2116,50 @@ table.account-table td {
 }
 .plans-photo {
   margin-top: 2.5rem;
+}
+
+/* ---------- timestamp guide: bench step strip ---------- */
+.step-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 32px 0 8px;
+  list-style: none;
+  padding: 0;
+}
+.step-card {
+  background: var(--bench);
+  border-radius: var(--radius-inner);
+  padding: 20px 18px 18px;
+}
+.step-num {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.step-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+}
+.step-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-quiet);
+}
+.rights-note {
+  background: var(--bench);
+  border-radius: var(--radius-inner);
+  padding: 22px 24px;
+  margin: 28px 0;
+}
+.rights-note h2 {
+  margin-top: 0;
+}
+@media (max-width: 860px) {
+  .step-strip {
+    grid-template-columns: 1fr;
+  }
 }

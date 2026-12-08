@@ -195,7 +195,7 @@ function checkedNote(table: PlanTable): ReactNode {
   );
 }
 
-export default function PricingPage({ content }: { content?: unknown }) {
+export default function PricingPage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as PricingContent;
   const sections = c.sections ?? [];
   const plansSection = sections.find((section) => section.id === "plans");

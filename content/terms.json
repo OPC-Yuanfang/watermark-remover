@@ -1,60 +1,40 @@
 {
   "title": "Terms of Service — Watermark Remover",
-  "description": "The rules for using Watermark Remover: use it only on images you have the rights to, whether you erase a photo watermark or a text watermark on your own work.",
+  "description": "The terms that apply when you use Watermark Remover: free browser use, paid cloud images, your responsibilities for image rights, and limits of liability.",
   "h1": "Terms of Service",
-  "heroText": "",
+  "heroText": "These terms govern your use of Watermark Remover. By using the site you agree to them.",
   "ctas": [
     {
-      "label": "See plans",
-      "href": "/pricing/",
+      "label": "Contact about these terms",
+      "href": "/contact/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "body": "This service is run by its owner and is not connected to any of the watermark-removal tools it is compared with. It offers two ways to remove a watermark from a picture: a free path that works on your own device in your browser, and paid cloud images handled by a stronger cloud model. The browser path works on still images.",
-      "id": "what-this-is",
-      "title": "What this service is"
+      "id": "what-the-service-does",
+      "title": "What the service does",
+      "body": "Watermark Remover is an independent site run by its owner, with no affiliation to any company or product named on the site. It offers a free watermark-removal result computed on your own device in your browser, and optional paid cloud images that are processed on the site's server. Plans and prices are as shown on the pricing page at the time of purchase."
     },
     {
-      "body": "Use the tool only on images you own or have permission to edit. Removing a logo watermark, a text watermark or a date stamp is fine when the picture is yours: your own drafts, your own camera files, your own client work. It is not fine when the watermark marks someone else's copyright, and we may suspend access from anyone who uses the service on images they have no rights to.",
-      "id": "acceptable-use",
-      "title": "Acceptable use"
+      "id": "your-content-and-rights",
+      "title": "Your images and your rights",
+      "body": "You keep all rights to the photos you process. You confirm you own each image or have permission to edit it, and that removing a visible mark from it does not infringe anyone's rights. The site cannot verify this and is not responsible for edits you make to images you do not have the rights to. The site never stores, shares or claims rights over your images: free results never leave your device, and cloud inputs are processed only to produce your result."
     },
     {
-      "body": "The result depends on the picture. Simple marks on even backgrounds usually come out clean; a mark over a busy, detailed area may leave traces, because content aware fill has to invent what was hidden. Results on photos where you own the rights come back at the original resolution, up to each plan's export size. We provide the tool as it is, without a guarantee that every result will look the way you expect.",
-      "id": "what-we-promise",
-      "title": "What the tool does and does not promise"
+      "id": "subscriptions",
+      "title": "Subscriptions and passes",
+      "body": "Paid plans are billed through a third-party payment provider. Monthly and yearly subscriptions renew automatically until cancelled; cancelling stops the next charge and the plan runs to the end of the paid period. One-time passes are valid for the period stated at purchase and do not renew. Refunds follow the [refund policy](/refund-policy/)."
     },
     {
-      "body": "Paid cloud images will be sold on the plans and prices shown on the [pricing page](/pricing/) once those plans launch. Subscriptions renew until you cancel, on the terms on that page; the [refund policy](/refund-policy/) explains when a payment can be returned. Plan allowances do not roll over unless the plan page says so.",
-      "id": "payments",
-      "title": "Payments and plans"
+      "id": "availability-and-liability",
+      "title": "Availability and liability",
+      "body": "The service is provided as is, without warranties of any kind beyond what law requires. The site does not promise a specific result quality, since removal quality depends on each image. To the extent law allows, the site's liability for any claim is limited to the amount you paid it in the preceding twelve months."
     },
     {
-      "body": "To the extent the law allows, we are not liable for indirect losses that follow from using the results, including how you use an image afterwards. Getting the rights question right before you edit stays with you.",
-      "id": "liability",
-      "title": "Liability"
-    },
-    {
-      "body": "If these terms change, the new version is published on this page. Big changes to prices or allowances appear on the pricing page, and a cancel-and-refund line sits beside it.",
       "id": "changes",
-      "title": "Changes to these terms"
+      "title": "Changes to these terms",
+      "body": "The owner may update these terms; the current version on this page applies from the day it is published. Questions go through the contact page."
     }
-  ],
-  "faq": [
-    {
-      "answer": "Only if you have the rights to edit them. A watermark usually means someone claims copyright on the picture, so removing it without permission is both a copyright problem and a breach of these terms. The tool is meant for your own photos, drafts and client work.",
-      "question": "Can I use this on images I found online?"
-    }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Terms of Service",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Watermark Remover"
-    }
-  }
+  ]
 }

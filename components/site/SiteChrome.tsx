@@ -201,7 +201,7 @@ export function BrandMark({ className }: { className?: string }) {
       />
       <path
         d="M9 24 24 9"
-        stroke="#d12d5c"
+        stroke="#e84855"
         strokeWidth="3.4"
         strokeLinecap="round"
       />

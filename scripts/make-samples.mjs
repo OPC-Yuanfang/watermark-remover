@@ -146,13 +146,117 @@ async function loadSharp() {
   }
 }
 
+/**
+ * The mark's own bounding boxes, computed from the mark layer itself: render
+ * the same SVG that was composited onto the photo, alone over transparency,
+ * and take the connected components of its alpha channel (merged across the
+ * small gaps inside one mark). The tool seeds its brush mask with these, so
+ * "try a sample" removes the real mark on the first press.
+ *
+ * @param {import("sharp").Sharp} sharp
+ * @param {Buffer} svg
+ */
+async function markBoxes(sharp, svg, w, h) {
+  try {
+    const { data, info } = await sharp(svg).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    const aw = info.width;
+    const ah = info.height;
+    const on = new Uint8Array(aw * ah);
+    for (let i = 0; i < aw * ah; i++) if (data[i * 4 + 3] > 10) on[i] = 1;
+    const seen = new Uint8Array(aw * ah);
+    const stack = [];
+    const rects = [];
+    for (let start = 0; start < aw * ah; start++) {
+      if (!on[start] || seen[start]) continue;
+      stack.length = 0;
+      stack.push(start);
+      seen[start] = 1;
+      let x0 = aw;
+      let y0 = ah;
+      let x1 = -1;
+      let y1 = -1;
+      while (stack.length) {
+        const idx = stack.pop() ?? 0;
+        const x = idx % aw;
+        const y = (idx / aw) | 0;
+        if (x < x0) x0 = x;
+        if (x > x1) x1 = x;
+        if (y < y0) y0 = y;
+        if (y > y1) y1 = y;
+        for (let dy = -1; dy <= 1; dy++) {
+          const ny = y + dy;
+          if (ny < 0 || ny >= ah) continue;
+          for (let dx = -1; dx <= 1; dx++) {
+            const nx = x + dx;
+            if (nx < 0 || nx >= aw) continue;
+            const nIdx = ny * aw + nx;
+            if (on[nIdx] && !seen[nIdx]) {
+              seen[nIdx] = 1;
+              stack.push(nIdx);
+            }
+          }
+        }
+      }
+      rects.push({ x0, y0, x1, y1 });
+    }
+    if (!rects.length) return undefined;
+    // Merge components that sit inside one mark (letters of a word, the
+    // caption's underline) but leave separate lines apart.
+    const margin = Math.max(4, Math.round(Math.min(aw, ah) * 0.02));
+    const merged = [];
+    for (const rect of rects) {
+      let cur = { ...rect };
+      let grew = true;
+      while (grew) {
+        grew = false;
+        for (let i = 0; i < merged.length; i++) {
+          const m = merged[i];
+          const touch =
+            cur.x0 - margin <= m.x1 &&
+            m.x0 - margin <= cur.x1 &&
+            cur.y0 - margin <= m.y1 &&
+            m.y0 - margin <= cur.y1;
+          if (touch) {
+            merged.splice(i, 1);
+            cur = {
+              x0: Math.min(cur.x0, m.x0),
+              y0: Math.min(cur.y0, m.y0),
+              x1: Math.max(cur.x1, m.x1),
+              y1: Math.max(cur.y1, m.y1),
+            };
+            grew = true;
+            break;
+          }
+        }
+      }
+      merged.push(cur);
+    }
+    const pad = 3;
+    return merged.map((m) => ({
+      x: Math.max(0, m.x0 - pad),
+      y: Math.max(0, m.y0 - pad),
+      w: Math.min(aw - Math.max(0, m.x0 - pad), m.x1 - m.x0 + 1 + pad * 2),
+      h: Math.min(ah - Math.max(0, m.y0 - pad), m.y1 - m.y0 + 1 + pad * 2),
+    }));
+  } catch {
+    return undefined;
+  }
+}
+
 async function main() {
   const sharp = await loadSharp();
+  const previous = await readFile(MANIFEST_PATH, "utf8")
+    .then((text) => JSON.parse(text))
+    .catch(() => null);
   const manifest = [];
   for (const sample of SAMPLES) {
     const outPath = join(OUT_DIR, sample.out);
     let width = sample.width;
     let height = Math.round(sample.width * 0.66);
+    // Where the demo mark sits, as the generator itself drew it. The tool
+    // seeds the visitor's mask with these boxes on sample load, so the
+    // one-click demo always removes the real mark.
+    let marks = previous?.samples?.find((entry) => entry.id === sample.id)?.marks;
     if (sharp) {
       try {
         await mkdir(OUT_DIR, { recursive: true });
@@ -168,7 +272,9 @@ async function main() {
           .toFile(outPath);
         width = info.width;
         height = info.height;
-        console.log(`make-samples: wrote ${outPath} (${info.width}x${info.height}, ${info.size} bytes)`);
+        const boxes = await markBoxes(sharp, svg, info.width, info.height);
+        if (boxes?.length) marks = boxes;
+        console.log(`make-samples: wrote ${outPath} (${info.width}x${info.height}, ${info.size} bytes, ${marks?.length ?? 0} mark box(es))`);
       } catch (error) {
         console.warn(`make-samples: failed on ${sample.base}, keeping any existing file (${error?.message ?? error})`);
       }
@@ -178,6 +284,7 @@ async function main() {
       src: `/samples/${sample.out}`,
       width,
       height,
+      ...(marks?.length ? { marks } : {}),
       titleKey: sample.title,
       altKey: sample.alt,
       labelKey: sample.label,

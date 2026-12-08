@@ -6,6 +6,26 @@
       "src": "/samples/sample-product-logo.jpg",
       "width": 1600,
       "height": 1202,
+      "marks": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 545,
+          "h": 246
+        },
+        {
+          "x": 206,
+          "y": 370,
+          "w": 620,
+          "h": 309
+        },
+        {
+          "x": 0,
+          "y": 771,
+          "w": 545,
+          "h": 274
+        }
+      ],
       "titleKey": "sampleTitleLogo",
       "altKey": "sampleAltLogo",
       "labelKey": "sampleLabelLogo",
@@ -17,6 +37,14 @@
       "src": "/samples/sample-camera-stamp.jpg",
       "width": 975,
       "height": 644,
+      "marks": [
+        {
+          "x": 666,
+          "y": 571,
+          "w": 296,
+          "h": 63
+        }
+      ],
       "titleKey": "sampleTitleStamp",
       "altKey": "sampleAltStamp",
       "labelKey": "sampleLabelStamp",
@@ -28,6 +56,80 @@
       "src": "/samples/sample-photos-caption.jpg",
       "width": 1600,
       "height": 1075,
+      "marks": [
+        {
+          "x": 625,
+          "y": 929,
+          "w": 49,
+          "h": 62
+        },
+        {
+          "x": 1099,
+          "y": 929,
+          "w": 171,
+          "h": 62
+        },
+        {
+          "x": 1286,
+          "y": 929,
+          "w": 49,
+          "h": 62
+        },
+        {
+          "x": 99,
+          "y": 930,
+          "w": 120,
+          "h": 60
+        },
+        {
+          "x": 235,
+          "y": 929,
+          "w": 260,
+          "h": 62
+        },
+        {
+          "x": 691,
+          "y": 930,
+          "w": 53,
+          "h": 61
+        },
+        {
+          "x": 763,
+          "y": 930,
+          "w": 66,
+          "h": 60
+        },
+        {
+          "x": 847,
+          "y": 930,
+          "w": 67,
+          "h": 60
+        },
+        {
+          "x": 932,
+          "y": 930,
+          "w": 45,
+          "h": 60
+        },
+        {
+          "x": 994,
+          "y": 930,
+          "w": 55,
+          "h": 60
+        },
+        {
+          "x": 551,
+          "y": 951,
+          "w": 19,
+          "h": 21
+        },
+        {
+          "x": 93,
+          "y": 1010,
+          "w": 838,
+          "h": 8
+        }
+      ],
       "titleKey": "sampleTitleCaption",
       "altKey": "sampleAltCaption",
       "labelKey": "sampleLabelCaption",
@@ -39,6 +141,26 @@
       "src": "/samples/sample-desk-corner.jpg",
       "width": 1600,
       "height": 1068,
+      "marks": [
+        {
+          "x": 138,
+          "y": 74,
+          "w": 335,
+          "h": 47
+        },
+        {
+          "x": 500,
+          "y": 74,
+          "w": 265,
+          "h": 47
+        },
+        {
+          "x": 60,
+          "y": 75,
+          "w": 45,
+          "h": 45
+        }
+      ],
       "titleKey": "sampleTitleCorner",
       "altKey": "sampleAltCorner",
       "labelKey": "sampleLabelCorner",

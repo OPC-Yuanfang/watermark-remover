@@ -19,7 +19,7 @@ type Section = {
   steps?: Step[];
   items?: Step[];
 };
-type FaqItem = { question: string; answer: string };
+type FaqItem = { title: string; body: string };
 type SampleEntry = {
   id: string;
   src: string;
@@ -30,7 +30,7 @@ type SampleEntry = {
   labelKey: string;
   credit: string;
   sourceUrl: string;
-};
+  marks?: { x: number; y: number; w: number; h: number }[];};
 
 const strings = uiStringsFor(siteConfig.language ?? "en");
 const s = strings as unknown as Record<string, string>;
@@ -41,8 +41,9 @@ const ctas = ((home as unknown as { ctas?: { label: string; href: string; primar
 const closing = ((home as unknown as { closing?: { text: string; action: { label: string; href: string } } }).closing) ?? null;
 
 /** Render "[text](href)" inline links inside a paragraph of approved copy. */
-function inlineLinks(text: string): ReactNode[] {
+function inlineLinks(text: string | undefined): ReactNode[] {
   const parts: ReactNode[] = [];
+  if (!text) return parts;
   const re = /\[([^\]]+)\]\(([^)]+)\)/g;
   let last = 0;
   let key = 0;
@@ -116,7 +117,7 @@ function ProofPair() {
 /** The privacy section's anchor: the whole job drawn inside one browser tab,
  * with the one connection it never makes crossed out. Drawn in code because
  * the point is the boundary, not the pixels. */
-export default function HomePage() {
+export default function HomePage() { // authored native page
   const toolRef = useRef<WatermarkToolHandle | null>(null);
   const samples: ToolSample[] = (
     ((samplesManifest as unknown as { samples?: SampleEntry[] }).samples) ?? []
@@ -130,6 +131,7 @@ export default function HomePage() {
     alt: s[entry.altKey] ?? "",
     credit: entry.credit,
     sourceUrl: entry.sourceUrl,
+    marks: entry.marks,
   }));
 
   const faqTitle = sections.find((sec) => sec.id === "faq")?.title ?? s.faqHeading;
@@ -293,10 +295,10 @@ export default function HomePage() {
             </div>
             <div className="faq-list">
               {faqItems.map((item) => (
-                <details key={item.question} className="faq-item">
-                  <summary>{item.question}</summary>
+                <details key={item.title} className="faq-item">
+                  <summary>{item.title}</summary>
                   <div className="faq-answer">
-                    <p>{inlineLinks(item.answer)}</p>
+                    <p>{inlineLinks(item.body)}</p>
                   </div>
                 </details>
               ))}

@@ -1,11 +1,11 @@
 {
-  "title": "Watermark Remover pricing — paid plans coming soon",
-  "description": "Start free in your browser — no account, nothing uploaded. Paid plans that add cloud restorations, batch cleanup and larger exports are coming soon.",
-  "h1": "Watermark Remover pricing",
-  "heroText": "Plans for people who clean photos for a living, and for the one batch that needs a stronger model. The free browser tool stays free with no account; the paid plans add cloud restorations on top of it.",
+  "title": "Watermark Remover Pricing & Plans",
+  "description": "See Watermark Remover plans: the free in-browser tool, Pro and Studio cloud image plans, and a 30-day Cloud Pass. Secure checkout, cancel anytime.",
+  "h1": "Watermark Remover pricing and plans",
+  "heroText": "Every plan starts from the same free tool: watermark removal that runs in your browser on your own device, with no sign-up. Paying only buys the stronger cloud model for marks your device cannot fix, and a plan is never needed to try the tool.",
   "ctas": [
     {
-      "label": "Start free in the browser",
+      "label": "Remove a watermark free",
       "href": "/",
       "primary": false
     }
@@ -14,42 +14,47 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Prices in US dollars. Yearly billing costs less per month; switch on the toggle when you buy. What the money buys is a set number of cloud restorations per tier: each one is a photo our server cleans for you with a stronger fill model than the browser tool, so busy scenes come out cleaner and you never wait on your own machine. The per-tier number is what you are paying for.",
+      "body": "Choose how you pay for cloud images, or stay on the free tool that runs on your device. Secure checkout through Stripe, cancel anytime.",
       "items": [
         {
           "title": "Free",
-          "body": "The browser tool itself. No account, no count and nothing to buy — the paid plans add to it."
+          "body": "$0. Watermark removal on your own device: no sign-up, no daily count, nothing uploaded. The right fit for quick jobs where the built-in result is good enough."
         },
         {
           "title": "Pro",
-          "body": "For people who clean a big set of shots each week and want the deeper fill on busy scenes."
+          "body": "$3 for your first month, new customers only, then $7 a month. 50 cloud images a month with the stronger cloud model for marks your device struggles with."
         },
         {
           "title": "Pro yearly",
-          "body": "The same Pro plan on one yearly bill. For anyone who would rather set it up once than pay month by month."
+          "body": "$6 a month, billed $72 a year. The same 50 cloud images a month, 14% cheaper than paying monthly. Best value if you clean photos most weeks."
         },
         {
           "title": "Studio",
-          "body": "For sellers who clean product shots in daily batches and need room for a steady order flow."
+          "body": "$19 a month for 150 cloud images a month. Built for shops and studios that clean product photos in volume."
         },
         {
           "title": "Studio yearly",
-          "body": "The daily-workflow plan, without a monthly bill to keep track of."
+          "body": "About $16.67 a month, billed $200 a year. The same 150 cloud images a month, 12% cheaper than monthly."
         },
         {
           "title": "Cloud Pass",
-          "body": "One payment, one window of use — sized for a single big clearing job or a seasonal restock. Never renews."
+          "body": "$14 once, lasts 30 days: 80 cloud images over 30 days. One payment, no renewal — a fit for a single project or a backlog you want cleared."
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/pricing-studio-desk.png",
+        "alt": "A desk with packing orders and prints ready for an online shop",
+        "credit": "Kampus Production via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/"
+      }
     },
     {
       "id": "comparison",
       "title": "What separates the plans",
-      "body": "Every plan includes the free browser tool. These are the differences.",
+      "body": "The plans differ in three ways: how many cloud images you get, how you pay, and where the work runs.",
       "table": {
-        "caption": "Plan comparison",
+        "caption": "Plan differences at a glance",
         "columns": [
-          "Plan",
           "Free",
           "Pro",
           "Studio",
@@ -58,149 +63,120 @@
         "rows": [
           {
             "cells": [
-              "Price",
-              "$0",
-              "$7/mo (first month $3)",
-              "$19/mo",
-              "$14 once"
+              "Cloud images",
+              "—",
+              "50 a month",
+              "150 a month"
             ],
-            "status": "working",
-            "recordKey": "cmp-price",
-            "observedAt": "2026-11-28"
+            "status": "working"
           },
           {
             "cells": [
-              "Yearly option",
+              "Billing",
+              "Free",
+              "$7 a month or $72 a year",
+              "$19 a month or $200 a year"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Intro offer",
               "—",
-              "$6/mo, billed $72 yearly",
-              "$16.67/mo, billed $200 yearly",
+              "$3 first month",
               "—"
             ],
-            "status": "working",
-            "recordKey": "cmp-annual",
-            "observedAt": "2026-11-28"
+            "status": "working"
           },
           {
             "cells": [
-              "Cloud AI restorations",
-              "0",
-              "50 / month",
-              "150 / month",
-              "80 over 30 days"
+              "Where it runs",
+              "Your device",
+              "Cloud model",
+              "Cloud model"
             ],
-            "status": "working",
-            "recordKey": "cmp-units",
-            "observedAt": "2026-11-28"
+            "status": "working"
           },
           {
             "cells": [
-              "Batch size",
-              "1",
-              "10",
-              "50",
-              "10"
+              "Renewal",
+              "Never ends",
+              "Monthly or yearly, cancel anytime",
+              "Monthly or yearly, cancel anytime"
             ],
-            "status": "working",
-            "recordKey": "cmp-batch",
-            "observedAt": "2026-11-28"
-          },
-          {
-            "cells": [
-              "Max export size",
-              "4000px",
-              "Full resolution",
-              "8000px",
-              "Full resolution"
-            ],
-            "status": "working",
-            "recordKey": "cmp-resolution",
-            "observedAt": "2026-11-28"
-          },
-          {
-            "cells": [
-              "Renews",
-              "Never",
-              "Monthly or yearly",
-              "Monthly or yearly",
-              "Never"
-            ],
-            "status": "working",
-            "recordKey": "cmp-renewal",
-            "observedAt": "2026-11-28"
+            "status": "working"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-11-28"
       }
     },
     {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "How payment, renewal and cancellation work — the short answers below."
+      "title": "Pricing questions",
+      "body": "Short answers on paying, cancelling and refunds."
     }
   ],
   "faq": [
     {
-      "question": "How does the first-month offer work?",
-      "answer": "New customers get an introductory price on their first month of Pro, shown on the Pro card above. From the second month the normal monthly price applies. The offer applies once per customer, so cancelling and buying again brings back the regular price."
+      "question": "How does the $3 first month work?",
+      "answer": "Your first month of Pro costs $3 instead of $7. It applies to new customers only, and from month two the plan renews at $7 a month unless you cancel. See the refund and cancellation policy for what happens if you cancel mid-month: [Refund & Cancellation Policy](/refund-policy/)."
     },
     {
-      "question": "How do I cancel a subscription?",
-      "answer": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+      "question": "Can I cancel a subscription?",
+      "answer": "Yes. Cancel from your account page and your plan stops renewing at the end of the period you already paid for. The details, including refunds, live on the [Refund & Cancellation Policy](/refund-policy/) page."
     },
     {
-      "question": "What happens when I run out of cloud restorations?",
-      "answer": "Cloud restorations pause until your next billing month, or you move up to Studio for 150 a month. The free browser tool keeps working the whole time with no count, so small jobs never stop."
+      "question": "What happens when my cloud images run out?",
+      "answer": "You keep the free on-device tool with no count, so nothing blocks. On Pro or Studio, the monthly allowance resets at your next billing date; a Cloud Pass simply ends after 30 days. Need more images sooner? Switch plans on this page."
     },
     {
-      "question": "Do I have to subscribe for one batch of photos?",
-      "answer": "No. The Cloud Pass card above is built for exactly that: one payment for a fixed batch of restorations in one window, no subscription to cancel. It suits a single clearing job or a seasonal restock better than a monthly plan."
-    },
-    {
-      "question": "Can I get a refund?",
-      "answer": "Cloud Pass is a one-time purchase and never renews, so there is nothing to cancel. For subscriptions, cancellation takes effect at the end of the paid period and the full terms, including when a refund applies, are on the [refund policy page](/refund-policy/)."
+      "question": "Does a plan change how the free tool works?",
+      "answer": "No. The on-device removal stays exactly as it is, free and without a count, on every plan. See [how the tool works](/how-it-works/) for what each path does with your file."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "OfferCatalog",
-        "name": "Watermark Remover pricing",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "Free",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
+        "@type": "SoftwareApplication",
+        "name": "Watermark Remover",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": [
           {
             "@type": "Offer",
             "name": "Pro",
-            "price": "7",
-            "priceCurrency": "USD"
+            "price": "7.00",
+            "priceCurrency": "USD",
+            "description": "50 cloud images a month, $3 for the first month"
           },
           {
             "@type": "Offer",
             "name": "Pro yearly",
-            "price": "72",
-            "priceCurrency": "USD"
+            "price": "72.00",
+            "priceCurrency": "USD",
+            "description": "50 cloud images a month, billed yearly"
           },
           {
             "@type": "Offer",
             "name": "Studio",
-            "price": "19",
-            "priceCurrency": "USD"
+            "price": "19.00",
+            "priceCurrency": "USD",
+            "description": "150 cloud images a month"
           },
           {
             "@type": "Offer",
             "name": "Studio yearly",
-            "price": "200",
-            "priceCurrency": "USD"
+            "price": "200.00",
+            "priceCurrency": "USD",
+            "description": "150 cloud images a month, billed yearly"
           },
           {
             "@type": "Offer",
             "name": "Cloud Pass",
-            "price": "14",
-            "priceCurrency": "USD"
+            "price": "14.00",
+            "priceCurrency": "USD",
+            "description": "80 cloud images over 30 days, one payment"
           }
         ]
       },
@@ -209,18 +185,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How does the first-month offer work?",
+            "name": "How does the $3 first month work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "New customers get an introductory price on their first month of Pro, shown on the Pro card above. From the second month the normal monthly price applies."
+              "text": "Your first month of Pro costs $3 instead of $7, for new customers only. From month two it renews at $7 a month unless you cancel."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I cancel a subscription?",
+            "name": "Can I cancel a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Paid plans aren't on sale yet, so there's nothing to cancel today. Once they arrive, cancel from your account page at any time, and your plan stays active until the end of the period you already paid for. After that nothing renews and nothing is charged again."
+              "text": "Yes. Cancel from your account page and the plan stops renewing at the end of the period already paid for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when my cloud images run out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The free on-device tool keeps working with no count. Subscriptions reset at the next billing date; a Cloud Pass ends after 30 days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a plan change how the free tool works?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The on-device removal stays free and without a count on every plan."
             }
           }
         ]

@@ -12,7 +12,7 @@ import {
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { trackEvent, type EventProps } from "@/lib/analytics";
 import { inpaintRegion } from "./local-remover/inpaint";
-import { detectMarks, regionTexture } from "./local-remover/detect";
+import { detectMarks, regionTexture, fallbackRegion, type MarkRegion } from "./local-remover/detect";
 import { appendPngMetadata } from "./local-remover/png-text";
 
 export type ToolSample = {
@@ -25,6 +25,9 @@ export type ToolSample = {
   alt: string;
   credit: string;
   sourceUrl: string;
+  /** The mark's own bounding boxes in the sample's pixel coordinates, so the
+   * brush mask starts on the real mark and Remove works on the first press. */
+  marks?: MarkRegion[];
 };
 
 export type WatermarkToolHandle = {
@@ -197,7 +200,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
         tctx.globalCompositeOperation = "source-over";
         tctx.drawImage(mask, 0, 0, bw, bh);
         tctx.globalCompositeOperation = "source-in";
-        tctx.fillStyle = "#d12d5c";
+        tctx.fillStyle = "#e84855";
         tctx.fillRect(0, 0, bw, bh);
         tctx.globalCompositeOperation = "source-over";
         ctx.globalAlpha = 0.5;
@@ -319,7 +322,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
     }, [redrawDisplay]);
 
     const loadFile = useCallback(
-      (file: File) =>
+      (file: File, seedMarks?: MarkRegion[]) =>
         new Promise<void>((resolve) => {
           if (!file.type.startsWith("image/")) {
             setNote({ text: t.errorNotImage, tone: "error" });
@@ -371,6 +374,23 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
             setPhotoName(photoNameRef.current);
             setHasMask(false);
             setStrokesCount(0);
+            // A sample photo comes with its mark's own bounding boxes: seed
+            // the brush mask with them, so Remove the mark clears the real
+            // mark on the first press instead of hunting with auto-detect.
+            if (seedMarks?.length) {
+              const sx = bw / ow;
+              const sy = bh / oh;
+              for (const m of seedMarks) {
+                strokesRef.current.push({
+                  kind: "rect",
+                  x: clamp(m.x * sx, 0, bw - 1),
+                  y: clamp(m.y * sy, 0, bh - 1),
+                  w: Math.max(1, m.w * sx),
+                  h: Math.max(1, m.h * sy),
+                });
+              }
+              rebuildMask();
+            }
             if (downloadUrlRef.current) {
               URL.revokeObjectURL(downloadUrlRef.current);
               downloadUrlRef.current = null;
@@ -407,7 +427,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
             if (!res.ok) throw new Error(String(res.status));
             const blob = await res.blob();
             const name = sample.src.split("/").pop() ?? "sample.jpg";
-            await loadFile(new File([blob], name, { type: blob.type || "image/jpeg" }));
+            await loadFile(new File([blob], name, { type: blob.type || "image/jpeg" }), sample.marks);
             cardRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
           } catch {
             trackEvent("task_error", { reason: "sample" });
@@ -543,7 +563,7 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
       []
     );
 
-    const detectRegionsInto = (base: HTMLCanvasElement): boolean => {
+    const detectRegionsInto = (base: HTMLCanvasElement, fallback = false): boolean => {
       try {
         const s = Math.min(1, 900 / Math.max(base.width, base.height));
         const dw = Math.max(1, Math.round(base.width * s));
@@ -552,7 +572,18 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
         const cctx = c.getContext("2d", { willReadFrequently: true })!;
         cctx.drawImage(base, 0, 0, dw, dh);
         const data = cctx.getImageData(0, 0, dw, dh);
-        const regions = detectMarks(data.data, dw, dh);
+        let regions = detectMarks(data.data, dw, dh);
+        let guessed = false;
+        if (!regions.length && fallback) {
+          // The main button must always produce a real removal: when the
+          // detector finds nothing, take the zone that carries the most
+          // watermark-like residual — the region a visitor would brush first.
+          const guess = fallbackRegion(data.data, dw, dh);
+          if (guess) {
+            regions = [guess];
+            guessed = true;
+          }
+        }
         if (!regions.length) return false;
         for (const r of regions) {
           strokesRef.current.push({
@@ -564,13 +595,17 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
           });
         }
         rebuildMask();
-        setNote({
-          text: formatMessage(t.autoFound, {
-            count: regions.length,
-            s: regions.length === 1 ? "" : "s",
-          }),
-          tone: "ok",
-        });
+        setNote(
+          guessed
+            ? { text: t.autoGuess, tone: "ok" }
+            : {
+                text: formatMessage(t.autoFound, {
+                  count: regions.length,
+                  s: regions.length === 1 ? "" : "s",
+                }),
+                tone: "ok",
+              },
+        );
         return true;
       } catch {
         return false;
@@ -779,18 +814,22 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
       flushJob("retry");
       const base = baseRef.current;
       if (!base) {
-        setNote({ text: t.errorNoPhoto, tone: "error" });
-        setMode("error");
+        // No photo yet: open the picker instead of landing in an error state,
+        // so the press still moves the job forward.
+        setNote({ text: t.errorNoPhoto, tone: "ok" });
+        fileRef.current?.click();
         return;
       }
       if (!hasMaskRef.current) {
-        // Nothing brushed yet: find the mark automatically, then remove it
-        // with the found mask, so the main button always yields a result.
+        // Nothing brushed yet: find the mark automatically (falling back to
+        // the strongest watermark-like zone when detection comes up empty),
+        // then remove it with the found mask, so the main button always
+        // yields a result.
         void (async () => {
           setAutoBusy(true);
           try {
             await tick();
-            if (!detectRegionsInto(base)) {
+            if (!detectRegionsInto(base, true)) {
               // Nothing found: come back with the photo unchanged and the
               // brush as the next step, so the press still yields a result
               // instead of a dead end.
@@ -971,31 +1010,41 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
           />
 
           {showStage && dims && (
-            <>
-              <div className="tool-stage-meta">
-                <span className="dims">
-                  {formatMessage(t.dims, { w: dims.w, h: dims.h })}
-                  {!secondPass ? `, ${t.originalKept}` : ""}
-                </span>
-                <button type="button" className="quiet-link" onClick={() => fileRef.current?.click()}>
-                  {t.replacePhoto}
-                </button>
-              </div>
-              <div className="tool-stage">
-                <canvas
-                  ref={displayRef}
-                  data-canvas
-                  data-masked={hasMask ? "true" : undefined}
-                  className="tool-canvas"
-                  role="img"
-                  aria-label={t.canvasLabel}
-                  onPointerDown={onCanvasPointerDown}
-                  onPointerMove={onCanvasPointerMove}
-                  onPointerUp={onCanvasPointerUp}
-                  onPointerCancel={onCanvasPointerUp}
-                />
-              </div>
+            <div className="tool-stage-meta">
+              <span className="dims">
+                {formatMessage(t.dims, { w: dims.w, h: dims.h })}
+                {!secondPass ? `, ${t.originalKept}` : ""}
+              </span>
+              <button type="button" className="quiet-link" onClick={() => fileRef.current?.click()}>
+                {t.replacePhoto}
+              </button>
+            </div>
+          )}
 
+          {/* The mark/brush canvas exists in the DOM from mount, hidden and
+              inert until a photo is loaded (pointer handlers no-op outside
+              editing mode), so the brush layer is always present. It is not
+              rendered in success mode, where the result canvas takes over
+              the same ref. */}
+          {mode !== "success" && (
+            <div className="tool-stage" hidden={!showStage || !dims}>
+              <canvas
+                ref={displayRef}
+                data-canvas
+                data-masked={showStage && dims && hasMask ? "true" : undefined}
+                className="tool-canvas"
+                role="img"
+                aria-label={t.canvasLabel}
+                onPointerDown={onCanvasPointerDown}
+                onPointerMove={onCanvasPointerMove}
+                onPointerUp={onCanvasPointerUp}
+                onPointerCancel={onCanvasPointerUp}
+              />
+            </div>
+          )}
+
+          {showStage && dims && (
+            <>
               {mode === "editing" && (
                 <>
                   <p className="tool-hint tool-edit-hint" data-edit-hint="true">
@@ -1227,4 +1276,4 @@ const WatermarkTool = forwardRef<WatermarkToolHandle, { strings: UiStrings; side
   }
 );
 
-export default WatermarkTool;
+export default WatermarkTool; // authored native tool page

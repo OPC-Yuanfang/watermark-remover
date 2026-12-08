@@ -1,20 +1,4 @@
 {
-  "/images/guide-before-after.jpg": {
-    "width": 720,
-    "height": 574,
-    "variants": [
-      {
-        "src": "/images/derived/guide-before-after.w480.avif",
-        "width": 480,
-        "format": "avif"
-      },
-      {
-        "src": "/images/derived/guide-before-after.w480.webp",
-        "width": 480,
-        "format": "webp"
-      }
-    ]
-  },
   "/images/hero-reveal-bench.png": {
     "width": 1880,
     "height": 1253,
