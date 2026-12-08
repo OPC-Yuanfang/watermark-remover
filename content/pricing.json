@@ -34,7 +34,7 @@
         },
         {
           "title": "Studio yearly",
-          "body": "About $16.67 a month, billed $200 a year. The same 150 cloud images a month, 12% cheaper than monthly."
+          "body": "About $16.67 a month, billed $200 a year. One invoice covers the year, and the quota stays 150 cloud images every month."
         },
         {
           "title": "Cloud Pass",
@@ -106,8 +106,7 @@
             ],
             "status": "working"
           }
-        ],
-        "lastCheckedAt": "2026-11-28"
+        ]
       }
     },
     {
