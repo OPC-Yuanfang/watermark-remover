@@ -6,6 +6,7 @@ import HowItWorksPage from "./HowItWorksPage";
 import HowToRemoveWatermarkPage from "./HowToRemoveWatermarkPage";
 import PricingPage from "./PricingPage";
 import RefundPolicyPage from "./RefundPolicyPage";
+import RemoveTextFromImagePage from "./RemoveTextFromImagePage";
 import RemoveTimestampFromPhotoPage from "./RemoveTimestampFromPhotoPage";
 import TermsPage from "./TermsPage";
 
@@ -27,5 +28,6 @@ export const nativeRoutes: Record<
   "/pricing/": PricingPage,
   "/refund-policy/": RefundPolicyPage,
   "/remove-timestamp-from-photo/": RemoveTimestampFromPhotoPage,
+  "/remove-text-from-image/": RemoveTextFromImagePage,
   "/terms/": TermsPage,
 };

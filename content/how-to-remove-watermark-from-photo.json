@@ -73,7 +73,7 @@
         },
         {
           "title": "Text watermarks",
-          "body": "Usernames, captions and overlay text behave like logos when the background behind them is even. Mark each line separately for a cleaner fill."
+          "body": "Usernames, captions and overlay text behave like logos when the background behind them is even. Mark each line separately for a cleaner fill. If the mark is mostly letters — a caption, a label or burned-in text — the [guide to removing text from an image](/remove-text-from-image/) covers that job on its own."
         },
         {
           "title": "Date stamps",
