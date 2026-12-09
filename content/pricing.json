@@ -18,11 +18,11 @@
       "items": [
         {
           "title": "Free",
-          "body": "$0. Watermark removal on your own device: no sign-up, no daily count, nothing uploaded. The right fit for quick jobs where the built-in result is good enough."
+          "body": "Watermark removal on your own device: no sign-up, no daily count, nothing uploaded. The right fit for quick jobs where the built-in result is good enough."
         },
         {
           "title": "Pro",
-          "body": "$3 for your first month, new customers only, then $7 a month. 50 cloud images a month with the stronger cloud model for marks your device struggles with."
+          "body": "50 cloud images a month with the stronger cloud model for marks your device struggles with. The first-month price above applies to new customers only."
         },
         {
           "title": "Pro yearly",
@@ -117,8 +117,8 @@
   ],
   "faq": [
     {
-      "question": "How does the $3 first month work?",
-      "answer": "Your first month of Pro costs $3 instead of $7. It applies to new customers only, and from month two the plan renews at $7 a month unless you cancel. See the refund and cancellation policy for what happens if you cancel mid-month: [Refund & Cancellation Policy](/refund-policy/)."
+      "question": "How does the first-month offer work?",
+      "answer": "Your first month of Pro costs less than the standard rate. The offer applies to new customers only, and from month two the plan renews at its regular monthly price unless you cancel. See the refund and cancellation policy for what happens if you cancel mid-month: [Refund & Cancellation Policy](/refund-policy/)."
     },
     {
       "question": "Can I cancel a subscription?",
@@ -184,10 +184,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How does the $3 first month work?",
+            "name": "How does the first-month offer work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your first month of Pro costs $3 instead of $7, for new customers only. From month two it renews at $7 a month unless you cancel."
+              "text": "Your first month of Pro costs less than the standard rate, for new customers only. From month two it renews at the regular monthly price unless you cancel."
             }
           },
           {

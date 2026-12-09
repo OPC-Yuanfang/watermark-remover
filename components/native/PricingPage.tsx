@@ -101,7 +101,7 @@ function priceBlock(tierId: string): ReactNode {
         <span className="price-now">
           {money(tier.price_once ?? 14)} <span className="price-per">({strings.priceOnce})</span>
         </span>
-        <span className="price-after">{formatMessage(strings.unitPrice, { price: "$0.175" })}</span>
+        <span className="price-after">{formatMessage(strings.unitPrice, { price: "17.5¢" })}</span>
       </div>
     );
   }
