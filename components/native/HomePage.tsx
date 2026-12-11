@@ -38,7 +38,21 @@ const s = strings as unknown as Record<string, string>;
 const sections = ((home as unknown as { sections?: Section[] }).sections ?? []);
 const faq = ((home as unknown as { faq?: FaqItem[] }).faq ?? []);
 const ctas = ((home as unknown as { ctas?: { label: string; href: string; primary?: boolean }[] }).ctas ?? []);
-const closing = ((home as unknown as { closing?: { text: string; action: { label: string; href: string } } }).closing) ?? null;
+const homeLoose = home as unknown as {
+  closing?: { title?: string; text: string; action: { label: string; href: string } };
+  sections?: { id: string; title?: string; body?: string }[];
+};
+/* the frozen home copy carries its closing section as a section row; the page
+   renders it with its #closing anchor and a link back to the tool */
+const closingSection = (homeLoose.sections ?? []).find((sec) => sec.id === "closing");
+const closing = homeLoose.closing ??
+  (closingSection
+    ? {
+        title: closingSection.title,
+        text: closingSection.body ?? "",
+        action: { label: "Add a photo to start", href: "#tool" },
+      }
+    : null);
 
 /** Render "[text](href)" inline links inside a paragraph of approved copy. */
 function inlineLinks(text: string | undefined): ReactNode[] {
@@ -307,8 +321,9 @@ export default function HomePage() { // authored native page
         </section>
 
         {closing ? (
-          <section className="section section-tight closing-section" aria-label="Back to the tool">
+          <section id="closing" className="section section-tight closing-section" aria-labelledby="closing-title">
             <div className="container closing-inner">
+              {closing.title ? <h2 id="closing-title">{closing.title}</h2> : null}
               <p className="closing-line">{closing.text}</p>
               <a className="quiet-link" href={closing.action.href}>
                 {closing.action.label}

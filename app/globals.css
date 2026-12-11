@@ -330,6 +330,17 @@ a:hover {
   text-align: center;
   border-radius: 0; /* a drop area, not a second card inside the tool card */
 }
+/* the drop area reads as a control on every width: its own fill, a dashed
+   edge and a pointer cursor (it opens the file picker) */
+.dropzone {
+  background: var(--background);
+  border: 1.5px dashed var(--edge);
+  cursor: pointer;
+}
+.dropzone:hover,
+.dropzone:focus-visible {
+  border-color: var(--text-quiet);
+}
 .tool-dropzone-icon {
   width: 36px;
   height: 36px;
@@ -1458,6 +1469,20 @@ table.compare td {
 }
 .contact-aside .panel p {
   margin: 0;
+}
+.contact-topics {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-topics li {
+  margin: 0;
+}
+.contact-topics strong {
+  font-weight: 600;
 }
 
 /* ---------- account ---------- */

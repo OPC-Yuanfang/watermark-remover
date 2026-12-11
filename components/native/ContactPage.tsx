@@ -5,15 +5,18 @@ import siteConfig from "@/lib/site-config.json";
 import ContactForm from "./contact/ContactForm";
 import { inlineLinks } from "@/lib/rich-text";
 
+type ContactItem = string | { title: string; body: string };
 type ContactSection = {
   id: string;
   title?: string;
   body?: string;
-  items?: string[];
+  items?: ContactItem[];
 };
+type ContactCta = { label: string; href: string; primary?: boolean };
 type ContactContent = {
   h1?: string;
   heroText?: string;
+  ctas?: ContactCta[];
   sections?: ContactSection[];
 };
 
@@ -33,6 +36,19 @@ export default function ContactPage() { // authored native page
           <div className="container">
             <h1>{content.h1 ?? "Contact"}</h1>
             {content.heroText ? <p className="lede">{inlineLinks(content.heroText)}</p> : null}
+            {content.ctas?.length ? (
+              <div className="hero-ctas">
+                {content.ctas.map((cta) => (
+                  <a
+                    key={cta.label}
+                    href={cta.href}
+                    className={cta.primary ? "btn btn-primary" : "btn btn-ghost"}
+                  >
+                    {cta.label}
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </div>
         </div>
         <section className="section section-tight">
@@ -42,6 +58,19 @@ export default function ContactPage() { // authored native page
                 <section id={intro.id} className="section-head">
                   <h2>{intro.title}</h2>
                   {intro.body ? <p className="section-lede">{inlineLinks(intro.body)}</p> : null}
+                  {intro.items?.length ? (
+                    <ul className="contact-topics">
+                      {intro.items.map((item) =>
+                        typeof item === "string" ? (
+                          <li key={item}>{inlineLinks(item)}</li>
+                        ) : (
+                          <li key={item.title}>
+                            <strong>{item.title}</strong> — {inlineLinks(item.body)}
+                          </li>
+                        ),
+                      )}
+                    </ul>
+                  ) : null}
                 </section>
               ) : null}
               <div className="contact-split">
@@ -53,9 +82,15 @@ export default function ContactPage() { // authored native page
                       {section.body ? <p>{inlineLinks(section.body)}</p> : null}
                       {section.items?.length ? (
                         <ul>
-                          {section.items.map((item) => (
-                            <li key={item}>{inlineLinks(item)}</li>
-                          ))}
+                          {section.items.map((item) =>
+                            typeof item === "string" ? (
+                              <li key={item}>{inlineLinks(item)}</li>
+                            ) : (
+                              <li key={item.title}>
+                                <strong>{item.title}</strong> {inlineLinks(item.body)}
+                              </li>
+                            ),
+                          )}
                         </ul>
                       ) : null}
                     </section>
