@@ -90,6 +90,48 @@
       ]
     },
     {
+      "id": "common-mistakes",
+      "title": "Common mistakes that leave a ghost",
+      "body": "A ghost — the faint outline a mark leaves behind — almost always comes from how the mark was brushed, not from the tool. These four mistakes cause most of them.",
+      "items": [
+        {
+          "title": "Marking too tight",
+          "body": "Brushing only the boldest strokes of the logo leaves its soft edges out of the fill, and they show back as a faint outline. Cover every pixel that belongs to the mark."
+        },
+        {
+          "title": "Skipping semi-transparent edges",
+          "body": "Many marks fade out at the edges instead of stopping. Where the mark blends into the background, include that blend in your brush strokes — step 3 above says how far to go."
+        },
+        {
+          "title": "Over-brushing into clean detail areas",
+          "body": "A brush far bigger than the mark rebuilds healthy pixels too — a face, fine texture, nearby text — and the fill has less real detail to copy from. Keep each stroke close to the mark."
+        },
+        {
+          "title": "Expecting tiled marks to heal in one pass",
+          "body": "A pattern repeated across the whole image rarely clears in one run. Remove what one pass heals well, then run the removal again over what is left."
+        }
+      ]
+    },
+    {
+      "id": "hard-cases",
+      "title": "Tips for hard cases",
+      "body": "Some marks need more than one careful pass. These habits get the free path as far as it goes before you spend anything.",
+      "items": [
+        {
+          "title": "Tiling and large marks",
+          "body": "Work in regions: mark and remove one tile or one area at a time, then re-run the removal on the leftovers. Each pass has more clean pixels around it to copy from."
+        },
+        {
+          "title": "Low-contrast marks",
+          "body": "Where the mark is barely darker than its background, raise your brush coverage slightly so the fill takes the whole mark, soft edges included."
+        },
+        {
+          "title": "Busy textures",
+          "body": "Foliage, fabric and crowds show fills most, so expect a bigger touch-up here. When the free result still looks soft, the cloud model rebuilds busy areas more cleanly — the plans that carry it sit on [the pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
       "id": "manual-editors",
       "title": "Compared with a desktop editor",
       "body": "A desktop editor gives you control a one-click tool cannot, at the cost of time and a learning curve.",
@@ -109,6 +151,25 @@
         {
           "title": "When this tool wins",
           "body": "Batch jobs, product photos, date stamps on scans: a click each, in the browser, at no cost. Start free and check the result before deciding anything else."
+        }
+      ]
+    },
+    {
+      "id": "related-guides",
+      "title": "Related guides",
+      "body": "Other walkthroughs from this site, each on its own kind of mark.",
+      "items": [
+        {
+          "title": "Remove text from an image",
+          "body": "When the mark is mostly letters — a caption, a label or burned-in text — [remove text from an image](/remove-text-from-image/) covers that job step by step."
+        },
+        {
+          "title": "Remove a date or timestamp from a photo",
+          "body": "Camera date stamps sit in a corner over predictable texture; [remove a date or timestamp from a photo](/remove-timestamp-from-photo/) walks through that easy case."
+        },
+        {
+          "title": "How the remover works",
+          "body": "[How the remover works](/how-it-works/) explains what happens to the pixels when you brush and run the fill."
         }
       ]
     },
@@ -134,6 +195,14 @@
     {
       "question": "What if the watermark sits on a detailed background?",
       "answer": "Busy texture (foliage, fabric, crowds) is where fills show most. Run the free removal and judge the result on screen; if the area looks soft, the cloud model on the paid plans rebuilds such areas more convincingly."
+    },
+    {
+      "question": "Will the removed area look patched?",
+      "answer": "Not on even backgrounds: the fill is rebuilt from the pixels around the mark, so sky, walls and paper texture heal almost invisibly. Over busy detail the area can look softer — the tips for hard cases above show how to get the most out of a pass."
+    },
+    {
+      "question": "Do I need to install anything?",
+      "answer": "No. The free removal runs entirely in your browser on your own device, so it works the same on a phone or a desktop: open the page, add the photo and brush."
     }
   ],
   "schema": {
