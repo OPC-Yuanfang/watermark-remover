@@ -20,7 +20,7 @@
     {
       "id": "direct-answer",
       "title": "The short answer",
-      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the free stage runs entirely on your own device in your browser, so nothing is uploaded and there is no sign-up. For marks that need more reconstruction — a large logo watermark sitting over detailed areas, for example — the site also offers cloud images that run a stronger cloud model. The free path handles most text marks, date stamps and simple overlays; the paid plans exist for the hard cases."
+      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the free stage runs entirely on your own device in your browser, so nothing is uploaded and there is no sign-up. For marks that need more reconstruction — a large logo watermark sitting over detailed areas, for example — the site also offers cloud images that run a stronger cloud model. The free path handles most text marks, date stamps and simple overlays; the paid plans exist for the hard cases. To see how does watermark removal work end to end on your own file, start with the free device pass, then judge whether your hardest mark needs the paid cloud model."
     },
     {
       "id": "inpainting-explained",

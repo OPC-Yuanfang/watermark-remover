@@ -167,7 +167,7 @@
     {
       "id": "privacy",
       "title": "Your photo stays yours",
-      "body": "The free tool runs entirely on your device, so your photo is never uploaded — not to us, not to anyone. That is the whole point of building it this way.",
+      "body": "The free tool runs entirely on your device, so your photo is never uploaded — not to us, not to anyone. That is the whole point of building it this way. A watermark remover that never asks for your file cannot lose it, leak it or reuse it.",
       "items": [
         {
           "title": "Free use, nothing sent",
@@ -194,7 +194,7 @@
         },
         {
           "title": "No account, ever",
-          "body": "You do not register to use it. Open the page, drop in a photo and start. Sign-in exists only on the paid plans; the free tool runs all the way to the finished download without one."
+          "body": "You do not register to use it — no form, no email step, nothing to confirm before the download arrives. Sign-in exists only on the paid plans; the free tool runs all the way to the finished download without one."
         },
         {
           "title": "Photos never leave your device",
@@ -236,7 +236,7 @@
         },
         {
           "title": "Do I need to create an account?",
-          "body": "No. Open the page, add your photo and start. Sign-in only appears if you buy a paid plan, and buying is what creates the account. The free tool never asks you to register, sign in, or hand over an email address first."
+          "body": "No. Open the page, add your photo and start. Sign-in only appears if you buy a paid plan, and buying is what creates the account. The free watermark remover never asks you to register, sign in, or hand over an email address first."
         },
         {
           "title": "Will the download have a new watermark on it?",
@@ -263,7 +263,7 @@
     {
       "id": "closing",
       "title": "Ready to clean a photo?",
-      "body": "The tool is on this page, free, and your file stays on your device."
+      "body": "The watermark remover is on this page, free, and your file stays on your device."
     }
   ],
   "schema": {
