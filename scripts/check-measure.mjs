@@ -12,14 +12,14 @@ for (const route of routes) {
   await page.goto(base + route, { waitUntil: 'networkidle' });
   await page.waitForTimeout(300);
 
-  const report = await page.evaluate(() => {
+  const kw = process.env.KW || 'watermark remover';
+  const report = await page.evaluate((kw) => {
     const main = document.querySelector('main') || document.body;
     // Rendered body-copy words (p and li inside main, headings and controls not counted)
     const bodyText = Array.from(main.querySelectorAll('p, li'))
       .map((el) => el.textContent.trim())
       .join(' ');
     const words = bodyText.toLowerCase().match(/[a-z0-9']+/g) || [];
-    const kw = 'watermark remover';
     const kwHits = (bodyText.toLowerCase().match(new RegExp(kw, 'g')) || []).length;
     const density = words.length ? ((kwHits * 2 * 100) / words.length).toFixed(2) : '0';
 
@@ -49,10 +49,10 @@ for (const route of routes) {
       (clusters[key] = clusters[key] || []).push(b);
     }
     return { words: words.length, kwHits, density, blocks, clusters };
-  });
+  }, kw);
 
   console.log(`\n=== ${route} ===`);
-  console.log(`body words: ${report.words}, "${'watermark remover'}" hits: ${report.kwHits}, density: ${report.density}%`);
+  console.log(`body words: ${report.words}, "${kw}" hits: ${report.kwHits}, density: ${report.density}%`);
   const entries = Object.entries(report.clusters).sort((a, b) => b[1].length - a[1].length);
   for (const [w, list] of entries) {
     console.log(`  ~${w}px x${list.length}`);
