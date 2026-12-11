@@ -131,6 +131,40 @@
       }
     },
     {
+      "id": "real-examples",
+      "title": "Real before-and-after samples",
+      "body": "These pairs are not mock-ups. Each one is a licensed sample photo, marked the way such marks really arrive, cleaned by the same engine this page runs — on your device, in one pass. The top image of each pair is the marked original; the bottom is what the tool rebuilt underneath it.",
+      "pairs": [
+        {
+          "before": "/images/example-caption-before.jpg",
+   "after": "/images/example-caption-after.jpg",
+   "width": 1362,
+   "height": 454,
+          "beforeAlt": "Before: a chocolate Labrador lying on grass, with a white handwritten caption across the bottom of the photo",
+          "afterAlt": "After: the same Labrador photo with the caption gone — the grass where the letters were is rebuilt",
+          "caption": "A handwritten caption across the bottom of a pet photo. The device pass rebuilt the white letters from the grass around them in one pass; the dog itself was never touched."
+        },
+        {
+          "before": "/images/example-logo-before.jpg",
+   "after": "/images/example-logo-after.jpg",
+   "width": 1326,
+   "height": 1105,
+          "beforeAlt": "Before: a silver necklace product shot on a dark backdrop, with a red shop logo stamped in three places",
+          "afterAlt": "After: the same necklace product shot with the red logo marks removed",
+          "caption": "A shop's red logo stamped three times on a product shot of a necklace. The pass cleared the marks over the dark backdrop, and the jewellery itself is untouched."
+        },
+        {
+          "before": "/images/example-stamp-before.jpg",
+   "after": "/images/example-stamp-after.jpg",
+   "width": 369,
+   "height": 133,
+          "beforeAlt": "Before: a glacier lagoon in Iceland with an orange camera date stamp in the bottom-right corner",
+          "afterAlt": "After: the same lagoon photo with the date stamp gone, the water rebuilt where the digits were",
+          "caption": "The camera's orange date stamp in the corner of a travel photo, over moving water. Rebuilt from the waves beside it — there is a short guide just for this job."
+        }
+      ]
+    },
+    {
       "id": "privacy",
       "title": "Your photo stays yours",
       "body": "The free tool runs entirely on your device, so your photo is never uploaded — not to us, not to anyone. That is the whole point of building it this way.",
@@ -146,6 +180,48 @@
         {
           "title": "Use only what you may",
           "body": "Clean images you own or are allowed to edit. US copyright law makes it an offence to strip a mark to hide how a work was copied or distributed — see 17 U.S.C. §1202 from the U.S. Copyright Office."
+        }
+      ]
+    },
+    {
+      "id": "free-and-private",
+      "title": "Free, no sign-up, nothing uploaded",
+      "body": "The tool on this page asks for nothing before it starts. There is no form to fill in, no email to hand over and no upload step — because the work happens in your browser, not on a server.",
+      "items": [
+        {
+          "title": "Free means free",
+          "body": "The device pass costs nothing and has no daily count, no trial timer and no watermark on the export. A paid plan buys the stronger cloud model later, if you ever want it; the free tool never asks for a card."
+        },
+        {
+          "title": "No account, ever",
+          "body": "You do not register to use it. Open the page, drop in a photo and start. Sign-in exists only on the paid plans; the free tool runs all the way to the finished download without one."
+        },
+        {
+          "title": "Photos never leave your device",
+          "body": "Your file is opened by your own browser, cleaned by your own browser and saved by your own browser. Nothing is uploaded — you can go offline after the page loads and the tool still works."
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Guides for the job at hand",
+      "body": "Each of these walks one job end to end with the same tool — what to expect from each kind of mark, and how to judge the result before you save it.",
+      "items": [
+        {
+          "title": "How to remove a watermark from a photo",
+          "body": "The full walkthrough, from picking the file to comparing before and after: [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/)."
+        },
+        {
+          "title": "Remove text from an image",
+          "body": "Usernames, captions and overlay lines — what clears cleanly and when to expect more: [removing text from an image](/remove-text-from-image/)."
+        },
+        {
+          "title": "Remove a timestamp from a photo",
+          "body": "The date stamp in the corner of an old photo is a five-minute job: [removing a timestamp from a photo](/remove-timestamp-from-photo/)."
+        },
+        {
+          "title": "How the tool works",
+          "body": "What happens between picking a file and downloading it, and why nothing is uploaded: [how it works](/how-it-works/)."
         }
       ]
     },

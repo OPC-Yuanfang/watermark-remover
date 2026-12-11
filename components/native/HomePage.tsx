@@ -18,8 +18,18 @@ type Section = {
   body?: string | string[];
   steps?: Step[];
   items?: Step[];
+  pairs?: HomePair[];
 };
 type FaqItem = { title: string; body: string };
+type HomePair = {
+  before: string;
+  after: string;
+  width: number;
+  height: number;
+  beforeAlt: string;
+  afterAlt: string;
+  caption: string;
+};
 type SampleEntry = {
   id: string;
   src: string;
@@ -128,6 +138,46 @@ function ProofPair() {
   );
 }
 
+/** One real-example pair from the home copy: the marked licensed sample on
+ * the left, the tool's own committed output on the right (produced by
+ * scripts/make-example-afters.cjs). */
+function ExamplePair({ pair }: { pair: HomePair }) {
+  const after = imageDerivatives(pair.after);
+  return (
+    <figure className="proof-pair">
+      <div className="proof-cells">
+        <img
+          src={pair.before}
+          alt={pair.beforeAlt}
+          width={pair.width}
+          height={pair.height}
+          loading="lazy"
+          style={{ aspectRatio: `${pair.width} / ${pair.height}` }}
+        />
+        <picture>
+          {(after?.sources ?? []).map((source) => (
+            <source
+              key={source.type}
+              type={source.type}
+              srcSet={source.srcSet}
+              sizes="(min-width: 1180px) 346px, calc(100vw - 48px)"
+            />
+          ))}
+          <img
+            src={pair.after}
+            alt={pair.afterAlt}
+            width={pair.width}
+            height={pair.height}
+            loading="lazy"
+            style={{ aspectRatio: `${pair.width} / ${pair.height}` }}
+          />
+        </picture>
+      </div>
+      <figcaption>{pair.caption}</figcaption>
+    </figure>
+  );
+}
+
 /** The privacy section's anchor: the whole job drawn inside one browser tab,
  * with the one connection it never makes crossed out. Drawn in code because
  * the point is the boundary, not the pixels. */
@@ -227,7 +277,24 @@ export default function HomePage() { // authored native page
                 </section>
               );
             }
-            if (sec.id === "tips") {
+            if (sec.id === "real-examples") {
+              return (
+                <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
+                  <div className="container">
+                    <div className="section-head">
+                      <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                      {typeof sec.body === "string" ? <p className="section-lede">{sec.body}</p> : null}
+                    </div>
+                    <div className="pairs-grid">
+                      {(sec.pairs ?? []).map((pair) => (
+                        <ExamplePair key={pair.after} pair={pair} />
+                      ))}
+                    </div>
+                  </div>
+                </section>
+              );
+            }
+            if (sec.id === "tips" || sec.id === "free-and-private" || sec.id === "guides") {
               return (
                 <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
                   <div className="container">
