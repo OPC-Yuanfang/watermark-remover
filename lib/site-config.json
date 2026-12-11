@@ -159,6 +159,17 @@
       "lastModified": "2026-12-07"
     },
     {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "role": "legal",
+      "title": "Privacy Policy — Watermark Remover",
+      "description": "How Watermark Remover handles your data: the free tool never uploads your file, and paid cloud images are deleted within 24 hours.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "lastModified": "2026-12-11"
+    },
+    {
       "path": "/terms/",
       "contentKey": "terms",
       "title": "Terms of Service — Watermark Remover",
@@ -1753,6 +1764,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
         },
         {
           "label": "Terms of service",

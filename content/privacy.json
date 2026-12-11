@@ -1,0 +1,45 @@
+{
+  "title": "Privacy Policy — Watermark Remover",
+  "description": "How Watermark Remover handles your data: the free tool never uploads your file, and paid cloud images are deleted within 24 hours.",
+  "h1": "Privacy Policy",
+  "heroText": "How Watermark Remover handles your data: the free tool never uploads your file, and paid cloud images are deleted within 24 hours.",
+  "ctas": [
+    {
+      "label": "Contact the site",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "short-version",
+      "title": "The short version",
+      "body": "You do not need an account to use the free tool, and the free tool never sends your photo anywhere. The removal runs entirely in your browser, so your file stays on your device from the moment you open it to the moment you export the clean copy."
+    },
+    {
+      "id": "what-we-collect",
+      "title": "What the site collects",
+      "body": "For free use: nothing about you. No sign-up, no email address, no name. The site keeps aggregate counts — how many removals ran, which guides were read — that cannot be linked to a person or a single device.\n\nThe site does not run advertising trackers and does not set advertising cookies."
+    },
+    {
+      "id": "your-images",
+      "title": "Your images",
+      "body": "Free use: your photo is opened in your browser, processed with your device's own computing, and exported by your browser. It is never uploaded.\n\nPaid cloud restoration, once paid plans launch: a photo you send for cloud processing is stored only long enough to run the job and is deleted within 24 hours. Cloud copies are not shared with anyone outside the services that operate the site."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Paid plans are coming soon. When they launch, checkout runs on the payment provider's own page and the site never receives your card number. The site keeps the records it needs to confirm a purchase and to answer billing questions."
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices and requests",
+      "body": "You can ask what data a job kept, or request deletion, through the [contact page](/contact/). Include the date you ran the job so the request can be matched.\n\nBecause free use collects nothing about you, there is nothing to export or delete for free use."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "If how the site handles data changes, this page is updated before the change goes live, and the date below moves with it.\n\nLast updated: December 11, 2026."
+    }
+  ]
+}

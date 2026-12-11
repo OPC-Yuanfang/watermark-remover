@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 
 import ContactPage from "./ContactPage";
 import HomePage from "./HomePage";
+import PrivacyPage from "./PrivacyPage";
 import HowItWorksPage from "./HowItWorksPage";
 import HowToRemoveWatermarkPage from "./HowToRemoveWatermarkPage";
 import PricingPage from "./PricingPage";
@@ -29,5 +30,6 @@ export const nativeRoutes: Record<
   "/refund-policy/": RefundPolicyPage,
   "/remove-timestamp-from-photo/": RemoveTimestampFromPhotoPage,
   "/remove-text-from-image/": RemoveTextFromImagePage,
+  "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
 };

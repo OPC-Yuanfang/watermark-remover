@@ -161,11 +161,11 @@
       "items": [
         {
           "title": "Remove text from an image",
-          "body": "When the mark is mostly letters — a caption, a label or burned-in text — [remove text from an image](/remove-text-from-image/) covers that job step by step."
+          "body": "A pure-text job has its own page: [remove text from an image](/remove-text-from-image/) covers it step by step."
         },
         {
           "title": "Remove a date or timestamp from a photo",
-          "body": "Camera date stamps sit in a corner over predictable texture; [remove a date or timestamp from a photo](/remove-timestamp-from-photo/) walks through that easy case."
+          "body": "One common case has a guide of its own: [remove a date or timestamp from a photo](/remove-timestamp-from-photo/) covers it end to end."
         },
         {
           "title": "How the remover works",
