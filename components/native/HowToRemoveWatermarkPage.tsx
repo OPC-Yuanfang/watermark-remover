@@ -16,7 +16,7 @@ import { FaqList } from "./shared/Faq";
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
 type GuideItem = { title: string; body: string };
-type GuideSection = { id: string; title: string; body: string; items?: GuideItem[] };
+type GuideSection = { id: string; title: string; body: string; items?: GuideItem[]; steps?: GuideItem[] };
 type GuideCta = { label: string; href: string; primary?: boolean };
 type GuideContent = {
   h1?: string;
@@ -92,6 +92,19 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
                       <p>{renderInline(item.body)}</p>
                     </Fragment>
                   ))}
+                  {(section.steps ?? []).length > 0 && (
+                    <ol className="step-strip">
+                      {section.steps!.map((step, index) => (
+                        <li key={step.title} className="step-card">
+                          <span className="step-num" aria-hidden="true">
+                            {index + 1}
+                          </span>
+                          <h3>{step.title}</h3>
+                          <p>{renderInline(step.body)}</p>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
                 </section>
               ))}
             </article>
