@@ -18,90 +18,56 @@
   "faqHeading": "Questions about the method",
   "sections": [
     {
-      "id": "pipeline",
-      "title": "The pipeline: find, rebuild, save",
-      "body": "Every removal in this tool runs the same three-stage pipeline, whether the free device pass or the cloud model does the rebuilding.",
+      "id": "direct-answer",
+      "title": "The short answer",
+      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the free stage runs entirely on your own device in your browser, so nothing is uploaded and there is no sign-up. For marks that need more reconstruction — a large logo watermark sitting over detailed areas, for example — the site also offers cloud images that run a stronger cloud model. The free path handles most text marks, date stamps and simple overlays; the paid plans exist for the hard cases."
+    },
+    {
+      "id": "inpainting-explained",
+      "title": "How the marked pixels get rebuilt",
+      "body": "The technique behind the rebuild is AI inpainting, the same family of methods photo editors call content aware fill. It reads the pixels around the mark, estimates the texture, colour and lighting that continue from that surrounding area, and fills the marked region in so the result blends in. This is how the tool covers a date stamp on a sky or a caption on a wall: the sky and the wall around the mark supply everything the fill needs.",
       "items": [
         {
-          "title": "Find",
-          "body": "The mark's location is fixed first — the pixels to rebuild are chosen before anything changes, so the rest of the photo is never touched."
+          "title": "The surrounding pixels are the source",
+          "body": "Inpainting can only rebuild what it can learn from nearby detail. Smooth areas — sky, water, plain fabric — fill almost invisibly. Fine texture such as grass or knitted wool takes longer and may need a second pass."
         },
         {
-          "title": "Rebuild",
-          "body": "The marked region is replaced with pixels reconstructed from the image around it, texture and all. This step is watermark inpainting: the same family of technique museums and photo labs use to repair damaged prints."
+          "title": "Simple marks are easy, dense marks are hard",
+          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A large logo watermark across a face or detailed background needs the surrounding image to carry more of the guesswork, which is where a stronger cloud model helps."
         },
         {
-          "title": "Save",
-          "body": "The cleaned image is exported at the photo's original resolution, in its original format, with no watermark of ours added on the way out."
+          "title": "The result depends on the photo, not just the tool",
+          "body": "Two photos with the same stamp can give different results: a stamp on a gradient sky disappears cleanly, the same stamp over a tiled roof shows reconstruction. That is a property of the method, not a setting to look for."
         }
       ]
     },
     {
-      "id": "finding-the-mark",
-      "title": "Finding the mark",
-      "body": "If you came here wondering how AI detects watermarks, the honest answer for most working tools — including this one — is that detection starts with you. You brush over the mark, and that brushed selection is the detection: exact, reviewable, and impossible to argue with. A fully automatic detector sounds appealing, but for the marks people actually want gone — semi-transparent logos, tiled stock stamps, handwriting — a detector either misses the soft edges or flags half the photo. Marking the region yourself takes seconds and the rebuild only ever touches pixels you asked for. The tool helps from there: strokes snap to a natural brush shape, and the before-and-after view makes it obvious when the coverage missed part of the mark."
+      "id": "browser-privacy",
+      "title": "Your photo stays on your device",
+      "body": "The free result is computed on your device, in your browser. The file is never uploaded; close the tab and the work is gone. This is the privacy boundary most searchers actually care about: no account, no server copy of a personal photo, no count of your uses. The one case where data leaves your device is a cloud image: to run the stronger cloud model the site's server must receive your input. Both paths are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/), and the plans are listed on [pricing](/pricing/)."
     },
     {
-      "id": "rebuilding",
-      "title": "Rebuilding what was under it",
-      "body": "To rebuild pixels under a watermark, the model treats the marked region as a hole and fills it by extending the patterns around it: sky continues as sky, paper grain continues as grain, the gradient of a wall carries on through the gap. That is watermark inpainting in practice — not blur, not a patch copied from one spot, but a reconstruction synthesized from the surrounding image. The result depends on how much real structure surrounds the hole. An even background gives the model everything it needs; a busy one gives it less to work from, which is why [text on busy backgrounds](/remove-text-from-image/#busy-backgrounds) and marks over foliage come out softer than marks over sky.",
-      "items": [
-        {
-          "title": "Simple marks are easy",
-          "body": "A corner logo over a plain surface: the surrounding pixels are consistent, so the fill is close to invisible."
-        },
-        {
-          "title": "Dense marks are hard",
-          "body": "A pattern repeated across the whole image removes the model's source material — there is little unmarked image left to learn from. This is where multi-pass removal and the stronger cloud model earn their place."
-        }
-      ]
-    },
-    {
-      "id": "device-cloud",
-      "title": "Device pass and cloud model, plainly",
-      "body": "The tool offers two passes for the rebuild stage. They share the pipeline above; they differ in where the rebuilding runs and how strong it is.",
-      "items": [
-        {
-          "title": "The device pass — free, on your machine",
-          "body": "The rebuild runs in your browser, on your own device. The photo is never uploaded, no account is needed, and a typical mark clears in seconds. For clear marks on even backgrounds it is all you need."
-        },
-        {
-          "title": "The cloud model — the stronger rebuild",
-          "body": "For faint, large, tiled or busy-background marks, the paid cloud model does the reconstruction on heavier hardware, and the photo is uploaded to run it. The tool offers it in the same flow, after the free pass, when the on-screen result looks soft."
-        },
-        {
-          "title": "What stays the same either way",
-          "body": "The export keeps the original resolution, keeps the original format, and adds no watermark. Your photo is processed for your one job — free use stays on your device, and nothing is kept for training."
-        }
-      ]
-    },
-    {
-      "id": "failure-modes",
-      "title": "When removal fails and why",
-      "body": "Knowing where the method reaches its limits saves a frustrating afternoon.",
+      "id": "limits",
+      "title": "What removal can and cannot do",
+      "body": "Honest limits, so you know before you try:",
       "items": [
         {
           "title": "Invisible watermarks are out of scope",
-          "body": "Marks embedded in the pixel data itself, such as [Google SynthID](https://deepmind.google/science/synthid/) in AI-generated images, are not visible pixels you can brush over. No pixel-level remover touches them, and this tool does not claim to."
+          "body": "This tool removes visible marks: text, logos, stamps overlaid on the image. Invisible digital marks embedded across AI-generated images, such as Google's SynthID, are designed to survive editing and are not something this tool targets. See [Google SynthID](https://deepmind.google/science/synthid/) for how those are embedded and detected."
         },
         {
-          "title": "A mark over an irreplaceable subject",
-          "body": "When the mark crosses a face, the model rebuilds a face from the pixels around it — possible, but the one case where a human editor with a clone stamp still does better. Expect to touch up."
+          "title": "Image usage rights stay your responsibility",
+          "body": "Removing a visible mark does not give you rights to the picture. Owning a photo, having permission from its owner, or a licence that allows editing — check that before you remove anything. U.S. copyright law (Title 17, Chapter 12) also restricts circumventing technological protection measures on copyrighted works: [copyright.gov, Chapter 12](https://www.copyright.gov/title17/92chap12.html). Personal photos you took yourself, with a date stamp you want gone, are the clear case."
         },
         {
-          "title": "Nothing was recorded under the mark",
-          "body": "If a stamp covers the only example of a detail — a pattern that appears nowhere else in the frame — the rebuild has to invent it. The result can look plausible without being accurate, so compare before and after at full size."
+          "title": "Quality follows the mark and the background",
+          "body": "Small marks on smooth areas come out clean. Large marks over detailed areas show their repair under close zoom. If the free result is not good enough for a big logo watermark, the cloud model on the paid plans usually handles it better."
         },
         {
-          "title": "Rights are not the tool's job",
-          "body": "The pipeline removes pixels, not obligations. Removing a mark you have no right to remove is infringement however well the fill looks — the guide's rights checklist covers the questions to ask first."
+          "title": "No added watermark, ever",
+          "body": "The tool does not stamp its own mark on your result or force a downscaled export. You get the cleaned image back at its original resolution in the format you came with."
         }
       ]
-    },
-    {
-      "id": "try-it",
-      "title": "Try it while you read",
-      "body": "The pipeline is short enough to watch live: open [the tool](/), drop in any photo with a mark on a plain area — a logo on sky is the classic — brush the mark, and run the removal. Thirty seconds, free, nothing uploaded. Watching the fill appear is the fastest way to understand the rebuild stage, and the before-and-after slider afterwards shows you exactly which pixels changed."
     }
   ],
   "faq": [
