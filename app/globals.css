@@ -38,6 +38,7 @@
   --type-heading: 1.22rem;
   --type-lead: 1.13rem;
   --header-h: 64px;
+  --measure: 705px; /* one measure for reading text and section headings site-wide */
 }
 
 /* unstyled prose links (hero ledes, step cards, inline rich text) get the
@@ -67,7 +68,7 @@ a:hover {
   padding-inline: clamp(16px, 4vw, 32px);
 }
 .reading {
-  max-width: 72ch;
+  max-width: var(--measure);
   margin-inline: auto;
 }
 .reading-wide {
@@ -896,10 +897,10 @@ select.field {
   background: var(--paper-soft);
 }
 .section-lede {
-  max-width: 615px;
+  max-width: var(--measure);
 }
 .section-head {
-  max-width: 72ch;
+  max-width: var(--measure);
   margin: 0 auto clamp(24px, 3vw, 36px);
 }
 .section-head h2 {
@@ -1035,7 +1036,7 @@ select.field {
 
 /* prose (privacy, legal) */
 .prose {
-  max-width: 72ch;
+  max-width: var(--measure);
 }
 .prose > * + * {
   margin-top: 1em;
@@ -1071,7 +1072,7 @@ select.field {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 76ch;
+  max-width: var(--measure);
   margin-inline: auto;
 }
 .faq-item {
@@ -1130,7 +1131,7 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: 580px;
+  max-width: var(--measure);
   color: var(--bench-muted);
   margin: 0;
   font-size: 1.02rem;
@@ -1338,7 +1339,7 @@ select.field {
   margin-top: auto;
 }
 .sales-note {
-  max-width: 62ch;
+  max-width: var(--measure);
   background: var(--paper-soft);
   border-radius: var(--radius);
   padding: 14px 18px;
@@ -1357,8 +1358,14 @@ select.field {
   gap: 10px;
 }
 
+.closing-inner h2,
+.closing-inner .closing-line {
+  width: var(--measure);
+  max-width: 100%;
+}
+
 .closing-line {
-  max-width: 62ch;
+  max-width: var(--measure);
   margin: 0;
 }
 
@@ -1520,7 +1527,7 @@ table.compare td {
 
 /* legal documents: a compact on-this-page line above the article */
 .doc-toc {
-  max-width: 72ch;
+  max-width: var(--measure);
   margin: 0 auto clamp(28px, 4vw, 44px);
 }
 .doc-toc-title {
