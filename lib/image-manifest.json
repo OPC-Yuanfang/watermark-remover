@@ -1,4 +1,140 @@
 {
+  "/images/example-caption-after.jpg": {
+    "width": 1362,
+    "height": 454,
+    "variants": [
+      {
+        "src": "/images/derived/example-caption-after.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-caption-after.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-caption-after.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example-caption-after.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example-caption-before.jpg": {
+    "width": 1362,
+    "height": 454,
+    "variants": [
+      {
+        "src": "/images/derived/example-caption-before.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-caption-before.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-caption-before.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example-caption-before.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example-logo-after.jpg": {
+    "width": 1326,
+    "height": 1105,
+    "variants": [
+      {
+        "src": "/images/derived/example-logo-after.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-logo-after.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-logo-after.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example-logo-after.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example-logo-before.jpg": {
+    "width": 1326,
+    "height": 1105,
+    "variants": [
+      {
+        "src": "/images/derived/example-logo-before.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-logo-before.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-logo-before.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example-logo-before.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example-stamp-after.jpg": {
+    "width": 369,
+    "height": 133,
+    "variants": [
+      {
+        "src": "/images/derived/example-stamp-after.w369.avif",
+        "width": 369,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-stamp-after.w369.webp",
+        "width": 369,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example-stamp-before.jpg": {
+    "width": 369,
+    "height": 133,
+    "variants": [
+      {
+        "src": "/images/derived/example-stamp-before.w369.avif",
+        "width": 369,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example-stamp-before.w369.webp",
+        "width": 369,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/guide-before-after.jpg": {
     "width": 1440,
     "height": 574,
@@ -71,6 +207,32 @@
       }
     ]
   },
+  "/images/made-clean-camera-stamp.jpg": {
+    "width": 975,
+    "height": 644,
+    "variants": [
+      {
+        "src": "/images/derived/made-clean-camera-stamp.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-camera-stamp.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-camera-stamp.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/made-clean-camera-stamp.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/made-clean-desk-corner.jpg": {
     "width": 1600,
     "height": 1068,
@@ -102,6 +264,78 @@
       },
       {
         "src": "/images/derived/made-clean-desk-corner.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/made-clean-photos-caption.jpg": {
+    "width": 1600,
+    "height": 1075,
+    "variants": [
+      {
+        "src": "/images/derived/made-clean-photos-caption.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-photos-caption.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-photos-caption.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-photos-caption.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/made-clean-photos-caption.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/made-clean-photos-caption.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/made-clean-product-logo.jpg": {
+    "width": 1600,
+    "height": 1202,
+    "variants": [
+      {
+        "src": "/images/derived/made-clean-product-logo.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-product-logo.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-product-logo.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/made-clean-product-logo.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/made-clean-product-logo.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/made-clean-product-logo.w1440.webp",
         "width": 1440,
         "format": "webp"
       }

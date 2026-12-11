@@ -1824,6 +1824,31 @@ table.account-table td {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* three real-example pairs side by side on the home page */
+.pairs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+  margin-top: clamp(28px, 4vw, 44px);
+}
+.pairs-grid figure {
+  margin: 0;
+}
+/* each pair reads top-to-bottom: the marked original, then the rebuilt result */
+.pairs-grid .proof-cells {
+  grid-template-columns: minmax(0, 1fr);
+}
+.pairs-grid figcaption {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin-top: 10px;
+}
+@media (max-width: 980px) {
+  .pairs-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .privacy-split.prose-only {
   grid-template-columns: minmax(0, 72ch);
   justify-content: center;
