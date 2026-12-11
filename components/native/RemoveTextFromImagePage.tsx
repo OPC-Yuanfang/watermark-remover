@@ -7,16 +7,15 @@ import contentJson from "@/content/remove-text-from-image.json";
 import { renderInline } from "@/lib/inline";
 import { FaqList } from "./shared/Faq";
 
-// The text-removal guide ("How to Remove Text from an Image Online, Free"):
-// the copy agent's frozen words in content/remove-text-from-image.json,
-// rendered in the site's document family — the same header, footer, page
-// hero, on-this-page line, prose column and FAQ list /how-it-works/ and
-// /how-to-remove-watermark-from-photo/ use. No tool, no sign-in, no price:
-// this page is content.
+// The text-removal task page ("How to Remove Text from an Image Online,
+// Free"): the copy in content/remove-text-from-image.json, rendered in the
+// site's document family — the same header, footer, page hero, on-this-page
+// line, prose column and FAQ list the other guides use. Steps render as the
+// shared step strip; no tool, no sign-in, no price: this page is content.
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
 type GuideItem = { title: string; body: string };
-type GuideSection = { id: string; title: string; body: string; items?: GuideItem[] };
+type GuideSection = { id: string; title: string; body: string; items?: GuideItem[]; steps?: GuideItem[] };
 type GuideCta = { label: string; href: string; primary?: boolean };
 type GuideContent = {
   h1?: string;
@@ -24,15 +23,14 @@ type GuideContent = {
   ctas?: GuideCta[];
   sections?: GuideSection[];
   faq?: { question: string; answer: string }[];
+  faqHeading?: string;
 };
-
-// Sibling-guide links (markdown in the copy) render through renderInline:
-// the copy's `[label](/path/)` becomes an anchor, words unchanged.
 
 export default function RemoveTextFromImagePage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as GuideContent;
   const sections = c.sections ?? [];
   const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];
+  const faqHeading = c.faqHeading ?? strings.faqHeading;
   return (
     <>
       <SiteHeader config={siteConfig} strings={strings} />
@@ -62,6 +60,9 @@ export default function RemoveTextFromImagePage({ content }: { content?: unknown
                       <a href={`#${section.id}`}>{section.title}</a>
                     </li>
                   ))}
+                  <li>
+                    <a href="#faq">{faqHeading}</a>
+                  </li>
                 </ul>
               </nav>
             )}
@@ -74,6 +75,19 @@ export default function RemoveTextFromImagePage({ content }: { content?: unknown
                     .map((para, index) => (
                       <p key={index}>{renderInline(para)}</p>
                     ))}
+                  {(section.steps ?? []).length > 0 ? (
+                    <ol className="step-strip">
+                      {(section.steps ?? []).map((step, index) => (
+                        <li key={step.title} className="step-card">
+                          <span className="step-num" aria-hidden="true">
+                            {index + 1}
+                          </span>
+                          <h3>{step.title}</h3>
+                          <p>{renderInline(step.body)}</p>
+                        </li>
+                      ))}
+                    </ol>
+                  ) : null}
                   {(section.items ?? []).map((item) => (
                     <Fragment key={item.title}>
                       <h3>{item.title}</h3>
@@ -83,7 +97,7 @@ export default function RemoveTextFromImagePage({ content }: { content?: unknown
                 </section>
               ))}
             </article>
-            <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
+            <FaqList items={c.faq ?? []} heading={faqHeading} id="faq" />
             <section className="section section-tight closing-section" aria-label="Back to the tool">
               <div className="container closing-inner">
                 <p className="closing-line">Mark the text, run the fill, keep the picture.</p>

@@ -1,8 +1,8 @@
 {
   "title": "How to Remove a Watermark from a Photo Online for Free",
-  "description": "Remove a watermark from a photo free in your browser: logo marks, text and date stamps, step by step, with the clean image saved at original resolution.",
+  "description": "How to remove a watermark from a photo free in your browser: logo and stock marks, corner marks and signatures, step by step, with the clean image saved at original resolution.",
   "h1": "How to Remove a Watermark from a Photo Online for Free",
-  "heroText": "You can remove a watermark from a photo free, without installing anything: open [Watermark Remover](/), brush over the logo, text or date stamp, and save the clean image. The free path runs in your browser on your own device — no sign-up, nothing uploaded — and the result comes back without an added watermark. This guide walks through each step and explains which photo watermark types come out cleanly.",
+  "heroText": "You can remove a watermark from a photo free, without installing anything: open [Watermark Remover](/), brush over the mark, and save the clean image. The free path runs on your own device — no sign-up, nothing uploaded — and the result carries no added watermark. This guide covers how to remove watermark from photo files when they are yours to remove: logos, stock marks on images you have the rights to, corner marks and signatures.",
   "ctas": [
     {
       "label": "Remove a watermark now",
@@ -15,174 +15,129 @@
       "primary": false
     }
   ],
+  "faqHeading": "FAQ",
   "sections": [
     {
-      "id": "quick-answer",
-      "title": "The quick answer",
-      "body": "Mark the watermark, run the removal, download the clean photo — the whole job takes under a minute for a clear corner logo or a date stamp. Here is when each path fits.",
+      "id": "yours-to-remove",
+      "title": "You may remove it if it's yours to remove",
+      "body": "Removing a watermark is ordinary retouching when the photo is yours or you hold permission: your own shot with your old logo, a licensed image whose preview mark you are replacing with the clean file you paid for, a family scan with a studio stamp in the margin. It is infringement when the mark protects someone else's work — stripping the ownership mark from a stock preview or an agency image violates US law ([17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html)). Every step below assumes the first case.",
       "items": [
         {
-          "title": "Free and on your device",
-          "body": "The free path removes the mark locally in your browser and never uploads your file. No account, no count, no result holding a second watermark."
+          "title": "Your photo: clean it",
+          "body": "An old logo on your own product shot, a test stamp from your camera, your name spelled wrong in your own export — brush it out and move on."
         },
         {
-          "title": "Harder marks, cloud model",
-          "body": "Large, tiled or low-contrast marks often come out cleaner through the paid cloud model. The tool offers it in the same flow; the plans sit on [the pricing page](/pricing/)."
+          "title": "A licensed image: use the clean file",
+          "body": "If you licensed a stock photo, the licence includes the clean, unwatermarked file. Removing the preview mark from the licensed copy you already hold is fine; the cleaner habit is simply downloading the clean original from the agency."
         },
         {
-          "title": "Only images you may use",
-          "body": "Clean marks from photos you own or have permission to edit. Stripping protection from stock previews or other people's work infringes their copyright under US law ([17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html))."
+          "title": "Someone else's photo: get permission",
+          "body": "A watermark is the rights holder's signature on their work. Ask them before removing it — many grant it in one email, and the removal takes a minute once you have it."
+        },
+        {
+          "title": "Marks that are pure text, or a camera date stamp",
+          "body": "Those two have guides of their own: [remove text from an image](/remove-text-from-image/) covers captions and overlay text, and [remove a date stamp from a photo](/remove-timestamp-from-photo/) covers the burned-in corner date."
         }
       ]
     },
     {
-      "id": "steps",
-      "title": "Remove a watermark step by step",
-      "body": "Five steps, no editing skills needed. The worked example below is a scanned print with a printed date stamp in the corner.",
+      "id": "logos-stock-steps",
+      "title": "Logos and stock marks: step by step",
+      "body": "The same five steps take out a corner logo, a photographer's mark or a stock preview stamp. The worked example is a product photo with a small logo in the lower corner.",
       "steps": [
         {
-          "title": "Open the tool",
-          "body": "Go to the [home page](/) — the tool sits above the fold, ready to use. Nothing to install and no account to create; the page works on a phone or a desktop browser."
+          "title": "Open the tool and add the photo",
+          "body": "Go to the [home page](/) and drop the file in or pick one from your device. JPG, PNG and WebP all work, and the free removal reads the pixels locally — nothing is uploaded."
         },
         {
-          "title": "Add your photo",
-          "body": "Drop the file in or pick one from your device. JPG, PNG and WebP all work. Your photo stays on your device the whole time: the free removal reads the pixels locally and uploads nothing."
-        },
-        {
-          "title": "Mark the watermark",
-          "body": "Brush over everything that belongs to the mark, not just its sharpest part: semi-transparent edges, drop shadows and any text that overlaps the logo. A mark marked too tight usually leaves a faint ghost behind."
+          "title": "Mark the whole mark",
+          "body": "Brush over everything that belongs to the mark, not just its sharpest part: semi-transparent edges, drop shadows and any text that overlaps the logo. A mark brushed too tight usually leaves a faint ghost."
         },
         {
           "title": "Run the removal",
-          "body": "One click and the marked area is rebuilt from the pixels around it — on the scan example, the date stamp vanished and the paper texture filled in cleanly in a few seconds. Texture and flat areas heal best; intricate detail needs a bigger touch-up."
+          "body": "One click rebuilds the marked area from the pixels around it — on the example, the corner logo vanished and the surface behind it filled back in cleanly in a few seconds."
         },
         {
-          "title": "Compare and download",
-          "body": "Slide between the before and after to check the healed area up close, then download at the photo's original resolution. The saved file carries no added watermark of ours."
+          "title": "Repeat on the leftovers",
+          "body": "Large or tiled marks rarely clear in one pass. Remove what one pass heals well, then run the removal again over what remains; each pass has more clean pixels around it to copy from."
+        },
+        {
+          "title": "Compare and save",
+          "body": "Slide between before and after and zoom into the healed area, then download at the photo's original resolution. The saved file carries no added watermark of ours."
         }
       ]
     },
     {
-      "id": "watermark-types",
-      "title": "Which photo watermark types come out cleanly",
-      "body": "Not every mark heals the same way. Here is what to expect by type.",
+      "id": "corner-signatures",
+      "title": "Corner marks and signatures",
+      "body": "The easiest marks to remove are the ones in a quiet corner — and most photographer marks and handwritten signatures live there. An old mark on your own archive is the everyday case: to remove photographer watermark text from a decade of your own shots, one careful brush pass per photo is all it takes.",
       "items": [
         {
-          "title": "Corner logos",
-          "body": "The easy case: a static logo over sky, wall or background fills in almost invisibly, because the tool has plenty of clean pixels to copy from."
+          "title": "Corner logos and small signatures",
+          "body": "A signature in a margin, a small logo over sky or wall: the tool has plenty of clean pixels around the mark to rebuild from, so the fill is close to invisible. To remove logo from photo corners like this, one brush and one pass usually finish the job."
         },
         {
-          "title": "Text watermarks",
-          "body": "Usernames, captions and overlay text behave like logos when the background behind them is even. Mark each line separately for a cleaner fill. If the mark is mostly letters — a caption, a label or burned-in text — the [guide to removing text from an image](/remove-text-from-image/) covers that job on its own."
+          "title": "Hair-thin strokes over detail",
+          "body": "A signature drawn across hair, grass or knitted texture needs a smaller brush and two or three passes. Keep each stroke close to the ink so the fill copies real texture, not invented detail."
         },
         {
-          "title": "Date stamps",
-          "body": "Camera date stamps sit in a corner over predictable texture, so they heal well. This has its own guide: [remove a timestamp from a photo](/remove-timestamp-from-photo/)."
-        },
-        {
-          "title": "Tiled or repeated marks",
-          "body": "A pattern repeated across the whole image is the hardest case: every tile needs its own fill, and softness can show. Try the free path first; the cloud model usually does better here."
-        },
-        {
-          "title": "Invisible AI watermarks",
-          "body": "Watermarks embedded in AI-generated images, such as [Google SynthID](https://deepmind.google/science/synthid/), are not pixels you can brush over. A pixel editor cannot remove them, and this tool does not claim to."
+          "title": "Whose signature is it?",
+          "body": "Removing your own signature from your own file, or the photographer's with their permission, is a normal edit. Washing another artist's signature off their work to pass it as yours is exactly what the rights checklist below is for."
         }
       ]
     },
     {
-      "id": "common-mistakes",
-      "title": "Common mistakes that leave a ghost",
-      "body": "A ghost — the faint outline a mark leaves behind — almost always comes from how the mark was brushed, not from the tool. These four mistakes cause most of them.",
+      "id": "faint-busy",
+      "title": "Faint marks and busy backgrounds: which pass works",
+      "body": "Not every mark heals the same way. Where the mark sits and how strong it is decide whether the free on-device pass is enough.",
       "items": [
         {
-          "title": "Marking too tight",
-          "body": "Brushing only the boldest strokes of the logo leaves its soft edges out of the fill, and they show back as a faint outline. Cover every pixel that belongs to the mark."
-        },
-        {
-          "title": "Skipping semi-transparent edges",
-          "body": "Many marks fade out at the edges instead of stopping. Where the mark blends into the background, include that blend in your brush strokes — step 3 above says how far to go."
-        },
-        {
-          "title": "Over-brushing into clean detail areas",
-          "body": "A brush far bigger than the mark rebuilds healthy pixels too — a face, fine texture, nearby text — and the fill has less real detail to copy from. Keep each stroke close to the mark."
-        },
-        {
-          "title": "Expecting tiled marks to heal in one pass",
-          "body": "A pattern repeated across the whole image rarely clears in one run. Remove what one pass heals well, then run the removal again over what is left."
-        }
-      ]
-    },
-    {
-      "id": "hard-cases",
-      "title": "Tips for hard cases",
-      "body": "Some marks need more than one careful pass. These habits get the free path as far as it goes before you spend anything.",
-      "items": [
-        {
-          "title": "Tiling and large marks",
-          "body": "Work in regions: mark and remove one tile or one area at a time, then re-run the removal on the leftovers. Each pass has more clean pixels around it to copy from."
-        },
-        {
-          "title": "Low-contrast marks",
-          "body": "Where the mark is barely darker than its background, raise your brush coverage slightly so the fill takes the whole mark, soft edges included."
+          "title": "Faint, low-contrast marks",
+          "body": "Where the mark is barely darker than its background, brush slightly wider than the mark so the fill takes the whole mark, soft edges included. The device pass handles these well once the coverage is right."
         },
         {
           "title": "Busy textures",
-          "body": "Foliage, fabric and crowds show fills most, so expect a bigger touch-up here. When the free result still looks soft, the cloud model rebuilds busy areas more cleanly — the plans that carry it sit on [the pricing page](/pricing/)."
+          "body": "Foliage, fabric and crowds show fills most. Run the free pass first and judge it on screen; if the area looks soft, the paid cloud model rebuilds busy areas more convincingly — [how the two passes differ](/how-it-works/#device-cloud) is on the method page."
+        },
+        {
+          "title": "Large or tiled marks",
+          "body": "A stock-preview mark tiled diagonally across the whole frame is the hardest case: to remove stock photo watermark tiles like that, work region by region, one pass each, until the frame is clear. On licensed images, the clean file from the agency is still the better route."
         }
       ]
     },
     {
-      "id": "manual-editors",
-      "title": "Compared with a desktop editor",
-      "body": "A desktop editor gives you control a one-click tool cannot, at the cost of time and a learning curve.",
+      "id": "compare-save",
+      "title": "Compare before and after, then save",
+      "body": "Before you export, check the work. The result view slides between the original and the cleaned photo: drag it across the healed area and zoom in, because a ghost or a soft patch shows at full size, not at page size. If the area looks wrong, run another pass with adjusted coverage rather than saving and fixing it later. When it looks right, download — the export keeps the photo's original resolution and adds no watermark of ours."
+    },
+    {
+      "id": "rights-checklist",
+      "title": "Rights checklist before you publish",
+      "body": "Ninety seconds here prevents the problem removal cannot fix: publishing an image you had no right to clean.",
       "items": [
         {
-          "title": "Content aware fill",
-          "body": "Photoshop's content aware fill lets you choose exactly which pixels feed the fill, one region at a time. On a treasured print, that control is worth the ten minutes it takes."
+          "title": "Do you own the photo, or hold permission?",
+          "body": "Your own files are always fine. For anyone else's work, keep the email or licence note that says you may edit it."
         },
         {
-          "title": "Clone stamp and healing",
-          "body": "The clone stamp copies pixels you pick by hand; healing brushes blend them into the texture. Slower than automatic removal, but predictable on busy backgrounds."
+          "title": "Was the mark yours or someone else's?",
+          "body": "Taking your old logo off your own shot is rebranding. Taking another photographer's mark off their photo is removing their credit — different thing entirely."
         },
         {
-          "title": "When manual wins",
-          "body": "The watermark crosses a face, a signature or another irreplaceable subject — or you are already inside Photoshop for the rest of the edit."
+          "title": "For licensed stock, publish the licensed file",
+          "body": "If the image came from an agency and you have the licence, the unwatermarked original is part of what you paid for — prefer it over a cleaned preview."
         },
         {
-          "title": "When this tool wins",
-          "body": "Batch jobs, product photos, date stamps on scans: a click each, in the browser, at no cost. Start free and check the result before deciding anything else."
+          "title": "Keep the original",
+          "body": "Save the untouched photo and the cleaned copy side by side. If a question about the image ever comes up, the pair tells the story."
         }
       ]
-    },
-    {
-      "id": "related-guides",
-      "title": "Related guides",
-      "body": "Other walkthroughs from this site, each on its own kind of mark.",
-      "items": [
-        {
-          "title": "Remove text from an image",
-          "body": "A pure-text job has its own page: [remove text from an image](/remove-text-from-image/) covers it step by step."
-        },
-        {
-          "title": "Remove a date or timestamp from a photo",
-          "body": "One common case has a guide of its own: [remove a date or timestamp from a photo](/remove-timestamp-from-photo/) covers it end to end."
-        },
-        {
-          "title": "How the remover works",
-          "body": "[How the remover works](/how-it-works/) explains what happens to the pixels when you brush and run the fill."
-        }
-      ]
-    },
-    {
-      "id": "faq",
-      "title": "Questions about removing watermarks",
-      "body": "The questions this guide's readers ask most."
     }
   ],
   "faq": [
     {
       "question": "Is the tool really free?",
-      "answer": "Yes — the on-device removal costs nothing, has no count and needs no account. Money enters only when a mark needs the stronger cloud model, which is what [the paid plans](/pricing/) buy."
+      "answer": "Yes — the on-device removal costs nothing, has no count and needs no account. Money enters only when a mark needs the stronger cloud model, which is described plainly on the [method page](/how-it-works/#device-cloud)."
     },
     {
       "question": "Will the photo lose quality?",
@@ -190,19 +145,19 @@
     },
     {
       "question": "Is removing a watermark legal?",
-      "answer": "Editing photos you own is ordinary retouching. Removing the ownership mark from stock previews, agency images or anyone else's work infringes copyright — get permission from the rights holder first."
+      "answer": "Editing photos you own, or hold permission to edit, is ordinary retouching. Removing the ownership mark from stock previews, agency images or anyone else's work infringes copyright — get permission from the rights holder first."
     },
     {
       "question": "What if the watermark sits on a detailed background?",
-      "answer": "Busy texture (foliage, fabric, crowds) is where fills show most. Run the free removal and judge the result on screen; if the area looks soft, the cloud model on the paid plans rebuilds such areas more convincingly."
+      "answer": "Busy texture (foliage, fabric, crowds) is where fills show most. Run the free removal and judge the result on screen; if the area looks soft, a second tighter pass usually helps, and the cloud model rebuilds such areas more convincingly."
     },
     {
       "question": "Will the removed area look patched?",
-      "answer": "Not on even backgrounds: the fill is rebuilt from the pixels around the mark, so sky, walls and paper texture heal almost invisibly. Over busy detail the area can look softer — the tips for hard cases above show how to get the most out of a pass."
+      "answer": "Not on even backgrounds: the fill is rebuilt from the pixels around the mark, so sky, walls and paper texture heal almost invisibly. Over busy detail the area can look softer — the faint-marks section above shows how to get the most out of a pass."
     },
     {
       "question": "Do I need to install anything?",
-      "answer": "No. The free removal runs entirely in your browser on your own device, so it works the same on a phone or a desktop: open the page, add the photo and brush."
+      "answer": "No. The free removal runs entirely in your browser on your own device, so it works the same on a phone or a desktop: open the page, add the photo and brush. If you have been looking to remove watermark from picture online free of installs and uploads, this is that path."
     }
   ],
   "schema": {
@@ -211,12 +166,12 @@
       {
         "@type": "Article",
         "headline": "How to Remove a Watermark from a Photo Online for Free",
-        "description": "Step-by-step guide to removing logo, text and date-stamp watermarks from photos free in your browser.",
+        "description": "Step-by-step guide to removing logo, stock, corner and signature watermarks from photos free in your browser.",
         "publisher": {
           "@type": "Organization",
           "name": "Watermark Remover"
         },
-        "image": "/images/section-date-stamp.png"
+        "image": "/images/guide-before-after.jpg"
       },
       {
         "@type": "BreadcrumbList",
