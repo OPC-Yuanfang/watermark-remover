@@ -23,6 +23,7 @@ type GuideContent = {
   ctas?: GuideCta[];
   sections?: GuideSection[];
   faq?: { question: string; answer: string }[];
+  faqHeading?: string;
 };
 
 export default function HowItWorksPage({ content }: { content?: unknown }) { // authored native page
@@ -58,6 +59,9 @@ export default function HowItWorksPage({ content }: { content?: unknown }) { // 
                       <a href={`#${section.id}`}>{section.title}</a>
                     </li>
                   ))}
+                  <li>
+                    <a href="#faq">{c.faqHeading ?? strings.faqHeading}</a>
+                  </li>
                 </ul>
               </nav>
             )}
@@ -79,7 +83,11 @@ export default function HowItWorksPage({ content }: { content?: unknown }) { // 
                 </section>
               ))}
             </article>
-            <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
+            <FaqList
+              items={c.faq ?? []}
+              heading={c.faqHeading ?? strings.faqHeading}
+              id="faq"
+            />
             <section className="section section-tight closing-section" aria-label="Back to the tool">
               <div className="container closing-inner">
                 <p className="closing-line">The theory is short because the tool is: mark the watermark, run the fill, keep the photo.</p>

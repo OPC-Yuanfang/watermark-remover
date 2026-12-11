@@ -77,8 +77,8 @@
     {
       "path": "/how-it-works/",
       "contentKey": "how-it-works",
-      "title": "How Does Watermark Removal Work? Watermark Remover",
-      "description": "Watermark Remover explains how watermark removal works: free in-browser cleanup on your device, and an optional cloud model for harder marks. No sign-up.",
+      "title": "How Does Watermark Removal Work? — Watermark Remover",
+      "description": "How does watermark removal work? The two real steps — find the mark, then rebuild the pixels under it with watermark inpainting — and where the free device pass ends and the paid cloud model takes over.",
       "index": true,
       "canonical": "/how-it-works/",
       "navLabel": "How it works",
@@ -100,13 +100,13 @@
       "copyContractRef": "copy:e17fa36dd292a6919a5172b8a9ff297a6aae575b137e9c029cba19a14efe12ab",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-07"
+      "lastModified": "2026-12-12"
     },
     {
       "path": "/how-to-remove-watermark-from-photo/",
       "contentKey": "how-to-remove-watermark-from-photo",
       "title": "How to Remove a Watermark from a Photo Online for Free",
-      "description": "Remove a watermark from a photo free in your browser: logo marks, text and date stamps, step by step, with the clean image saved at original resolution.",
+      "description": "How to remove a watermark from a photo free in your browser: logo and stock marks, corner marks and signatures, step by step, with the clean image saved at original resolution.",
       "index": true,
       "canonical": "/how-to-remove-watermark-from-photo/",
       "navLabel": "Remove a watermark",
@@ -128,13 +128,13 @@
       "copyContractRef": "copy:7d50a5ff3c55523a9a551cbcd800ae6775da331e578c10a4b69ec15e93a83196",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-07"
+      "lastModified": "2026-12-12"
     },
     {
       "path": "/remove-timestamp-from-photo/",
       "contentKey": "remove-timestamp-from-photo",
       "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
-      "description": "Remove a date or time stamp from a photo free, in your browser. Four steps, nothing uploaded, and the cleaned photo keeps its original resolution. No sign-up.",
+      "description": "Remove a date stamp from a photo free, in your browser: frame the corner timestamp, rebuild it locally on your device, and download the cleaned photo at its original resolution. No sign-up.",
       "index": true,
       "canonical": "/remove-timestamp-from-photo/",
       "navLabel": "Remove a timestamp",
@@ -156,7 +156,7 @@
       "copyContractRef": "copy:1ed27a9695fc98257f5bf089c318447a82b417539473f0483cebb79ee5a1db87",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-07"
+      "lastModified": "2026-12-12"
     },
     {
       "path": "/privacy/",
@@ -257,11 +257,11 @@
       "path": "/remove-text-from-image/",
       "contentKey": "remove-text-from-image",
       "role": "guide",
-      "title": "How to Remove Text from an Image Online, Free",
-      "description": "Remove unwanted text from any image free in your browser. Mark the text, let AI inpainting fill it in, and download a clean picture with no signup.",
+      "title": "Remove Text from an Image Online, Free — Watermark Remover",
+      "description": "Remove text from an image free in your browser: unwanted text, captions and subtitles brushed out, the background rebuilt locally, the clean picture saved at its original resolution. No sign-up.",
       "index": true,
       "navLabel": "Remove text from image",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-12",
       "canonical": "/remove-text-from-image/"
     }
   ],
@@ -1785,8 +1785,7 @@
     "reason": "no_domain",
     "deferred": [
       "own_domain",
-      "google_sign_in",
-      "payment_platform"
+      "google_sign_in"
     ]
   }
 }

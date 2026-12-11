@@ -1,115 +1,155 @@
 {
-  "title": "How to Remove Text from an Image Online, Free",
-  "description": "Remove unwanted text from any image free in your browser. Mark the text, let AI inpainting fill it in, and download a clean picture with no signup.",
-  "h1": "How to Remove Text from an Image Online, Free",
-  "heroText": "Captions, date stamps, overlay labels and text watermarks all come off the same way: open the tool in your browser, mark the text you want gone, and let AI inpainting rebuild what was behind it. This guide walks through the whole job, including when a quick brush is enough and when the text needs closer marking.",
+  "title": "Remove Text from an Image Online, Free — Watermark Remover",
+  "description": "Remove text from an image free in your browser: unwanted text, captions and subtitles brushed out, the background rebuilt locally, the clean picture saved at its original resolution. No sign-up.",
+  "h1": "Remove Text from an Image Online, Free",
+  "heroText": "This site removes text right in your browser: select the text region, the background under it is rebuilt locally on your device, and you export at the original resolution. Open [the tool](/) from this page — no upload, no account, no sign-up — and erase text from image files in about a minute. This guide shows how to remove unwanted text from picture files of every kind: captions, subtitles, signs and semi-transparent overlay text.",
   "ctas": [
     {
-      "label": "Try it on your image",
+      "label": "Remove text now",
       "href": "/",
       "primary": true
+    },
+    {
+      "label": "See how the rebuild works",
+      "href": "/how-it-works/",
+      "primary": false
     }
   ],
+  "faqHeading": "Text removal FAQ",
   "sections": [
     {
-      "id": "what-counts-as-unwanted-text",
-      "title": "What counts as unwanted text",
-      "body": "Almost every kind of text baked into a picture falls into one of four groups. If you can point at the pixels and say \"this,\" the tool can take it out.",
+      "id": "try-it-now",
+      "title": "Try it now: text removal preset",
+      "body": "Open [Watermark Remover](/) and the tool is already set up for a text job: add the picture, brush over the letters to select the text region, and run the removal. There is no mode to switch and nothing to configure — marking text and rebuilding the background behind it is the tool's core move, so the free on-device pass handles your first erase in under a minute. If you came here to remove text from image files without an editor, that is the whole method: brush, rebuild, export."
+    },
+    {
+      "id": "whole-lines",
+      "title": "Whole lines to erase: captions, subtitles, signs",
+      "body": "Text arrives in a few shapes, and each one responds to the same brush-and-fill step with slightly different care.",
       "items": [
         {
-          "title": "Captions and subtitles",
-          "body": "Text added under or over a photo when it was shared — a quote across the bottom of a landscape, or burned-in subtitles on a frame grab. Usually a clean band of letters on a fairly even area, which fills easily."
+          "title": "Captions",
+          "body": "To remove captions from image files, brush the whole caption block in one pass, its shadow included. A caption usually sits on even background — sky, wall, paper — so the rebuilt area blends back in cleanly."
         },
         {
-          "title": "Date and time stamps",
-          "body": "The small orange or white text a camera prints into a corner. The page on [removing timestamps from photos](/remove-timestamp-from-photo/) covers this exact case in more depth."
+          "title": "Subtitles",
+          "body": "To remove subtitles from photo frames or video stills, mark each subtitle line separately. Frames often carry two or three lines stacked near the bottom edge, and filling them line by line keeps each rebuild small and clean."
         },
         {
-          "title": "Overlay labels",
-          "body": "Words an app or platform stamped on the image — a price tag, a category label, a \"promo\" banner. These are often larger blocks of text, so the area you mark matters more."
+          "title": "Signs, labels and overlay text",
+          "body": "Storefront signs, price tags, a username burned into a share — the same rule applies: cover every letter and its edge, not just the boldest strokes. When the unwanted text in a picture is small and repeated, work region by region instead of one giant brush."
         },
         {
-          "title": "Text watermarks",
-          "body": "A name, handle or website typed across the image, sometimes semi-transparent. If the watermark is mostly text rather than a logo, this guide is the right one; for picture-style marks, see [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/)."
+          "title": "A date stamp is its own job",
+          "body": "The digits a camera burns into a corner heal a little differently from running text. If that is your case, [remove a date stamp from a photo](/remove-timestamp-from-photo/) on its dedicated page."
         }
       ]
     },
     {
-      "id": "when-it-works-well",
-      "title": "When removal is easy, and when it needs a closer mark",
-      "body": "In-browser removal works best when the text sits on something the fill can learn from: sky, water, walls, plain fabric, smooth gradients. A thin line of white text on a blue sky is the easiest job there is — it disappears on the first pass.",
+      "id": "semi-transparent-text",
+      "title": "Semi-transparent text",
+      "body": "Watermark text often fades at the edges or sits at low opacity, and that is where ghosts come from: fill only the solid core of the letters and the translucent outline comes back as a faint shadow of the words you erased.",
       "items": [
         {
-          "title": "Text on smooth or even backgrounds",
-          "body": "Letters over sky, sea, grass at a distance, a plain product background. Mark the text loosely and the fill blends in without a trace."
+          "title": "Brush the blend, not just the letters",
+          "body": "Where the text melts into the background, include that whole blend zone in your strokes. The fill then rebuilds from clean pixels only, and nothing of the letters survives the pass."
         },
         {
-          "title": "Text over detail, faces or patterns",
-          "body": "Letters crossing a face, tiled roof, knitted texture or busy foliage need the surrounding image to carry more of the guesswork. Mark these tightly — trace just inside the letter edges rather than brushing a wide blob — so as little of the detailed area as possible has to be rebuilt."
-        },
-        {
-          "title": "Semi-transparent text",
-          "body": "Watermarks that blend with the photo underneath can leave faint ghosting if you mark only the visible strokes. Cover the whole footprint of the text, slightly beyond it, in one pass."
+          "title": "Judge the result at full size",
+          "body": "A ghost shows up when you zoom. After the removal, slide between before and after and look into the healed area up close — a second pass over the faint remains costs nothing and usually finishes the job."
         }
       ]
     },
     {
-      "id": "step-by-step",
-      "title": "How to remove text from an image, step by step",
-      "body": "The whole job happens in the tool on the home page — four steps, no editing experience needed.",
-      "items": [
+      "id": "busy-backgrounds",
+      "title": "Text on busy backgrounds: what to expect",
+      "body": "Even backgrounds heal almost invisibly. Over foliage, fabric, knitted texture or a face, the rebuilt pixels are reconstructed from the surroundings, so the filled area can look softer than the rest of the photo. Run the free on-device pass first and judge it on screen: letters crossing a tiled roof or foliage usually want a smaller brush and two careful passes rather than one wide one. Where the result still looks soft, the paid cloud model rebuilds such areas more convincingly — [how the two passes differ](/how-it-works/#device-cloud) is explained on the method page."
+    },
+    {
+      "id": "steps",
+      "title": "Steps with before and after",
+      "body": "Four steps, and the worked example is a product photo with a printed caption across the top.",
+      "steps": [
         {
-          "title": "1. Open the tool in your browser",
-          "body": "Go to the free tool and drop your image in, or pick it from your files. Nothing to install, and it runs the same on a phone as on a desktop."
+          "title": "Add the picture",
+          "body": "Drop the file into the [tool](/) or pick one from your device. JPG, PNG and WebP all work, and nothing leaves your device — the free removal reads the pixels locally."
         },
         {
-          "title": "2. Mark the text",
-          "body": "Brush over every letter you want gone. On smooth backgrounds a loose swipe is fine; over detail, keep the brush close to the letter shapes so less of the surrounding area has to be rebuilt."
+          "title": "Select the text region",
+          "body": "Brush over every letter of the caption, its edges and shadow included. Marking too tight is the one mistake that leaves a ghost behind."
         },
         {
-          "title": "3. Let inpainting fill the area",
-          "body": "AI inpainting reads the pixels around your mark, estimates the texture, colour and lighting that continue from that neighbourhood, and fills the region in. If a spot doesn't come out clean, mark it again and run another pass on just that area."
+          "title": "Run the removal",
+          "body": "One click and the marked region is rebuilt from the pixels around it. On the example the caption vanished and the backdrop filled back in, in a few seconds."
         },
         {
-          "title": "4. Download the clean image",
-          "body": "Save the result straight from the page. The export comes back at the image's original resolution, and everything outside the area you marked is untouched."
+          "title": "Compare, then export",
+          "body": "Slide between before and after and zoom into the healed area to check it up close. Happy with it? Export at the picture's original resolution — the saved file carries no added mark of ours."
         }
       ]
     },
     {
-      "id": "free-and-private",
-      "title": "Free, with no signup — and the file stays yours",
-      "body": "This costs nothing and asks for nothing: there is no account to create, no credits to buy, and no limit on how many images you clean. The tool does not stamp its own watermark on the export, so the picture you download is the picture you put in, minus the text. The work runs entirely on your device — your file is never uploaded to a server, and closing the tab ends the session with no copy left anywhere."
-    },
-    {
-      "id": "keep-it-legal",
-      "title": "Keep it legal",
-      "body": "Use this on images you own or have the rights to edit — your own photos, licensed stock you're allowed to modify, or images the owner has cleared for editing. Removing text does not transfer any rights: a photo you don't own stays someone else's copyright even after the words are gone. Your own pictures with a stamp you want gone are the clear, safe case."
-    },
-    {
-      "id": "related-guides",
-      "title": "Related guides",
-      "body": "Once you've done a general text removal, these pages go deeper on the two jobs people run most often:",
-      "items": [
-        {
-          "title": "Removing timestamps from photos",
-          "body": "Camera date stamps sit in predictable corners and usually overlap nothing — see the focused walkthrough at [/remove-timestamp-from-photo/](/remove-timestamp-from-photo/)."
-        },
-        {
-          "title": "Removing watermarks and logos from photos",
-          "body": "For picture-style marks rather than plain text, including large logo watermarks over detailed areas, the guide at [/how-to-remove-watermark-from-photo/](/how-to-remove-watermark-from-photo/) covers the harder cases."
-        }
-      ]
+      "id": "save-resolution",
+      "title": "Save at original resolution",
+      "body": "The export keeps every pixel the picture came in with: no downscaling, no recompression surprises, and no second watermark added on the way out. That matters when the cleaned image is going back into a print layout or a shop page, where it will be cropped or enlarged later — starting from full resolution keeps that loss from compounding. The file keeps its original format too, so a PNG stays a PNG."
     }
   ],
   "faq": [
     {
-      "question": "Can I remove several lines of text in one go?",
-      "answer": "Yes — brush over all of them, or add extra marks to different areas of the image before you run the fill. If two marks are far apart, it's often cleaner to do them as separate passes so each area is rebuilt from its own surroundings."
+      "question": "How do I erase text from an image without Photoshop?",
+      "answer": "Open [the tool](/), add the picture, brush over the text and run the removal — then export. It runs entirely in your browser, so there is nothing to install and no account to create, and the free pass costs nothing."
     },
     {
-      "question": "What if the text is overlapping something the fill can't rebuild, like a face?",
-      "answer": "Mark it as tightly as possible and expect to inspect the result up close. If a pass leaves visible repair work, undo, narrow the mark, and try again — tight marks over detailed areas give the fill the least to guess."
+      "question": "Will removing text lower the image's quality?",
+      "answer": "The resolution is untouched: the export keeps the picture's original size. What can vary is the filled area itself — over busy detail the rebuilt pixels can look softer than their surroundings, which the guide to [text on busy backgrounds](#busy-backgrounds) above covers."
+    },
+    {
+      "question": "Can it remove semi-transparent watermark text?",
+      "answer": "Yes, if you brush the translucent part as well as the solid core. Ghosts almost always come from a mark made too tight, not from the tool — see the semi-transparent section above for how far to take the brush."
+    },
+    {
+      "question": "Does it work on captions in other languages or fancy fonts?",
+      "answer": "The tool treats text as pixels, so the language, font and direction do not matter. What matters is coverage: every letter, edge and shadow inside your brush strokes gets rebuilt."
+    },
+    {
+      "question": "Can I remove captions from several images at once?",
+      "answer": "One picture at a time, in the browser — each erase takes under a minute, so a short stack goes quickly. There is no batch queue in the free on-device pass."
+    },
+    {
+      "question": "Is removing text from a photo legal?",
+      "answer": "Cleaning photos you own, or have permission to edit, is ordinary retouching. Removing a credit or ownership notice from someone else's work infringes their copyright ([17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html)) — get the rights holder's permission first."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Remove Text from an Image Online, Free",
+        "description": "Remove captions, subtitles and unwanted text from a picture free in your browser, with the background rebuilt locally and the image saved at original resolution.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Watermark Remover"
+        },
+        "image": "/images/section-product-shots.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Remove text from an image",
+            "item": "https://site.example/remove-text-from-image/"
+          }
+        ]
+      }
+    ]
+  }
 }

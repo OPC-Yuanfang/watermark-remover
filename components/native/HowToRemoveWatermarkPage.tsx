@@ -24,6 +24,7 @@ type GuideContent = {
   ctas?: GuideCta[];
   sections?: GuideSection[];
   faq?: { question: string; answer: string }[];
+  faqHeading?: string;
 };
 
 function GuideFigure() {
@@ -74,6 +75,9 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
                       <a href={`#${section.id}`}>{section.title}</a>
                     </li>
                   ))}
+                  <li>
+                    <a href="#faq">{c.faqHeading ?? strings.faqHeading}</a>
+                  </li>
                 </ul>
               </nav>
             )}
@@ -114,7 +118,11 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
                 A worked example from the tool: the mark above (before), and the same photo after the fill (after). Photo: Jarosław Ceborski (CC0) via Wikimedia Commons. Demo mark added by this site.
               </figcaption>
             </figure>
-            <FaqList items={c.faq ?? []} heading={strings.faqHeading} />
+            <FaqList
+              items={c.faq ?? []}
+              heading={c.faqHeading ?? strings.faqHeading}
+              id="faq"
+            />
           </div>
         </section>
       </main>

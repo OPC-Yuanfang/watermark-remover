@@ -1,82 +1,119 @@
 {
   "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
-  "description": "Remove a date or time stamp from a photo free, in your browser. Four steps, nothing uploaded, and the cleaned photo keeps its original resolution. No sign-up.",
-  "h1": "Remove a timestamp from a photo",
-  "heroText": "A date stamp in the corner of a good photo is annoying and easy to fix. This guide shows the four steps to remove a timestamp from a photo free, entirely in your browser with Watermark Remover — nothing is uploaded, no sign-up, and the result keeps the photo's original resolution.",
+  "description": "Remove a date stamp from a photo free, in your browser: frame the corner timestamp, rebuild it locally on your device, and download the cleaned photo at its original resolution. No sign-up.",
+  "h1": "Remove a Timestamp from a Photo Online, Free",
+  "heroText": "The tool is built for this exact job: frame the corner date, the background under it is rebuilt locally on your device, and the cleaned photo downloads at its original resolution. Open [Watermark Remover](/) from this page — nothing is uploaded and no account is needed. This page is the complete guide if you need to remove timestamp from photo files: what the stamp is, where it sits, and the three steps that take it out.",
   "ctas": [
     {
-      "label": "Remove my timestamp",
+      "label": "Remove the timestamp now",
       "href": "/",
       "primary": true
     },
     {
-      "label": "How the removal works",
+      "label": "See how the rebuild works",
       "href": "/how-it-works/",
       "primary": false
     }
   ],
+  "faqHeading": "Stamp removal FAQ",
   "sections": [
     {
-      "id": "why-timestamps-show-up",
-      "title": "Why the stamp is there",
-      "body": "Compact cameras and phones used to burn the date and time into every JPEG. Scans of printed photos and downloads from older cameras often carry the stamp today. It is a visible text mark like any other, which is why the same tool that cleans captions and logo watermark overlays handles it: the stamp covers pixels that can be rebuilt from the surrounding area.",
+      "id": "stamps-vs-marks",
+      "title": "Date stamps vs other marks, in one look",
+      "body": "A timestamp is one kind of mark among several, and knowing which one you have tells you which page and which pass you need.",
       "items": [
         {
-          "title": "Corner stamps fill cleanest",
-          "body": "Most stamps sit on sky, pavement or a plain edge, so the surrounding pixels give the fill everything it needs and the repair is effectively invisible."
+          "title": "A camera date stamp",
+          "body": "Digits the camera burned in at capture — often orange seven-segment digits reading 2026:12:12 or 12/12/2026, fixed in one corner. The most predictable mark there is, and the easiest to remove cleanly."
         },
         {
-          "title": "Stamps over detail take care",
-          "body": "A stamp across grass, roof tiles or a face needs more reconstruction. Run it once, zoom in on the result, and run it again if the area shows repair."
+          "title": "A logo or photographer's mark",
+          "body": "An irregular shape with soft edges, anywhere in the frame. It heals well in corners and harder over detail — the [watermark removal guide](/how-to-remove-watermark-from-photo/) covers it."
+        },
+        {
+          "title": "Captions and overlay text",
+          "body": "Whole lines of varied text in varied fonts. Same brush-and-fill method, different coverage habits — see [remove text from an image](/remove-text-from-image/)."
+        },
+        {
+          "title": "Invisible watermarks",
+          "body": "Embedded in the pixel data, not visible on the image. No pixel-level tool removes these, this one included."
         }
       ]
     },
     {
-      "id": "steps",
-      "title": "Four steps, about a minute",
-      "body": "Everything happens in your browser. You can stop after step 3 and keep the original if the result is not right.",
+      "id": "where-it-sits",
+      "title": "Where the stamp sits and what was behind it",
+      "body": "A date stamp's difficulty is decided less by the stamp than by what it covers. Most stamps sit in a corner over the quietest part of the photo — sky, wall, pavement, studio backdrop — which is why a corner date is the cleanest removal in the whole tool: the rebuild has a large, consistent area to learn from, and the filled corner is close to invisible. When you remove date from photo corner areas like that, one brush pass is usually the whole job. The stamp gets harder where the corner is busy: grass meeting the frame edge, a plant, furniture texture. There the rebuilt pixels are reconstructed from a patchwork, and the corner can look slightly softer than its surroundings — the busy-background section below says which pass to use."
+    },
+    {
+      "id": "three-steps",
+      "title": "Remove a corner stamp in three steps",
+      "body": "Three steps in the [tool](/), about a minute all told. If the print or the original file matters, work from a copy.",
       "steps": [
         {
-          "title": "Keep your original safe",
-          "body": "Work from a copy of the photo, or make one first. The tool never alters your file, but a kept original means you can always start over with a different approach."
+          "title": "Frame the corner date",
+          "body": "Drop the photo in and brush over the whole stamp — every digit, plus any frame or box drawn around it, with a small margin. Digits are thin, so a slightly generous brush beats a tight one."
         },
         {
-          "title": "Open the tool and drop the photo in",
-          "body": "Go to [the free watermark remover](/) and add the image. It loads in your browser; the file is not uploaded anywhere, and there is nothing to sign up for."
+          "title": "Run the local rebuild",
+          "body": "One click, and the marked corner is rebuilt from the pixels around it — on your device, nothing uploaded. A typical corner stamp clears in seconds."
         },
         {
-          "title": "Mark the timestamp and remove it",
-          "body": "Select the date or time area — the whole stamp, including a small margin — and run the removal. The tool rebuilds the covered pixels from the surrounding image and shows the result."
-        },
-        {
-          "title": "Compare, then download",
-          "body": "Check the before-and-after view at full zoom. If the area looks clean, save the photo. If it shows reconstruction, adjust the marked area slightly and run it again — a second pass often smooths the first."
+          "title": "Check and download",
+          "body": "Slide between before and after and zoom into the corner to confirm it healed clean, then export. The download keeps the photo's original resolution and adds no watermark."
         }
       ]
     },
     {
-      "id": "before-you-publish",
-      "title": "Before you publish the cleaned photo",
-      "body": "One check worth a minute: confirm you may edit and share the picture. A stamp on your own photo is yours to remove. On someone else's image, image usage rights do not change because the stamp is gone — get permission from the rights holder first, or check the licence you got the photo under. U.S. law on protection measures and copyright is in [Title 17, Chapter 12](https://www.copyright.gov/title17/92chap12.html)."
+      "id": "scanned-slanted",
+      "title": "Scanned prints and slanted stamps",
+      "body": "Two situations need a little more care than a straight corner stamp on a fresh file.",
+      "items": [
+        {
+          "title": "Scanned prints",
+          "body": "To remove timestamp from scanned photo prints, expect company around the stamp: scan grain, dust specks, the lab's margin printing. Brush the digits and their immediate surroundings in one pass so the fill takes the grain along with the stamp — a rebuild that stops exactly at the digit edges can leave the corner looking sharper than the rest of the scan."
+        },
+        {
+          "title": "Slanted or curved stamps",
+          "body": "A stamp that runs at an angle, or curved with the lens around the frame edge, should be brushed the way the digits run, not as a neat rectangle — a long thin stroke following the line, wider at the ends where digits sit. For a long stamp, two strokes with a run of the removal between them beat one giant selection."
+        }
+      ]
     },
     {
-      "id": "related-jobs",
-      "title": "Other marks this guide's method handles",
-      "body": "The same four steps remove a logo watermark overlay, a caption, a watermark a scanner added, or any visible text mark. Small marks on smooth backgrounds are the best fit; large marks over busy detail are where the stronger cloud model on the paid plans helps. For the full walkthrough, see [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/). And since a date stamp is itself baked-in text, the [guide to removing text from an image](/remove-text-from-image/) handles captions and overlay labels by the same steps."
+      "id": "busy-background",
+      "title": "Busy background under the stamp: device or cloud",
+      "body": "Over sky, wall or pavement, the free on-device pass handles the whole job — and it stays private, because the rebuild runs in your browser and nothing is uploaded. Over grass, gravel, fabric or foliage, run the free pass first anyway and judge the corner on screen at full size. If the texture there looks soft or smeared, the paid cloud model does a stronger reconstruction of busy areas; the tool offers it in the same flow, and [how the two passes differ](/how-it-works/#device-cloud) is spelled out on the method page."
+    },
+    {
+      "id": "full-resolution",
+      "title": "Keep full resolution",
+      "body": "The export keeps every pixel the photo came in with — no downscaling, no second watermark, and the original format is preserved. That matters more for stamps than for other marks, because stamped photos are often the ones being reprinted or enlarged later: a cleaned scan headed back to a print lab should leave this page at full size, or the lab's enlargement magnifies the loss. Remove the stamp once, at full resolution, and the file is done."
     }
   ],
   "faq": [
     {
-      "question": "Which timestamp formats can be removed?",
-      "answer": "Any visible stamped text: date-only, date and time, timestamps with camera model names, and ones printed on scanned prints. The tool treats the stamp as marked pixels and rebuilds the area, so the exact characters do not matter."
+      "question": "How do I remove date stamp from photo corners?",
+      "answer": "Open [the tool](/), brush over the whole stamp including its frame, run the removal, and download at original resolution. Three steps, about a minute, free, and the photo never leaves your device on the standard pass."
     },
     {
-      "question": "Will the photo lose resolution after the stamp is removed?",
-      "answer": "No. The result comes back at the photo's original resolution, and no added watermark is placed on it. Only the pixels under the stamp are rebuilt; everything else is untouched."
+      "question": "The stamp shows the time too — does that change anything?",
+      "answer": "No. Whether you need to remove time stamp from picture files or only a date, the digits burn in the same way and come out the same way: brush the whole line and run the rebuild once."
     },
     {
-      "question": "What if the stamp sits over grass or a patterned area?",
-      "answer": "Run the removal, then zoom into the area. If the fill shows smoothing, try marking slightly less area, or run a second pass over the same spot. Very detailed areas are where the paid plans' stronger cloud model does noticeably better than the free on-device pass."
+      "question": "Does it work on old scanned prints?",
+      "answer": "Yes — scans are one of the most common jobs here. Brush the stamp with a little margin so the fill carries the scan grain, and check the corner at full size before you export; the scanned-prints section above has the details."
+    },
+    {
+      "question": "Will the corner look empty or patched afterwards?",
+      "answer": "Over even background, no: the corner is rebuilt from the surrounding pixels and reads as clean photo. Over busy texture the area can look slightly softer — that is when the cloud pass is worth considering."
+    },
+    {
+      "question": "Does removing the stamp lower the resolution?",
+      "answer": "Not at all. The export keeps the photo's original pixel dimensions and format; only the marked corner changes, and only where the stamp was."
+    },
+    {
+      "question": "Is it legal to remove a date stamp?",
+      "answer": "Removing the timestamp from your own photos — or photos you have permission to edit — is ordinary retouching. Altering someone else's image without their consent, including its stamps, can infringe their rights, so get permission first."
     }
   ],
   "schema": {
@@ -84,26 +121,28 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Remove a timestamp from a photo",
-        "author": {
-          "@type": "Organization",
-          "name": "Watermark Remover"
-        },
+        "headline": "Remove a Timestamp from a Photo Online, Free",
+        "description": "Remove a camera date stamp from a photo free in your browser: frame the corner date, rebuild it locally, download at original resolution.",
         "publisher": {
           "@type": "Organization",
           "name": "Watermark Remover"
-        }
+        },
+        "image": "/images/section-date-stamp.png"
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "Will the photo lose resolution after the stamp is removed?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The result comes back at the photo's original resolution, and no added watermark is placed on it."
-            }
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Remove a timestamp from a photo",
+            "item": "https://site.example/remove-timestamp-from-photo/"
           }
         ]
       }
