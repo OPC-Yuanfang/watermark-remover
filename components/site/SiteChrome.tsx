@@ -17,6 +17,7 @@
 // - a skip link is the first focusable element of the page.
 
 import { usePathname } from "next/navigation";
+import { SiteEvents } from "../SiteEvents";
 
 export type ChromeNavLink = { label: string; href: string };
 export type ChromeConfig = {
@@ -80,6 +81,8 @@ export function SiteHeader({
   });
   return (
     <header className="site-header">
+      {/* The measurement kit's watcher: page_view, tool steps, exports and the selling funnel on every page that carries the header. */}
+      <SiteEvents />
       <div className="container">
         <a className="skip-link" href="#main">
           {strings.skipToContent}
