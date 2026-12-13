@@ -18,18 +18,18 @@
   "faqHeading": "Questions about the method",
   "sections": [
     {
-      "id": "direct-answer",
-      "title": "The short answer",
-      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the free stage runs entirely on your own device in your browser, so nothing is uploaded and there is no sign-up. For marks that need more reconstruction — a large logo watermark sitting over detailed areas, for example — the site also offers cloud images that run a stronger cloud model. The free path handles most text marks, date stamps and simple overlays; the paid plans exist for the hard cases. How does watermark removal work end to end on your own file? Start with the free device pass, then judge whether your hardest mark needs the paid cloud model."
+      "id": "finding-the-mark",
+      "title": "How the mark is found",
+      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the finding is your part. You brush over the mark, and the selection you paint is the mask the removal works from: everything inside it gets replaced, everything outside it is left untouched, pixel for pixel."
     },
     {
-      "id": "inpainting-explained",
-      "title": "How the marked pixels get rebuilt",
+      "id": "rebuilding-the-pixels",
+      "title": "How the pixels under the mark are rebuilt",
       "body": "The technique behind the rebuild is AI inpainting, the same family of methods photo editors call content aware fill. It reads the pixels around the mark, estimates the texture, colour and lighting that continue from that surrounding area, and fills the marked region in so the result blends in. This is how the tool covers a date stamp on a sky or a caption on a wall: the sky and the wall around the mark supply everything the fill needs.",
       "items": [
         {
           "title": "The surrounding pixels are the source",
-          "body": "Inpainting can only rebuild what it can learn from nearby detail. Smooth areas — sky, water, plain fabric — fill almost invisibly. Fine texture such as grass or knitted wool takes longer and may need a second pass."
+          "body": "Inpainting can only rebuild what it can learn from nearby detail. Smooth areas such as sky, water and plain fabric fill almost invisibly. Fine texture such as grass or knitted wool takes longer and may need a second pass."
         },
         {
           "title": "Simple marks are easy, dense marks are hard",
@@ -42,32 +42,35 @@
       ]
     },
     {
-      "id": "browser-privacy",
-      "title": "Your photo stays on your device",
-      "body": "The free result is computed on your device, in your browser. The file is never uploaded; close the tab and the work is gone. This is the privacy boundary most searchers actually care about: no account, no server copy of a personal photo, no count of your uses. The one case where data leaves your device is a cloud image: to run the stronger cloud model the site's server must receive your input. Both paths are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/), and the plans are listed on [pricing](/pricing/)."
-    },
-    {
-      "id": "limits",
-      "title": "What removal can and cannot do",
-      "body": "Honest limits, so you know before you try. If you have ever typed \"how does watermark removal work\" into a search bar, this page is the short version: find the mark, rebuild the pixels under it, and know where each method stops.",
+      "id": "one-pass",
+      "title": "Which marks clear in a single pass",
+      "body": "Most text marks, date stamps and simple overlays clear on the first attempt, because the surrounding photo carries the guesswork.",
       "items": [
         {
-          "title": "Invisible watermarks are out of scope",
-          "body": "This tool removes visible marks: text, logos, stamps overlaid on the image. Invisible digital marks embedded across AI-generated images, such as Google's SynthID, are designed to survive editing and are not something this tool targets. See [Google SynthID](https://deepmind.google/science/synthid/) for how those are embedded and detected."
+          "title": "Simple marks over even areas",
+          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A stamp on a gradient sky disappears without a trace."
         },
         {
-          "title": "Image usage rights stay your responsibility",
-          "body": "Removing a visible mark does not give you rights to the picture. Owning a photo, having permission from its owner, or a licence that allows editing — check that before you remove anything. U.S. copyright law (Title 17, Chapter 12) also restricts circumventing technological protection measures on copyrighted works: [copyright.gov, Chapter 12](https://www.copyright.gov/title17/92chap12.html). Personal photos you took yourself, with a date stamp you want gone, are the clear case."
-        },
-        {
-          "title": "Quality follows the mark and the background",
-          "body": "Small marks on smooth areas come out clean. Large marks over detailed areas show their repair under close zoom. If the free result is not good enough for a big logo watermark, the cloud model on the paid plans usually handles it better."
-        },
-        {
-          "title": "No added watermark, ever",
-          "body": "The tool does not stamp its own mark on your result or force a downscaled export. You get the cleaned image back at its original resolution in the format you came with."
+          "title": "Marks over busy detail need a closer look",
+          "body": "Over grass, roof tiles or knitted texture the rebuilt pixels can read softer than their surroundings at close zoom. That is the method's property, not a setting to look for; a tighter second pass usually finishes it."
         }
       ]
+    },
+    {
+      "id": "cloud-pass",
+      "title": "Which marks go to the stronger cloud model",
+      "body": "A large logo across a face or a detailed background, or a mark tiled across the whole image, needs the surrounding photo to carry more of the guesswork. That is where the site's stronger cloud model takes over. The free pass runs entirely on your device; the cloud pass is the one case where your file is uploaded, because the larger model runs on remote hardware, and the tool says so before you choose it. Both paths, and where each one ends, are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/).",
+      "items": [
+        {
+          "title": "The other boundary: rights",
+          "body": "Removal works on pixels and does not transfer rights. Clean marks only from photos you own or have permission to edit, and check U.S. copyright law on protection measures ([Chapter 12](https://www.copyright.gov/title17/92chap12.html)) before removing a notice from anyone else's work."
+        }
+      ]
+    },
+    {
+      "id": "try-a-sample",
+      "title": "Try a real sample",
+      "body": "The mechanism reads clearest on a real file. The [before-and-after samples](/#real-examples) on the tool page are the tool's own output on real photos: open one straight in the tool, run the removal, and watch the two stages above happen on a file that is not yours to break. The export keeps the original resolution and adds no mark of its own."
     }
   ],
   "faq": [
@@ -84,8 +87,8 @@
       "answer": "Not on the free device pass — the whole pipeline runs in your browser. The paid cloud pass is the exception: the photo is uploaded because the rebuild runs on remote hardware, and the tool says so before you choose it."
     },
     {
-      "question": "Can it remove an invisible watermark like SynthID?",
-      "answer": "No. Those marks live in the pixel statistics, not in visible pixels, so there is nothing to brush. No pixel editor removes them, and a tool claiming to is worth distrusting."
+      "question": "What about invisible marks like SynthID?",
+      "answer": "They live in the pixel statistics rather than in visible pixels, so a brush-based remover has nothing to select. No pixel editor removes them, and a tool claiming to is worth distrusting. See [Google SynthID](https://deepmind.google/science/synthid/) for how those marks are embedded and detected."
     },
     {
       "question": "Why does a removal sometimes leave a ghost?",

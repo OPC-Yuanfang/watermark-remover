@@ -18,98 +18,78 @@
   "faqHeading": "FAQ",
   "sections": [
     {
-      "id": "quick-answer",
-      "title": "The quick answer",
-      "body": "Mark the watermark, run the removal, download the clean photo — the whole job takes under a minute for a clear corner logo or a date stamp. Here is when each path fits.",
-      "items": [
-        {
-          "title": "Free and on your device",
-          "body": "The free path removes the mark locally in your browser and never uploads your file. No account, no count, no result holding a second watermark."
-        },
-        {
-          "title": "Harder marks, cloud model",
-          "body": "Large, tiled or low-contrast marks often come out cleaner through the paid cloud model. The tool offers it in the same flow; the plans sit on [the pricing page](/pricing/)."
-        },
-        {
-          "title": "Only images you may use",
-          "body": "Clean marks from photos you own or have permission to edit. Stripping protection from stock previews or other people's work infringes their copyright under US law ([17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html))."
-        }
-      ]
+      "id": "match-your-mark",
+      "title": "First, match your mark to a watermark type",
+     "body": "Watermarks come in three everyday kinds: logo marks, corner marks from stock previews, and handwritten signatures. Whichever yours is, the tool runs the same three moves: mark the selection, rebuild the pixels under it, export the clean photo at its original resolution. What changes is how you place the selection. The sections below give the concrete use for each kind, so you can start on the page as soon as you finish reading. If your mark is plain text instead, a caption or a typed overlay, the walkthrough for [removing text from an image](/remove-text-from-image/) covers it step by step. The free path runs entirely in your browser and uploads nothing."
     },
     {
-      "id": "steps",
-      "title": "Remove a watermark step by step",
-      "body": "Five steps, no editing skills needed. The worked example below is a scanned print with a printed date stamp in the corner.",
+      "id": "logo-watermarks",
+      "title": "Logo watermarks: the on-page remover, step by step",
+      "body": "A static logo over sky, wall or another even background is the easy case: the fill has plenty of clean pixels to copy from, and the healed area comes out almost invisibly.",
       "steps": [
         {
-          "title": "Open the tool",
-          "body": "Go to the [home page](/) — the tool sits above the fold, ready to use. Nothing to install and no account to create; the page works on a phone or a desktop browser."
+          "title": "Mark the whole logo, soft edges included",
+          "body": "Brush over everything that belongs to the mark, not just its sharpest part: semi-transparent edges, drop shadows and any text that overlaps the logo. A selection made too tight usually leaves a faint ghost behind."
         },
         {
-          "title": "Add your photo",
-          "body": "Drop the file in or pick one from your device. JPG, PNG and WebP all work. Your photo stays on your device the whole time: the free removal reads the pixels locally and uploads nothing."
+          "title": "Run the fill and check the healed area",
+          "body": "One click rebuilds the marked area from the pixels around it. Slide between the before and after to check the result up close before you keep it."
         },
         {
-          "title": "Mark the watermark",
-          "body": "Brush over everything that belongs to the mark, not just its sharpest part: semi-transparent edges, drop shadows and any text that overlaps the logo. A mark marked too tight usually leaves a faint ghost behind."
-        },
-        {
-          "title": "Run the removal",
-          "body": "One click and the marked area is rebuilt from the pixels around it — on the scan example, the date stamp vanished and the paper texture filled in cleanly in a few seconds. Texture and flat areas heal best; intricate detail needs a bigger touch-up."
-        },
-        {
-          "title": "Compare and download",
-          "body": "Slide between the before and after to check the healed area up close, then download at the photo's original resolution. The saved file carries no added watermark of ours."
+          "title": "Download at the original resolution",
+          "body": "The saved file keeps the photo's original size and carries no added watermark of ours. Texture and flat areas heal best; if the logo sits over intricate detail, tighten the selection and run a second pass."
         }
       ]
     },
     {
-      "id": "watermark-types",
-      "title": "Which photo watermark types come out cleanly",
-      "body": "Not every mark heals the same way. Here is what to expect by type.",
+      "id": "stock-corner-marks",
+      "title": "Stock-photo corner marks: how far removal goes",
+      "body": "Stock previews and agency comp images carry a corner mark exactly because the licence has not been paid yet, which is the boundary to know before you start.",
       "items": [
         {
-          "title": "Corner logos",
-          "body": "The easy case: a static logo over sky, wall or background fills in almost invisibly, because the tool has plenty of clean pixels to copy from."
+          "title": "The method on the page",
+          "body": "The corner mark heals like any logo over predictable texture: brush the whole mark, run the fill, compare before and after, and export at the original resolution. Large, tiled or low-contrast marks often come out cleaner through the stronger cloud model, offered in the same flow."
         },
         {
-          "title": "Text watermarks",
-      "body": "Usernames, captions and overlay text behave like logos when the background behind them is even. Mark each line separately for a cleaner fill. Whole lines of overlay text have their own walkthrough: [remove text from an image](/remove-text-from-image/)."
-        },
-        {
-          "title": "Date stamps",
-          "body": "Camera date stamps sit in a corner over predictable texture, so they heal well. This has its own guide: [remove a timestamp from a photo](/remove-timestamp-from-photo/)."
-        },
-        {
-          "title": "Tiled or repeated marks",
-          "body": "A pattern repeated across the whole image is the hardest case: every tile needs its own fill, and softness can show. Try the free path first; the cloud model usually does better here."
-        },
-        {
-          "title": "Invisible AI watermarks",
-          "body": "Watermarks embedded in AI-generated images, such as [Google SynthID](https://deepmind.google/science/synthid/), are not pixels you can brush over. A pixel editor cannot remove them, and this tool does not claim to."
+          "title": "The boundary: whose photo is it",
+          "body": "Remove marks only from photos you own or have permission to edit. Stripping the ownership mark from a stock preview or anyone else's work infringes their copyright under US law ([17 U.S.C. § 1202](https://www.copyright.gov/title17/92chap12.html)). If you need the image clean, buy the licence instead."
         }
       ]
     },
     {
-      "id": "manual-editors",
-      "title": "Compared with a desktop editor",
-      "body": "A desktop editor gives you control a one-click tool cannot, at the cost of time and a learning curve.",
+      "id": "handwritten-signatures",
+      "title": "Handwritten signatures: the on-page remover, step by step",
+      "body": "A signature is thin strokes over paper or another calm background, usually the friendliest case there is, because the fill has so little to invent.",
+      "steps": [
+        {
+          "title": "Trace the stroke, not a wide box",
+          "body": "Brush along the line of the ink rather than around it: the narrower the selection, the less of the surrounding texture the fill has to rebuild."
+        },
+        {
+          "title": "Let the paper heal, then export",
+          "body": "Paper, card and flat backgrounds heal invisibly. Run the fill, check the area up close, and download at the original resolution. If the signature crosses a subject you cannot rebuild, a face or a treasured detail, see the desktop-editor comparison below."
+        }
+      ]
+    },
+    {
+      "id": "backgrounds-that-heal",
+      "title": "Which backgrounds come out cleanly",
       "items": [
         {
-          "title": "Content aware fill",
-          "body": "Photoshop's content aware fill lets you choose exactly which pixels feed the fill, one region at a time. On a treasured print, that control is worth the ten minutes it takes."
+          "title": "Even surfaces: sky, walls, paper",
+          "body": "Smooth, predictable areas give the fill everything it needs, and marks on them disappear on the first pass."
         },
         {
-          "title": "Clone stamp and healing",
-          "body": "The clone stamp copies pixels you pick by hand; healing brushes blend them into the texture. Slower than automatic removal, but predictable on busy backgrounds."
+          "title": "Busy detail shows the repair",
+          "body": "Over tiled roofs, foliage, fabric or crowds the rebuilt pixels can look softer than their surroundings. A tighter second pass helps, and large or repeated marks usually come out cleaner through the stronger cloud model."
         },
         {
-          "title": "When manual wins",
-          "body": "The watermark crosses a face, a signature or another irreplaceable subject — or you are already inside Photoshop for the rest of the edit."
+          "title": "When a desktop editor wins",
+          "body": "The mark crosses an irreplaceable subject, or you are already inside Photoshop for the rest of the edit: content aware fill lets you choose exactly which pixels feed the fill, one region at a time, control worth ten minutes on a treasured print. For everything routine (product photos, stamps on scans, a click each) the on-page tool is faster."
         },
         {
-          "title": "When this tool wins",
-          "body": "Batch jobs, product photos, date stamps on scans: a click each, in the browser, at no cost. Start free and check the result before deciding anything else."
+          "title": "Invisible AI watermarks are out of scope",
+          "body": "Marks embedded in AI-generated images, such as [Google SynthID](https://deepmind.google/science/synthid/), are not pixels you can brush. A pixel editor cannot remove them, and this tool does not claim to."
         }
       ]
     }
