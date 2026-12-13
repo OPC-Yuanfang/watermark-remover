@@ -2,7 +2,7 @@
   "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
   "description": "Remove a date stamp from a photo free, in your browser: frame the corner timestamp, rebuild it locally on your device, and download the cleaned photo at its original resolution. No sign-up.",
   "h1": "Remove a Timestamp from a Photo Online, Free",
-  "heroText": "The tool is built for this exact job: frame the corner date, the background under it is rebuilt locally on your device, and the cleaned photo downloads at its original resolution. Open [Watermark Remover](/) from this page — nothing is uploaded and no account is needed. This page is the complete guide if you need to remove timestamp from photo files: what the stamp is, where it sits, and the three steps that take it out.",
+  "heroText": "The tool is built for this exact job: frame the corner date, the background under it is rebuilt locally on your device, and the cleaned photo downloads at its original resolution. Open [Watermark Remover](/) from this page. Nothing is uploaded and no account is needed. This page is the complete guide if you need to remove timestamp from photo files: what the stamp is, where it sits, and the three steps that take it out.",
   "ctas": [
     {
       "label": "Remove the timestamp now",
@@ -47,18 +47,18 @@
         },
         {
           "title": "Mark the timestamp and remove it",
-          "body": "Select the date or time area — the whole stamp, including a small margin — and run the removal. The tool rebuilds the covered pixels from the surrounding image and shows the result."
+          "body": "Select the date or time area, the whole stamp including a small margin, and run the removal. The tool rebuilds the covered pixels from the surrounding image and shows the result."
         },
         {
           "title": "Compare, then download",
-          "body": "Check the before-and-after view at full zoom. If the area looks clean, save the photo. If it shows reconstruction, adjust the marked area slightly and run it again — a second pass often smooths the first."
+          "body": "Check the before-and-after view at full zoom. If the area looks clean, save the photo. If it shows reconstruction, adjust the marked area slightly and run it again. A second pass often smooths the first."
         }
       ]
     },
     {
       "id": "before-you-publish",
       "title": "Before you publish the cleaned photo",
-      "body": "One check worth a minute: confirm you may edit and share the picture. A stamp on your own photo is yours to remove. On someone else's image, image usage rights do not change because the stamp is gone — get permission from the rights holder first, or check the licence you got the photo under. U.S. law on protection measures and copyright is in [Title 17, Chapter 12](https://www.copyright.gov/title17/92chap12.html)."
+      "body": "One check worth a minute: confirm you may edit and share the picture. A stamp on your own photo is yours to remove. On someone else's image, image usage rights do not change because the stamp is gone, so get permission from the rights holder first, or check the licence you got the photo under. U.S. law on protection measures and copyright is in [Title 17, Chapter 12](https://www.copyright.gov/title17/92chap12.html)."
     },
     {
       "id": "related-jobs",
@@ -72,16 +72,16 @@
       "answer": "Open [the tool](/), brush over the whole stamp including its frame, run the removal, and download at original resolution. Three steps, about a minute, free, and the photo never leaves your device on the standard pass."
     },
     {
-      "question": "The stamp shows the time too — does that change anything?",
+      "question": "The stamp shows the time too: does that change anything?",
       "answer": "No. Whether you need to remove time stamp from picture files or only a date, the digits burn in the same way and come out the same way: brush the whole line and run the rebuild once."
     },
     {
       "question": "Does it work on old scanned prints?",
-      "answer": "Yes — scans are one of the most common jobs here. Brush the stamp with a little margin so the fill carries the scan grain, and check the corner at full size before you export; the scanned-prints section above has the details."
+      "answer": "Yes: scans are one of the most common jobs here. Brush the stamp with a little margin so the fill carries the scan grain, and check the corner at full size before you export; the scanned-prints section above has the details."
     },
     {
       "question": "Will the corner look empty or patched afterwards?",
-      "answer": "Over even background, no: the corner is rebuilt from the surrounding pixels and reads as clean photo. Over busy texture the area can look slightly softer — that is when the cloud pass is worth considering."
+      "answer": "Over even background, no: the corner is rebuilt from the surrounding pixels and reads as clean photo. Over busy texture the area can look slightly softer. That is when the cloud pass is worth considering."
     },
     {
       "question": "Does removing the stamp lower the resolution?",
@@ -89,7 +89,7 @@
     },
     {
       "question": "Is it legal to remove a date stamp?",
-      "answer": "Removing the timestamp from your own photos — or photos you have permission to edit — is ordinary retouching. Altering someone else's image without their consent, including its stamps, can infringe their rights, so get permission first."
+      "answer": "Removing the timestamp from your own photos, or photos you have permission to edit, is ordinary retouching. Altering someone else's image without their consent, including its stamps, can infringe their rights, so get permission first."
     }
   ],
   "schema": {

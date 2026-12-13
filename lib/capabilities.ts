@@ -48,12 +48,12 @@ export const capabilityContracts: CapabilityContract[] = [
       {
         "id": "format",
         "rule": "png, jpeg or webp only",
-        "message": "That format isn't supported — use PNG, JPEG or WebP."
+        "message": "That format isn't supported: use PNG, JPEG or WebP."
       },
       {
         "id": "size",
         "rule": "at most 10 MB and 6000 × 6000 px",
-        "message": "This file is too large — keep it under 10 MB and 6000 × 6000 px."
+        "message": "This file is too large: keep it under 10 MB and 6000 × 6000 px."
       }
     ],
     "limits": {

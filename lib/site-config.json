@@ -359,7 +359,7 @@
     "firstScreenBrief": "",
     "brandVoice": {
       "headline": "Your photo, minus the mark.",
-      "lede": "Drop in a photo, wipe the watermark, and download it at full resolution — free, in your browser, nothing uploaded."
+      "lede": "Drop in a photo, wipe the watermark, and download it at full resolution: free, in your browser, nothing uploaded."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -1413,12 +1413,12 @@
         {
           "id": "format",
           "rule": "png, jpeg or webp only",
-          "message": "That format isn't supported — use PNG, JPEG or WebP."
+          "message": "That format isn't supported: use PNG, JPEG or WebP."
         },
         {
           "id": "size",
           "rule": "at most 10 MB and 6000 × 6000 px",
-          "message": "This file is too large — keep it under 10 MB and 6000 × 6000 px."
+          "message": "This file is too large: keep it under 10 MB and 6000 × 6000 px."
         }
       ],
       "limits": {
@@ -1451,7 +1451,7 @@
   "assetPlan": [
     {
       "path": "/images/hero-reveal-bench.png",
-      "subject": "Printed photographs — portraits and landscapes — spread across a light table.",
+      "subject": "Printed photographs, portraits and landscapes, spread across a light table.",
       "purpose": "",
       "alt": "Printed photographs spread across a light table",
       "source": "https://images.pexels.com/photos/1226721/pexels-photo-1226721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1508,7 +1508,7 @@
     },
     {
       "path": "/images/section-product-shots.png",
-      "subject": "Handmade wooden kitchen items — scoops and wine glass holders — displayed on a table.",
+      "subject": "Handmade wooden kitchen items, scoops and wine glass holders, displayed on a table.",
       "purpose": "",
       "alt": "Handmade wooden kitchen products displayed on a table",
       "source": "https://images.pexels.com/photos/702597/pexels-photo-702597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
