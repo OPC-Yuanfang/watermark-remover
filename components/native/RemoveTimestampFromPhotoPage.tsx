@@ -10,13 +10,15 @@ import { FaqList } from "./shared/Faq";
 // The timestamp task page: its own skeleton, not the guide's. A visitor here
 // has one narrow job (a burned-in date stamp), so the page opens with the
 // hero and the tool's own verb, then renders the sections in the copy's own
-// order — the three-step strip sits where the brief puts it — and closes
+// order — the four-step strip sits where the brief puts it, as a real <ol>
+// (the order lives in the list semantics, not a painted number) — and closes
 // with the stamp FAQ and a final hand-back to the tool.
 const strings = uiStringsFor(siteConfig.language ?? "en");
 
 type Step = { title: string; body: string };
 type Item = { title: string; body: string };
-type Section = { id: string; title: string; body: string; items?: Item[]; steps?: Step[] };
+type Table = { headers: string[]; rows: string[][]; caption?: string };
+type Section = { id: string; title: string; body: string; items?: Item[]; steps?: Step[]; table?: Table };
 type TimestampContent = {
   h1?: string;
   heroText?: string;
@@ -66,13 +68,38 @@ export default function RemoveTimestampFromPhotoPage({ content }: { content?: un
                     .map((para, index) => (
                       <p key={index}>{renderInline(para)}</p>
                     ))}
+                  {section.table ? (
+                    <figure className="guide-figure">
+                      <div className="table-scroll">
+                        <table className="compare compare-rows">
+                          <thead>
+                            <tr>
+                              {section.table.headers.map((h) => (
+                                <th key={h}>{h}</th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {section.table.rows.map((row) => (
+                              <tr key={row[0]}>
+                                <th scope="row">{row[0]}</th>
+                                {row.slice(1).map((cell, i) => (
+                                  <td key={i}>{renderInline(cell)}</td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      {section.table.caption ? (
+                        <figcaption>{section.table.caption}</figcaption>
+                      ) : null}
+                    </figure>
+                  ) : null}
                   {(section.steps ?? []).length > 0 ? (
                     <ol className="step-strip">
-                      {(section.steps ?? []).map((step, index) => (
+                      {(section.steps ?? []).map((step) => (
                         <li key={step.title} className="step-card">
-                          <span className="step-num" aria-hidden="true">
-                            {index + 1}
-                          </span>
                           <h3>{step.title}</h3>
                           <p>{renderInline(step.body)}</p>
                         </li>

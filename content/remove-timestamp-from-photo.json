@@ -2,7 +2,7 @@
   "title": "Remove a Timestamp from a Photo Online, Free — Watermark Remover",
   "description": "Remove a date stamp from a photo free, in your browser: frame the corner timestamp, rebuild it locally on your device, and download the cleaned photo at its original resolution. No sign-up.",
   "h1": "Remove a Timestamp from a Photo Online, Free",
-  "heroText": "The tool is built for this exact job: frame the corner date, the background under it is rebuilt locally on your device, and the cleaned photo downloads at its original resolution. Open [Watermark Remover](/) from this page. Nothing is uploaded and no account is needed. This page is the complete guide if you need to remove timestamp from photo files: what the stamp is, where it sits, and the three steps that take it out.",
+  "heroText": "The tool is built for this exact job: frame the corner date, the background under it is rebuilt locally on your device, and the cleaned photo downloads at its original resolution. Open [Watermark Remover](/) from this page. Nothing is uploaded and no account is needed. This page is the complete guide if you need to remove timestamp from photo files: what the stamp is, where it sits, the corner technique that takes it out, and the four steps to a clean photo.",
   "ctas": [
     {
       "label": "Remove the timestamp now",
@@ -19,18 +19,38 @@
   "sections": [
     {
       "id": "why-timestamps-show-up",
-      "title": "Why the stamp is there",
-      "body": "Compact cameras and phones used to burn the date and time into every JPEG. Scans of printed photos and downloads from older cameras often carry the stamp today. It is a visible text mark like any other, which is why the same tool that cleans captions and logo watermark overlays handles it: the stamp covers pixels that can be rebuilt from the surrounding area.",
+      "title": "Why the date is burned in",
+      "body": "Compact cameras and film point-and-shoots of the 1990s and 2000s had a date mode. With it on, the camera printed the date — often with the time — into the picture the instant the shutter fired: onto the JPEG's pixels on digital models, onto the film's edge with an LED on Quartz-date models. Flatbed scanners had their own version, stamping the scan date into a corner of the file, and scans of already-dated prints carry the stamp a second time.\n\nBecause the stamp is part of the pixels — not a layer you can switch off — the only fix is to rebuild the area it covers from the surrounding image. That is exactly what the tool does, locally on your device, at the photo's original resolution.",
       "items": [
         {
-          "title": "Corner stamps fill cleanest",
-          "body": "Most stamps sit on sky, pavement or a plain edge, so the surrounding pixels give the fill everything it needs and the repair is effectively invisible."
+          "title": "Where corner stamps sit",
+          "body": "Bottom-right is the default on most compact cameras; some models print bottom-left or top-right. Corners are usually the quietest part of a photo — sky, pavement, sand, water — which is why a burned-in date comes out more cleanly than almost any other mark."
         },
         {
-          "title": "Stamps over detail take care",
-          "body": "A stamp across grass, roof tiles or a face needs more reconstruction. Run it once, zoom in on the result, and run it again if the area shows repair."
+          "title": "Film dates and scanner dates behave the same",
+          "body": "A Quartz-date film camera exposed the date onto the negative, so every print and scan of that frame carries it. Scanner-added dates sit in the same corners. The removal is identical: frame the printed digits and rebuild once."
         }
       ]
+    },
+    {
+      "id": "corner-selection",
+      "title": "Frame the stamp: the corner technique",
+      "body": "A date stamp is a fixed, bounded block: bright digits inside a rectangular frame, always in the same corner. That shape makes its removal different from brushing free-form text. Instead of tracing letters, you drag one rectangle around the whole stamp — digits, frame and a few pixels of margin — and the fill rebuilds the rectangle in a single pass. The tight frame keeps the marked area small, and a small area over quiet background is where the rebuild is at its best.\n\nFree-form marks — handwritten notes, captions, typed overlays — have no such box: they need letter-by-letter brushing over busier ground, which is the job of the separate guide to [removing text from an image](/remove-text-from-image/). The corner frame here is simpler: one selection, one pass."
+    },
+    {
+      "id": "tricky-stamps",
+      "title": "Tricky stamps, and what to expect",
+      "body": "Most corner dates sit on even background and come out in one pass. The exceptions are worth knowing before you start:",
+      "table": {
+        "headers": ["The stamp sits on", "What the fill does", "What to do"],
+        "rows": [
+          ["Sky, pavement, water, plain walls", "Rebuilds invisibly", "Frame the stamp and run once — no extra care needed"],
+          ["Grass or roof tiles", "Carries the texture, but can look slightly softer at zoom", "Frame with a few extra pixels of margin so the grain matches, zoom in, and run a second pass if it shows"],
+          ["A face or a detailed subject", "Skin and fine detail are the hardest to reconstruct", "If the composition allows, crop the corner off instead; otherwise keep the frame as tight as possible and check at full zoom"],
+          ["A scan with streaks", "The stamp fills, but a bright streak through the corner can cut across the repair", "Include the streak fragment inside the frame so one pass rebuilds both"]
+        ],
+        "caption": "One pass covers most corner dates; the last three rows only need a closer look before you export."
+      }
     },
     {
       "id": "steps",
@@ -39,19 +59,19 @@
       "steps": [
         {
           "title": "Keep your original safe",
-          "body": "Work from a copy of the photo, or make one first. The tool never alters your file, but a kept original means you can always start over with a different approach."
+          "body": "Work from a copy of the photo. The tool never alters your file, but a kept original means you can always start over."
         },
         {
           "title": "Open the tool and drop the photo in",
-          "body": "Go to [the free watermark remover](/) and add the image. It loads in your browser; the file is not uploaded anywhere, and there is nothing to sign up for."
+          "body": "Go to [Watermark Remover](/) and add the image. It loads in your browser: nothing is uploaded, and there is no sign-up."
         },
         {
-          "title": "Mark the timestamp and remove it",
-          "body": "Select the date or time area, the whole stamp including a small margin, and run the removal. The tool rebuilds the covered pixels from the surrounding image and shows the result."
+          "title": "Frame the stamp and run the removal",
+          "body": "Drag one rectangle over the whole stamp — digits, frame and a small margin — and run the rebuild. The covered pixels come back from the surrounding image."
         },
         {
           "title": "Compare, then download",
-          "body": "Check the before-and-after view at full zoom. If the area looks clean, save the photo. If it shows reconstruction, adjust the marked area slightly and run it again. A second pass often smooths the first."
+          "body": "Zoom into the corner in the before-and-after view. If the fill reads as clean photo, save the file; if it shows repair, adjust the frame and run a second pass."
         }
       ]
     },
@@ -61,27 +81,31 @@
       "body": "One check worth a minute: confirm you may edit and share the picture. A stamp on your own photo is yours to remove. On someone else's image, image usage rights do not change because the stamp is gone, so get permission from the rights holder first, or check the licence you got the photo under. U.S. law on protection measures and copyright is in [Title 17, Chapter 12](https://www.copyright.gov/title17/92chap12.html)."
     },
     {
-      "id": "related-jobs",
-      "title": "Other marks this guide's method handles",
-      "body": "The same four steps remove a logo watermark overlay, a caption, a watermark a scanner added, or any visible text mark. Small marks on smooth backgrounds are the best fit; large marks over busy detail are where the stronger cloud model on the paid plans helps. Captions and overlay text have their own guide: [remove text from an image](/remove-text-from-image/). For the full walkthrough, see [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/)."
+      "id": "related-guides",
+      "title": "Other marks, other guides",
+      "body": "This page is about the camera date stamp only. Handwritten notes, captions, subtitles and typed overlays are brushed out letter by letter — that walkthrough lives in the guide to [removing text from an image](/remove-text-from-image/). Logo and watermark overlays have their own walkthrough at [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/), and [how the rebuild works](/how-it-works/) shows what the tool is doing under the frame. All of them drive the same tool: open [Watermark Remover](/) and frame the mark."
     }
   ],
   "faq": [
     {
       "question": "How do I remove date stamp from photo corners?",
-      "answer": "Open [the tool](/), brush over the whole stamp including its frame, run the removal, and download at original resolution. Three steps, about a minute, free, and the photo never leaves your device on the standard pass."
+      "answer": "Open [the tool](/), drag a rectangle over the whole stamp including its frame, run the removal, and download at original resolution. Four steps, about a minute, free, and the photo never leaves your device."
     },
     {
       "question": "The stamp shows the time too: does that change anything?",
-      "answer": "No. Whether you need to remove time stamp from picture files or only a date, the digits burn in the same way and come out the same way: brush the whole line and run the rebuild once."
+      "answer": "No. Whether you need to remove time stamp from picture files or only a date, the digits burn in the same way and come out the same way: frame the whole line and run the rebuild once."
     },
     {
       "question": "Does it work on old scanned prints?",
-      "answer": "Yes: scans are one of the most common jobs here. Brush the stamp with a little margin so the fill carries the scan grain, and check the corner at full size before you export; the scanned-prints section above has the details."
+      "answer": "Yes: scans are one of the most common jobs here. Frame the stamp with a little margin so the fill carries the scan grain, and check the corner at full size before you export; the tricky-stamps section above covers scan streaks."
     },
     {
       "question": "Will the corner look empty or patched afterwards?",
-      "answer": "Over even background, no: the corner is rebuilt from the surrounding pixels and reads as clean photo. Over busy texture the area can look slightly softer. That is when the cloud pass is worth considering."
+      "answer": "Over even background, no: the corner is rebuilt from the surrounding pixels and reads as clean photo. Over busy texture like grass or roof tiles the area can look slightly softer at zoom — frame with extra margin and run a second pass if it shows."
+    },
+    {
+      "question": "Can I use this method for captions or subtitles?",
+      "answer": "No — those are free-form text, not a corner stamp, and they are brushed out letter by letter instead of framed in one rectangle. The guide to [removing text from an image](/remove-text-from-image/) covers captions, subtitles and typed overlays step by step."
     },
     {
       "question": "Does removing the stamp lower the resolution?",
