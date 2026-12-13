@@ -35,7 +35,17 @@
     {
       "id": "corner-selection",
       "title": "Frame the stamp: the corner technique",
-      "body": "A date stamp is a fixed, bounded block: bright digits inside a rectangular frame, always in the same corner. That shape makes its removal different from brushing free-form text. Instead of tracing letters, you drag one rectangle around the whole stamp — digits, frame and a few pixels of margin — and the fill rebuilds the rectangle in a single pass. The tight frame keeps the marked area small, and a small area over quiet background is where the rebuild is at its best.\n\nFree-form marks — handwritten notes, captions, typed overlays — have no such box: they need letter-by-letter brushing over busier ground, which is the job of the separate guide to [removing text from an image](/remove-text-from-image/). The corner frame here is simpler: one selection, one pass."
+      "body": "A date stamp is a fixed, bounded block: bright digits inside a rectangular frame, always in the same corner. That shape makes its removal different from brushing free-form text.",
+      "items": [
+        {
+          "title": "The stamp: one rectangle, one pass",
+          "body": "Instead of tracing letters, you drag one rectangle around the whole stamp — digits, frame and a few pixels of margin — and the fill rebuilds the rectangle in a single pass. The tight frame keeps the marked area small, and a small area over quiet background is where the rebuild is at its best."
+        },
+        {
+          "title": "Free-form marks have no such box",
+          "body": "Handwritten notes, captions, typed overlays need letter-by-letter brushing over busier ground, which is the job of the separate guide to [removing text from an image](/remove-text-from-image/). The corner frame here is simpler: one selection, one pass."
+        }
+      ]
     },
     {
       "id": "tricky-stamps",
