@@ -2,7 +2,7 @@
   "title": "Watermark Remover — Remove Watermarks from Photos Online, Free",
   "description": "Free watermark remover that runs in your browser. No sign-up, nothing uploaded, and no added watermark on your download. Paid plans add a stronger cloud model for tough cases.",
   "h1": "Watermark Remover",
-  "heroText": "Remove a watermark from a photo in seconds, free and without an account. The tool works on your own device: your file never leaves it, the download comes back at its original resolution, and nothing new is added to it. Pick an image, let the tool clean it, compare before and after, and save it. For watermarks a browser cannot finish alone — dense patterns, busy backgrounds — a stronger cloud model is available on the paid plans.",
+  "heroText": "Remove a watermark from a photo in seconds, free and without an account. The tool works on your own device: your file never leaves it, the download comes back at its original resolution, and nothing new is added to it. Pick an image, let the tool clean it, compare before and after, and save it. For watermarks a browser cannot finish alone (dense patterns, busy backgrounds), a stronger cloud model is available on the paid plans.",
   "ctas": [
     {
       "label": "Remove a watermark now",
@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "1. Add your photo",
-          "body": "Drop in a JPG, PNG or WebP file, or pick one from your device. Nothing is sent anywhere — the file opens in your browser and stays there."
+          "body": "Drop in a JPG, PNG or WebP file, or pick one from your device. Nothing is sent anywhere: the file opens in your browser and stays there."
         },
         {
           "title": "2. Let the tool clean it",
@@ -133,7 +133,7 @@
     {
       "id": "real-examples",
       "title": "Real before-and-after samples",
-      "body": "These pairs are not mock-ups. Each one is a licensed sample photo, marked the way such marks really arrive, cleaned by the same engine this page runs — on your device, in one pass. The top image of each pair is the marked original; the bottom is what the tool rebuilt underneath it.",
+      "body": "These pairs are not mock-ups. Each one is a licensed sample photo, marked the way such marks really arrive, cleaned by the same engine this page runs, on your device, in one pass. The top image of each pair is the marked original; the bottom is what the tool rebuilt underneath it.",
       "pairs": [
         {
           "before": "/images/example-caption-before.jpg",
@@ -160,14 +160,14 @@
    "height": 133,
           "beforeAlt": "Before: a glacier lagoon in Iceland with an orange camera date stamp in the bottom-right corner",
           "afterAlt": "After: the same lagoon photo with the date stamp gone, the water rebuilt where the digits were",
-          "caption": "The camera's orange date stamp in the corner of a travel photo, over moving water. Rebuilt from the waves beside it — there is a short guide just for this job."
+          "caption": "The camera's orange date stamp in the corner of a travel photo, over moving water. Rebuilt from the waves beside it. There is a short guide just for this job."
         }
       ]
     },
     {
       "id": "privacy",
       "title": "Your photo stays yours",
-      "body": "The free tool runs entirely on your device, so your photo is never uploaded — not to us, not to anyone. That is the whole point of building it this way. A watermark remover that never asks for your file cannot lose it, leak it or reuse it.",
+      "body": "The free tool runs entirely on your device, so your photo is never uploaded, not to us, not to anyone. That is the whole point of building it this way. A watermark remover that never asks for your file cannot lose it, leak it or reuse it.",
       "items": [
         {
           "title": "Free use, nothing sent",
@@ -179,14 +179,14 @@
         },
         {
           "title": "Use only what you may",
-          "body": "Clean images you own or are allowed to edit. US copyright law makes it an offence to strip a mark to hide how a work was copied or distributed — see 17 U.S.C. §1202 from the U.S. Copyright Office."
+          "body": "Clean images you own or are allowed to edit. US copyright law makes it an offence to strip a mark to hide how a work was copied or distributed: see 17 U.S.C. §1202 from the U.S. Copyright Office."
         }
       ]
     },
     {
       "id": "free-and-private",
       "title": "Free, no sign-up, nothing uploaded",
-      "body": "The tool on this page asks for nothing before it starts. There is no form to fill in, no email to hand over and no upload step — because the work happens in your browser, not on a server.",
+      "body": "The tool on this page asks for nothing before it starts. There is no form to fill in, no email to hand over and no upload step, because the work happens in your browser, not on a server.",
       "items": [
         {
           "title": "Free means free",
@@ -194,18 +194,18 @@
         },
         {
           "title": "No account, ever",
-          "body": "You do not register to use it — no form, no email step, nothing to confirm before the download arrives. Sign-in exists only on the paid plans; the free tool runs all the way to the finished download without one."
+          "body": "You do not register to use it: no form, no email step, nothing to confirm before the download arrives. Sign-in exists only on the paid plans; the free tool runs all the way to the finished download without one."
         },
         {
           "title": "Photos never leave your device",
-          "body": "Your file is opened by your own browser, cleaned by your own browser and saved by your own browser. Nothing is uploaded — you can go offline after the page loads and the tool still works."
+          "body": "Your file is opened by your own browser, cleaned by your own browser and saved by your own browser. Nothing is uploaded: you can go offline after the page loads and the tool still works."
         }
       ]
     },
     {
       "id": "guides",
       "title": "Guides for the job at hand",
-      "body": "Each of these walks one job end to end with the same tool — what to expect from each kind of mark, and how to judge the result before you save it.",
+      "body": "Each of these walks one job end to end with the same tool: what to expect from each kind of mark, and how to judge the result before you save it.",
       "items": [
         {
           "title": "How to remove a watermark from a photo",
@@ -213,7 +213,7 @@
         },
         {
           "title": "Remove text from an image",
-          "body": "Usernames, captions and overlay lines — what clears cleanly and when to expect more: [removing text from an image](/remove-text-from-image/)."
+          "body": "Usernames, captions and overlay lines: what clears cleanly and when to expect more: [removing text from an image](/remove-text-from-image/)."
         },
         {
           "title": "Remove a timestamp from a photo",
@@ -240,7 +240,7 @@
         },
         {
           "title": "Will the download have a new watermark on it?",
-          "body": "No. The download is your cleaned image and nothing else — no added watermark of ours, on the free device pass or on a paid cloud image. Competitors often stamp their logo on free-tier exports; this tool was built so the export is just your photo."
+          "body": "No. The download is your cleaned image and nothing else: no added watermark of ours, on the free device pass or on a paid cloud image. Competitors often stamp their logo on free-tier exports; this tool was built so the export is just your photo."
         },
         {
           "title": "What quality is the result?",
@@ -248,7 +248,7 @@
         },
         {
           "title": "Is it legal to remove a watermark?",
-          "body": "It depends on the picture. Removing a mark from a photo you own, or one you have permission to edit, is a normal editing job. Removing it to disguise who owns or copied a copyrighted work is not — US law (17 U.S.C. §1202) specifically covers that. Use the tool on material you have the right to edit."
+          "body": "It depends on the picture. Removing a mark from a photo you own, or one you have permission to edit, is a normal editing job. Removing it to disguise who owns or copied a copyrighted work is not. US law (17 U.S.C. §1202) specifically covers that. Use the tool on material you have the right to edit."
         },
         {
           "title": "Which file formats work?",
@@ -256,7 +256,7 @@
         },
         {
           "title": "A mark would not come off cleanly. What now?",
-          "body": "Some marks — dense patterns, marks over faces or fine textures — exceed what a browser can rebuild. The paid plans add a stronger cloud model that handles exactly those cases. If a result looks wrong even after that, or you hit a bug, write to us through the form on the contact page and include a description of the photo and the result you expected."
+          "body": "Some marks (dense patterns, marks over faces or fine textures) exceed what a browser can rebuild. The paid plans add a stronger cloud model that handles exactly those cases. If a result looks wrong even after that, or you hit a bug, write to us through the form on the contact page and include a description of the photo and the result you expected."
         }
       ]
     },

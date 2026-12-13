@@ -2,7 +2,7 @@
   "title": "How Does Watermark Removal Work? — Watermark Remover",
   "description": "How does watermark removal work? The two real steps — find the mark, then rebuild the pixels under it with watermark inpainting — and where the free device pass ends and the paid cloud model takes over.",
   "h1": "How Does Watermark Removal Work?",
-  "heroText": "In one line: the tool finds the mark, rebuilds the pixels under it from the image around it, and saves the result — nothing else touches your photo. Below is each stage of how watermark removal works in this tool: how a mark is found, how watermark inpainting rebuilds what was under it, and where the free device pass ends and the paid cloud model takes over.",
+  "heroText": "In one line: the tool finds the mark, rebuilds the pixels under it from the image around it, and saves the result. Nothing else touches your photo. Below is each stage of how watermark removal works in this tool: how a mark is found, how watermark inpainting rebuilds what was under it, and where the free device pass ends and the paid cloud model takes over.",
   "ctas": [
     {
       "label": "Try the removal now",
@@ -20,24 +20,29 @@
     {
       "id": "finding-the-mark",
       "title": "How the mark is found",
-      "body": "Watermark removal works in two stages: find the marked pixels, then rebuild what should be underneath them. On this site the finding is your part. You brush over the mark, and the selection you paint is the mask the removal works from: everything inside it gets replaced, everything outside it is left untouched, pixel for pixel."
+      "body": "Watermark removal works in two stages. If you are asking how does watermark removal work, that split is the whole answer: find the marked pixels, then rebuild what should be underneath them. On this site the finding is your part. You brush over the mark, and the selection you paint is the mask the removal works from: everything inside it gets replaced, everything outside it is left untouched, pixel for pixel."
     },
     {
       "id": "rebuilding-the-pixels",
       "title": "How the pixels under the mark are rebuilt",
-      "body": "The technique behind the rebuild is AI inpainting, the same family of methods photo editors call content aware fill. It reads the pixels around the mark, estimates the texture, colour and lighting that continue from that surrounding area, and fills the marked region in so the result blends in. This is how the tool covers a date stamp on a sky or a caption on a wall: the sky and the wall around the mark supply everything the fill needs.",
+      "body": "How does watermark removal work under the mark? The technique behind the rebuild is AI inpainting, the same family of methods photo editors call content aware fill. It reads the pixels around the mark, estimates the texture, colour and lighting that continue from the surrounding area, and fills the marked region so the result blends in. A date stamp on a sky or a caption on a wall clears because the sky and the wall around the mark supply everything the fill needs.",
+      "table": {
+        "caption": "Inpainting can only rebuild what it can learn from nearby detail: what the fill can learn decides the result.",
+        "headers": ["The mark sits on", "What the fill can learn", "The result"],
+        "rows": [
+          ["Smooth: sky, water, plain fabric", "One even pattern to continue", "Fills almost invisibly"],
+          ["Fine texture: grass, knitted wool", "Detail at every blade, slower to rebuild", "A softer patch at close zoom, often a second pass"],
+          ["Dense: a face, roof tiles", "The guesswork grows with every marked pixel", "Reconstruction can show, and the cloud model carries harder cases"]
+        ]
+      },
       "items": [
         {
-          "title": "The surrounding pixels are the source",
-          "body": "Inpainting can only rebuild what it can learn from nearby detail. Smooth areas such as sky, water and plain fabric fill almost invisibly. Fine texture such as grass or knitted wool takes longer and may need a second pass."
+          "title": "Fewer marked pixels, cleaner fill",
+          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A large logo watermark across a face or detailed background asks the surrounding image to carry much more of the guesswork, which is where a stronger cloud model helps."
         },
         {
-          "title": "Simple marks are easy, dense marks are hard",
-          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A large logo watermark across a face or detailed background needs the surrounding image to carry more of the guesswork, which is where a stronger cloud model helps."
-        },
-        {
-          "title": "The result depends on the photo, not just the tool",
-          "body": "Two photos with the same stamp can give different results: a stamp on a gradient sky disappears cleanly, the same stamp over a tiled roof shows reconstruction. That is a property of the method, not a setting to look for."
+          "title": "The photo decides, not a setting",
+          "body": "Two photos with the same stamp can give different results: over a gradient sky it disappears cleanly, over a tiled roof the reconstruction shows. That is a property of the method, not a setting to look for."
         }
       ]
     },
@@ -84,7 +89,7 @@
     },
     {
       "question": "Does the tool upload my photo?",
-      "answer": "Not on the free device pass — the whole pipeline runs in your browser. The paid cloud pass is the exception: the photo is uploaded because the rebuild runs on remote hardware, and the tool says so before you choose it."
+      "answer": "Not on the free device pass. The whole pipeline runs in your browser. The paid cloud pass is the exception: the photo is uploaded because the rebuild runs on remote hardware, and the tool says so before you choose it."
     },
     {
       "question": "What about invisible marks like SynthID?",
@@ -96,7 +101,7 @@
     },
     {
       "question": "What actually runs during the rebuild?",
-      "answer": "An inpainting model: a neural network trained to fill masked image regions from their surroundings. The device pass runs a compact version of it in your browser; the cloud pass runs a larger model on remote hardware for the harder cases."
+      "answer": "The rebuild, the last stage of how does watermark removal work, is an inpainting model: a neural network trained to fill masked image regions from their surroundings. The device pass runs a compact version of it in your browser; the cloud pass runs a larger model on remote hardware for the harder cases."
     }
   ],
   "schema": {

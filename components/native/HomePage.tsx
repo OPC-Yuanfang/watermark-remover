@@ -188,7 +188,7 @@ function PrivateFlowDiagram() {
         <svg viewBox="0 0 760 336" role="img" aria-labelledby="private-flow-title private-flow-desc">
           <title id="private-flow-title">The whole job runs inside one browser tab</title>
           <desc id="private-flow-desc">
-            Add a photo, brush the mark, download the cleaned PNG — every step inside your browser,
+            Add a photo, brush the mark, download the cleaned PNG: every step inside your browser,
             with the line out to a server crossed out.
           </desc>
           {/* the browser tab the job lives in */}
@@ -285,7 +285,7 @@ export default function HomePage() { // authored native page
             <PlannedPhoto
               src="/images/hero-reveal-bench.png"
               alt="Hands sorting printed photographs over a light table in a dim room"
-              caption="Photographs on a light table — the bench where marks are found and taken out."
+              caption="Photographs on a light table: the bench where marks are found and taken out."
               ratio="3 / 1"
               className="bench-photo"
             />

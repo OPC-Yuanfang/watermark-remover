@@ -65,7 +65,7 @@ export default function ContactPage() { // authored native page
                           <li key={item}>{inlineLinks(item)}</li>
                         ) : (
                           <li key={item.title}>
-                            <strong>{item.title}</strong> — {inlineLinks(item.body)}
+                            <strong>{item.title}</strong>: {inlineLinks(item.body)}
                           </li>
                         ),
                       )}

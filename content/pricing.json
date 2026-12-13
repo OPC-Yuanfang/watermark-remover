@@ -38,7 +38,7 @@
         },
         {
           "title": "Cloud Pass",
-          "body": "$14 once, lasts 30 days: 80 cloud images over 30 days. One payment, no renewal — a fit for a single project or a backlog you want cleared."
+          "body": "$14 once, lasts 30 days: 80 cloud images over 30 days. One payment, no renewal: a fit for a single project or a backlog you want cleared."
         }
       ],
       "image": {
@@ -64,7 +64,7 @@
           {
             "cells": [
               "Cloud images",
-              "—",
+              "Not included",
               "50 a month",
               "150 a month"
             ],
@@ -82,9 +82,9 @@
           {
             "cells": [
               "Intro offer",
-              "—",
+              "Not included",
               "$3 first month",
-              "—"
+              "Not included"
             ],
             "status": "working"
           },
