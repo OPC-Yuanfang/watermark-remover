@@ -1787,5 +1787,7 @@
       "own_domain",
       "google_sign_in"
     ]
-  }
+  },
+  "attribution": false,
+  "googleSiteVerification": "yVpHrzG4orN0kIu36YtWTnmVRpGnUsGbmz2nk017RPM"
 }
