@@ -86,7 +86,7 @@
     },
     {
       "question": "Does it work on captions in other languages or fancy fonts?",
-      "answer": "The tool treats text as pixels, so the language, font and direction do not matter. What matters is coverage: every letter, edge and shadow inside your brush strokes gets rebuilt."
+      "answer": "What matters is coverage: every letter, edge and shadow inside your brush strokes gets rebuilt. A hard case is a word whose background changes halfway through — split the stroke where the background changes, so each half of the word fills from its own texture."
     },
     {
       "question": "Can I remove captions from several images at once?",

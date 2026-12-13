@@ -1807,11 +1807,6 @@ table.account-table td {
   height: auto;
   display: block;
 }
-@media (max-width: 899px) {
-  .private-scroll > svg {
-    min-width: 700px;
-  }
-}
 .proof-pair {
   display: flex;
   flex-direction: column;

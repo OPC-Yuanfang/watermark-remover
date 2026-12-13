@@ -53,7 +53,7 @@
       "items": [
         {
           "title": "Simple marks over even areas",
-          "body": "A thin line of text or a small stamp touches few pixels and fills cleanly. A stamp on a gradient sky disappears without a trace."
+          "body": "The rule of thumb is scale: a two-word caption covers a tiny fraction of the pixels around it, so the fill simply extends the pattern behind the letters — the smaller the mark relative to the photo, the less there is to invent."
         },
         {
           "title": "Marks over busy detail need a closer look",
