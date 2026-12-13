@@ -181,6 +181,58 @@ function ExamplePair({ pair }: { pair: HomePair }) {
 /** The privacy section's anchor: the whole job drawn inside one browser tab,
  * with the one connection it never makes crossed out. Drawn in code because
  * the point is the boundary, not the pixels. */
+function PrivateFlowDiagram() {
+  return (
+    <figure className="diagram-figure private-flow">
+      <div className="ss-scroll private-scroll">
+        <svg viewBox="0 0 760 336" role="img" aria-labelledby="private-flow-title private-flow-desc">
+          <title id="private-flow-title">The whole job runs inside one browser tab</title>
+          <desc id="private-flow-desc">
+            Add a photo, brush the mark, download the cleaned PNG — every step inside your browser,
+            with the line out to a server crossed out.
+          </desc>
+          {/* the browser tab the job lives in */}
+          <rect x="30" y="16" width="700" height="222" rx="14" fill="#1a2233" stroke="#33405c" strokeWidth="1" />
+          <line x1="30" y1="56" x2="730" y2="56" stroke="#33405c" strokeWidth="1" />
+          <circle cx="56" cy="36" r="5" fill="#33405c" />
+          <circle cx="74" cy="36" r="5" fill="#33405c" />
+          <circle cx="92" cy="36" r="5" fill="#33405c" />
+          <rect x="140" y="27" width="330" height="18" rx="9" fill="#10141f" />
+          <text x="152" y="40" fontSize="13" fill="#9ad1c7">this page · runs in your browser</text>
+          {/* the three steps, left to right */}
+          <rect x="65" y="92" width="180" height="76" rx="10" fill="#10141f" stroke="#33405c" strokeWidth="1" />
+          <text x="155" y="126" fontSize="15" fontWeight="700" fill="#eef1f7" textAnchor="middle">Add a photo</text>
+          <text x="155" y="148" fontSize="13" fill="#a9b4c4" textAnchor="middle">opened by your browser</text>
+          <rect x="290" y="92" width="180" height="76" rx="10" fill="#10141f" stroke="#33405c" strokeWidth="1" />
+          <text x="380" y="126" fontSize="15" fontWeight="700" fill="#eef1f7" textAnchor="middle">Brush the mark</text>
+          <text x="380" y="148" fontSize="13" fill="#a9b4c4" textAnchor="middle">nothing is sent</text>
+          <rect x="515" y="92" width="180" height="76" rx="10" fill="#10141f" stroke="#33405c" strokeWidth="1" />
+          <text x="605" y="126" fontSize="15" fontWeight="700" fill="#eef1f7" textAnchor="middle">Download the PNG</text>
+          <text x="605" y="148" fontSize="13" fill="#a9b4c4" textAnchor="middle">saved by your browser</text>
+          <line x1="251" y1="130" x2="280" y2="130" stroke="#9ad1c7" strokeWidth="2" />
+          <polygon points="280,123 292,130 280,137" fill="#9ad1c7" />
+          <line x1="476" y1="130" x2="502" y2="130" stroke="#9ad1c7" strokeWidth="2" />
+          <polygon points="502,123 514,130 502,137" fill="#9ad1c7" />
+          {/* the one connection the tool never makes */}
+          <line x1="380" y1="238" x2="380" y2="266" stroke="#e84855" strokeWidth="2" strokeDasharray="6 4" />
+          <line x1="356" y1="238" x2="404" y2="266" stroke="#e84855" strokeWidth="3" strokeLinecap="round" />
+          <line x1="404" y1="238" x2="356" y2="266" stroke="#e84855" strokeWidth="3" strokeLinecap="round" />
+          <rect x="290" y="266" width="180" height="54" rx="12" fill="none" stroke="#e84855" strokeWidth="1.5" />
+          <text x="380" y="298" fontSize="14" fill="#e84855" textAnchor="middle">a server</text>
+          <text x="728" y="280" fontSize="13" fill="#e84855" textAnchor="end">The one connection the tool</text>
+          <text x="728" y="296" fontSize="13" fill="#e84855" textAnchor="end">never makes: nothing uploads.</text>
+          <text x="728" y="312" fontSize="13" fill="#e84855" textAnchor="end">The tool works offline too.</text>
+        </svg>
+      </div>
+      <figcaption>
+        Every step, from opening your photo to saving the cleaned PNG, stays inside this browser tab.
+        The red line out to a server is the one the tool never draws: nothing uploads, and you can go
+        offline after the page loads.
+      </figcaption>
+    </figure>
+  );
+}
+
 export default function HomePage() { // authored native page
   const toolRef = useRef<WatermarkToolHandle | null>(null);
   const samples: ToolSample[] = (
@@ -294,7 +346,28 @@ export default function HomePage() { // authored native page
                 </section>
               );
             }
-            if (sec.id === "tips" || sec.id === "free-and-private" || sec.id === "guides") {
+            if (sec.id === "free-and-private") {
+              return (
+                <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
+                  <div className="container">
+                    <div className="section-head">
+                      <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                      {typeof sec.body === "string" ? <p className="section-lede">{sec.body}</p> : null}
+                    </div>
+                    <div className="panel-grid">
+                      {(sec.items ?? []).map((item) => (
+                        <div className="panel" key={item.title}>
+                          <h3>{item.title}</h3>
+                          <p>{inlineLinks(item.body)}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <PrivateFlowDiagram />
+                  </div>
+                </section>
+              );
+            }
+            if (sec.id === "tips" || sec.id === "guides") {
               return (
                 <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
                   <div className="container">
