@@ -226,8 +226,8 @@ function PrivateFlowDiagram() {
       </div>
       <figcaption>
         Every step, from opening your photo to saving the cleaned PNG, stays inside this browser tab.
-        The red line out to a server is the one the tool never draws: nothing uploads, and you can go
-        offline after the page loads.
+        To see the boundary yourself: load this page, switch your device to airplane mode, then add
+        a photo, brush the mark and save. The three boxes above run exactly the same.
       </figcaption>
     </figure>
   );
