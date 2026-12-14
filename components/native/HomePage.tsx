@@ -12,6 +12,12 @@ import home from "@/content/home.json";
 import samplesManifest from "@/lib/samples.json";
 
 type Step = { title: string; body: string };
+type SectionTable = {
+  caption?: string;
+  columns: string[];
+  rows: { cells: string[] }[];
+};
+type SectionCta = { label: string; href: string };
 type Section = {
   id: string;
   title: string;
@@ -19,6 +25,8 @@ type Section = {
   steps?: Step[];
   items?: Step[];
   pairs?: HomePair[];
+  table?: SectionTable;
+  cta?: SectionCta;
 };
 type FaqItem = { title: string; body: string };
 type HomePair = {
@@ -342,6 +350,61 @@ export default function HomePage() { // authored native page
                         <ExamplePair key={pair.after} pair={pair} />
                       ))}
                     </div>
+                  </div>
+                </section>
+              );
+            }
+            if (sec.id === "online-free") {
+              return (
+                <section id={sec.id} key={sec.id} className="section" aria-labelledby={`sec-${sec.id}`}>
+                  <div className="container">
+                    <div className="section-head">
+                      <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
+                    </div>
+                    <div className="prose">
+                      <Paragraphs text={sec.body} />
+                    </div>
+                    {sec.table ? (
+                      <figure className="diagram-figure">
+                        <div className="ss-scroll">
+                          <table className="compare compare-rows">
+                            {typeof sec.table.caption === "string" ? (
+                              <caption className="visually-hidden">{sec.table.caption}</caption>
+                            ) : null}
+                            <thead>
+                              <tr>
+                                {sec.table.columns.map((column, i) => (
+                                  <th key={i} scope="col">{column}</th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {sec.table.rows.map((row, i) => (
+                                <tr key={i}>
+                                  {row.cells.map((cell, j) =>
+                                    j === 0 ? (
+                                      <th key={j} scope="row">{cell}</th>
+                                    ) : (
+                                      <td key={j}>{cell}</td>
+                                    ),
+                                  )}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                        <figcaption>
+                          {typeof sec.table.caption === "string" ? sec.table.caption : null}
+                        </figcaption>
+                      </figure>
+                    ) : null}
+                    {sec.cta ? (
+                      <p className="section-cta-line">
+                        <a className="quiet-link" href={sec.cta.href}>
+                          {sec.cta.label}
+                        </a>
+                      </p>
+                    ) : null}
                   </div>
                 </section>
               );
