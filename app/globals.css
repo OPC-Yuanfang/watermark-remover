@@ -1811,6 +1811,11 @@ table.account-table td {
   height: auto;
   display: block;
 }
+.diagram-figure svg text.guide-map-label {
+  fill: var(--ink-muted);
+  font-size: 15px;
+  font-weight: 600;
+}
 .proof-pair {
   display: flex;
   flex-direction: column;
