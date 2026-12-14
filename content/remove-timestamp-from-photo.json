@@ -69,19 +69,19 @@
       "steps": [
         {
           "title": "Keep your original safe",
-          "body": "Work from a copy of the photo. The tool never alters your file, but a kept original means you can always start over."
+          "body": "Work from a copy of the photo. The tool never alters your file."
         },
         {
           "title": "Open the tool and drop the photo in",
-          "body": "Go to [Watermark Remover](/) and add the image. It loads in your browser: nothing is uploaded, and there is no sign-up."
+          "body": "Add the image at [Watermark Remover](/): nothing is uploaded, no sign-up."
         },
         {
           "title": "Frame the stamp and run the removal",
-          "body": "Drag one rectangle over the whole stamp — digits, frame and a small margin — and run the rebuild. The covered pixels come back from the surrounding image."
+          "body": "Drag one rectangle over the whole stamp — digits, frame and a small margin — and run the rebuild."
         },
         {
           "title": "Compare, then download",
-          "body": "Zoom into the corner in the before-and-after view. If the fill reads as clean photo, save the file; if it shows repair, adjust the frame and run a second pass."
+          "body": "Zoom into the corner in the before-and-after view. Repair showing? Adjust the frame and run a second pass, then save."
         }
       ]
     },
