@@ -4,6 +4,13 @@
 // rendered head via React's stylesheet precedence, so the link lands beside
 // the site's recipe sheet.
 import "./globals.css";
+// The frame kit (Layout.tsx imports it too) must ride the root layout's CSS
+// pipeline: imported only from client components it becomes a client chunk
+// emitted as <link rel="preload" as="style"> with no stylesheet promotion on
+// composed static routes, so its .ss-scroll containment rules never apply
+// and 320px tables leak past the viewport. A root-layout import is hoisted
+// into the rendered head as a real stylesheet, same as globals.css.
+import "./frame.css";
 
 export const metadata = {
   title: "Shipsite Generated Site",
