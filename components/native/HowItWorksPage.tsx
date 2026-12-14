@@ -5,6 +5,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import siteConfig from "@/lib/site-config.json";
 import contentJson from "@/content/how-it-works.json";
 import { renderInline } from "@/lib/inline";
+import { BodyBlocks } from "@/components/shared/BodyBlocks";
 import { FaqList } from "./shared/Faq";
 
 // The methodology guide ("How Does Watermark Removal Work?"): the copy
@@ -70,11 +71,7 @@ export default function HowItWorksPage({ content }: { content?: unknown }) { // 
               {sections.map((section) => (
                 <section key={section.id} id={section.id}>
                   <h2>{section.title}</h2>
-                  {section.body
-                    .split(/\n{2,}/)
-                    .map((para, index) => (
-                      <p key={index}>{renderInline(para)}</p>
-                    ))}
+                  <BodyBlocks text={section.body} />
                   {section.table ? (
                     <figure className="guide-figure">
                       <div className="table-scroll">

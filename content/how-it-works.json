@@ -64,7 +64,7 @@
     {
       "id": "cloud-pass",
       "title": "Which marks go to the stronger cloud model",
-      "body": "A large logo across a face or a detailed background, or a mark tiled across the whole image, needs the surrounding photo to carry more of the guesswork. That is where the site's stronger cloud model takes over. The free pass runs entirely on your device; the cloud pass is the one case where your file is uploaded, because the larger model runs on remote hardware, and the tool says so before you choose it. Both paths, and where each one ends, are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/).",
+      "body": "A large logo across a face or a detailed background, or a mark tiled across the whole image, needs the surrounding photo to carry more of the guesswork. That is where the site's stronger cloud model takes over.\n\n- The free pass runs entirely on your device.\n- The cloud pass is the one case where your file is uploaded, because the larger model runs on remote hardware, and the tool says so before you choose it.\n- Both paths, and where each one ends, are described on [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/).",
       "items": [
         {
           "title": "The other boundary: rights",

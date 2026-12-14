@@ -68,7 +68,7 @@ a:hover {
   padding-inline: clamp(16px, 4vw, 32px);
 }
 .reading {
-  max-width: var(--measure);
+  max-width: min(var(--measure), 62ch);
   margin-inline: auto;
 }
 .reading-wide {
@@ -289,6 +289,10 @@ a:hover {
   line-height: 1.65;
   color: var(--bench-muted);
   max-width: 64ch;
+}
+/* the tool keeps the first screen (instrument-share): its card fills the row */
+.bench-tool .tool-card {
+  min-height: 400px;
 }
 .bench-tool {
   grid-area: tool;
@@ -1131,7 +1135,7 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: var(--measure);
+  max-width: min(880px, 100%);
   color: var(--bench-muted);
   margin: 0;
   font-size: 1.02rem;
@@ -1226,17 +1230,7 @@ select.field {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .plan-grid-monthly {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-}
-@media (max-width: 1080px) {
-  .plan-grid-monthly {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(18px, 2.6vw, 28px);
-  }
-}
-.plan-grid:not(.plan-grid-annual) .plan-for {
-  font-size: 0.85rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .plan-card {
   background: var(--surface);
@@ -1397,18 +1391,14 @@ select.field {
 }
 table.compare {
   width: 100%;
-  min-width: 700px;
   border-collapse: collapse;
   background: var(--surface);
   font-size: 0.98rem;
 }
-table.compare.compare-rows {
-  min-width: 820px;
-}
 table.compare th,
 table.compare td {
   text-align: left;
-  padding: 12px 16px;
+  padding: 10px 14px;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
 }
@@ -1419,10 +1409,24 @@ table.compare thead th {
 }
 table.compare tbody th {
   font-weight: 600;
-  white-space: nowrap;
 }
 table.compare td {
   color: var(--ink-muted);
+}
+
+/* titles break between phrases (no lonely short last line), body text keeps
+   a comfortable rag, and adjacent sections get a visible seam */
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+p, li {
+  text-wrap: pretty;
+}
+.section + .section,
+.section + .section-tight,
+.section-tight + .section,
+.section-tight + .section-tight {
+  border-top: 1px solid var(--line);
 }
 
 /* ---------- contact ---------- */
