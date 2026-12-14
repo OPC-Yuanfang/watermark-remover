@@ -1781,6 +1781,7 @@
     }
   ],
   "footerNote": "Watermark Remover is an independent site run by its owner, not affiliated with WatermarkRemover.io, PixelBin, EzRemove, DeWatermark or any stock library whose marks appear on your photos. The free tool runs entirely in your browser and your file never leaves your device; each paid cloud image is kep",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1788,6 +1789,5 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "googleSiteVerification": "yVpHrzG4orN0kIu36YtWTnmVRpGnUsGbmz2nk017RPM"
 }

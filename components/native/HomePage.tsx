@@ -95,13 +95,31 @@ function inlineLinks(text: string | undefined): ReactNode[] {
 
 function Paragraphs({ text }: { text: string | string[] | undefined }) {
   const paras = Array.isArray(text) ? text : typeof text === "string" ? text.split(/\n\n+/) : [];
-  return (
-    <>
-      {paras.map((paragraph, i) => (
-        <p key={i}>{inlineLinks(paragraph)}</p>
-      ))}
-    </>
-  );
+  const blocks: ReactNode[] = [];
+  let list: string[] = [];
+  const flushList = (key: string) => {
+    if (list.length > 0) {
+      blocks.push(
+        <ul key={key}>
+          {list.map((item, i) => (
+            <li key={i}>{inlineLinks(item)}</li>
+          ))}
+        </ul>,
+      );
+      list = [];
+    }
+  };
+  paras.forEach((paragraph, i) => {
+    const lines = paragraph.split("\n");
+    if (lines.every((line) => line.startsWith("- "))) {
+      lines.forEach((line) => list.push(line.slice(2)));
+    } else {
+      flushList(`list-${i}`);
+      blocks.push(<p key={`para-${i}`}>{inlineLinks(paragraph)}</p>);
+    }
+  });
+  flushList("list-last");
+  return <>{blocks}</>;
 }
 
 /** A wordless picture of the three steps: brush the mark, the fill rebuilds
@@ -142,6 +160,61 @@ function ProofPair() {
       <figcaption>
         A demo caption mark added to this licensed sample photo (left), and the same corner after the tool on this page rebuilt those pixels (right).
       </figcaption>
+    </figure>
+  );
+}
+
+/** A wordless map of the marks the guides walk: each cell is a photo frame
+ * with the mark drawn where it usually sits — the corner logo, the text
+ * line, the corner date stamp — plus the tool's brush-fill loop. */
+function GuideMapFigure() {
+  const cells = [
+    { x: 20, label: "Corner logo" },
+    { x: 260, label: "Text line" },
+    { x: 500, label: "Date stamp" },
+    { x: 740, label: "The loop" },
+  ];
+  return (
+    <figure className="diagram-figure">
+      <svg
+        viewBox="0 0 960 236"
+        role="img"
+        aria-label="Four photo frames: a corner logo mark, a text line across the middle, a date stamp in the bottom-right corner, and the tool's brush-then-fill loop"
+      >
+        {cells.map((cell) => (
+          <g key={cell.x}>
+            <rect
+              x={cell.x}
+              y={16}
+              width={200}
+              height={150}
+              rx={10}
+              fill="var(--panel, #1a2233)"
+              stroke="var(--edge, #33405c)"
+            />
+            <text x={cell.x + 100} y={196} textAnchor="middle" className="guide-map-label">
+              {cell.label}
+            </text>
+          </g>
+        ))}
+        {/* corner logo */}
+        <rect x={38} y={34} width={36} height={36} rx={6} fill="var(--accent, #e84855)" />
+        {/* text line across the middle */}
+        <rect x={290} y={80} width={140} height={10} rx={5} fill="var(--accent, #e84855)" />
+        <rect x={310} y={98} width={100} height={10} rx={5} fill="var(--accent, #e84855)" opacity={0.75} />
+        {/* date stamp, bottom-right */}
+        <rect x={646} y={128} width={56} height={20} rx={4} fill="var(--accent, #e84855)" />
+        {/* brush-then-fill loop */}
+        <path
+          d="M 840 91 a 26 26 0 1 1 -8 -19"
+          fill="none"
+          stroke="var(--accent, #e84855)"
+          strokeWidth={6}
+          strokeLinecap="round"
+        />
+        <polygon points="846,66 828,74 842,84" fill="var(--accent, #e84855)" />
+      </svg>
+      <figcaption>The marks the guides walk, and where each usually sits in the frame.</figcaption>
     </figure>
   );
 }
@@ -446,6 +519,7 @@ export default function HomePage() { // authored native page
                         </div>
                       ))}
                     </div>
+                    <GuideMapFigure />
                   </div>
                 </section>
               );

@@ -93,7 +93,7 @@
     {
       "id": "related-jobs",
       "title": "Other marks, other guides",
-      "body": "This page is about the camera date stamp only. Handwritten notes, captions, subtitles and typed overlays are brushed out letter by letter — that walkthrough lives in the guide to [removing text from an image](/remove-text-from-image/). Logo and watermark overlays have their own walkthrough at [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/), and [how the rebuild works](/how-it-works/) shows what the tool is doing under the frame. All of them drive the same tool: open [Watermark Remover](/) and frame the mark."
+      "body": "This page is about the camera date stamp only. All of them drive the same tool: open [Watermark Remover](/) and frame the mark.\n\n- Handwritten notes, captions, subtitles and typed overlays are brushed out letter by letter — that walkthrough lives in the guide to [removing text from an image](/remove-text-from-image/).\n- Logo and watermark overlays have their own walkthrough at [how to remove a watermark from a photo](/how-to-remove-watermark-from-photo/).\n- [How the rebuild works](/how-it-works/) shows what the tool is doing under the frame."
     }
   ],
   "faq": [
