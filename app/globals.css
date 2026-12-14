@@ -897,6 +897,11 @@ select.field {
 .section-tight {
   padding-block: clamp(44px, 6vw, 64px);
 }
+/* a hairline seam between stacked sections: two plain sections otherwise
+   read as one block (guides ran straight into the FAQ on the home page) */
+.section + .section {
+  border-top: 1px solid var(--edge);
+}
 .section-band {
   background: var(--paper-soft);
 }
@@ -933,14 +938,6 @@ select.field {
   background: var(--surface);
   border-radius: var(--radius);
   padding: 20px;
-}
-.step-card .step-num {
-  display: block;
-  font-family: var(--font-head);
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: var(--accent);
-  margin-bottom: 6px;
 }
 .step-card h3 {
   font-size: var(--type-heading);
@@ -1140,9 +1137,9 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  /* 680px ≈ 84 characters on this type: past ~90 the eye loses the next
-     line's start, and the longest lede still wraps into 6 balanced lines */
-  max-width: min(76ch, 680px);
+  /* ~80 characters on this type: past ~90 the eye loses the next
+     line's start, and the longest lede still wraps into balanced lines */
+  max-width: min(68ch, 620px);
   text-wrap: balance;
   color: var(--bench-muted);
   margin: 0;
@@ -1186,7 +1183,7 @@ select.field {
   line-height: 1.5;
 }
 .plan-grid-monthly .plan-includes {
-  font-size: 0.8rem;
+  font-size: 0.85rem; /* ≥13px: nothing meant to be read goes below 13px */
   line-height: 1.4;
   gap: 4px;
 }
@@ -1287,7 +1284,9 @@ select.field {
   flex-wrap: wrap;
 }
 .plan-price .price-per {
-  font-size: 0.45em;
+  /* never below 13px: on the big 2.3rem figures 0.45em is ~16.6px,
+     but the floor keeps "(one-time)" and "/mo" readable everywhere */
+  font-size: max(0.45em, 0.85rem);
   font-weight: 600;
   color: var(--ink-muted);
   margin-left: 2px;
@@ -2221,14 +2220,6 @@ table.account-table td {
   background: var(--bench);
   border-radius: var(--radius-inner);
   padding: 20px 18px 18px;
-}
-.step-num {
-  display: inline-block;
-  font-family: var(--font-head);
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: var(--accent);
-  margin-bottom: 8px;
 }
 .step-card h3 {
   margin: 0 0 6px;
