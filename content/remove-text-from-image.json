@@ -43,8 +43,8 @@
     },
     {
       "id": "three-steps",
-      "title": "This page's three steps to a clean image",
-      "body": "The whole job happens in [the tool](/). Three steps, no editing experience needed.",
+      "title": "Remove text from an image in three moves",
+      "body": "The whole job happens in [the tool](/). Three moves, no editing experience needed.",
       "steps": [
         {
           "title": "Brush the letters you want gone",
@@ -62,12 +62,12 @@
     },
     {
       "id": "before-after",
-      "title": "A real before-and-after to judge first",
+      "title": "Judge the text removal on a real photo first",
       "body": "Judge the result on a real file before you touch your own: the [before-and-after samples](/#real-examples) on the tool page include captioned and stamped photos, and you can open one straight in the tool and re-run the removal yourself. They are the tool's own output, not retouched showcases."
     },
     {
       "id": "date-stamp-page",
-      "title": "If the text is a camera date stamp",
+      "title": "When the unwanted text is a camera timestamp",
       "body": "A burned-in date stamp is its own job: it sits in a predictable corner and usually overlaps nothing, and it has a focused walkthrough of its own at [remove a timestamp from a photo](/remove-timestamp-from-photo/)."
     }
   ],

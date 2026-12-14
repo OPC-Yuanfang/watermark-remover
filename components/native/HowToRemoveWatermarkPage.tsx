@@ -45,7 +45,7 @@ function GuideFigure() {
 export default function HowToRemoveWatermarkPage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as GuideContent;
   const sections = c.sections ?? [];
-  const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];
+  const ctas = c.ctas ?? [];
   return (
     <>
       <SiteHeader config={siteConfig} strings={strings} />
@@ -54,11 +54,17 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
           <div className="container">
             <h1>{c.h1 ?? "How to Remove a Watermark from a Photo"}</h1>
             {c.heroText ? <p className="lede">{renderInline(c.heroText)}</p> : null}
-            {primary ? (
+            {ctas.length > 0 ? (
               <div className="hero-ctas">
-                <a className="btn btn-secondary btn-small" href={primary.href}>
-                  {primary.label}
-                </a>
+                {ctas.map((cta) => (
+                  <a
+                    key={cta.label}
+                    className={`btn btn-small ${cta.primary ? "btn-primary" : "btn-secondary"}`}
+                    href={cta.href}
+                  >
+                    {cta.label}
+                  </a>
+                ))}
               </div>
             ) : null}
           </div>
@@ -85,8 +91,9 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
               {sections.map((section) => (
                 <section key={section.id} id={section.id}>
                   <h2>{section.title}</h2>
-                  {section.body
+                  {(section.body ?? "")
                     .split(/\n{2,}/)
+                    .filter((para) => para.trim().length > 0)
                     .map((para, index) => (
                       <p key={index}>{renderInline(para)}</p>
                     ))}

@@ -29,7 +29,7 @@ type GuideContent = {
 export default function RemoveTextFromImagePage({ content }: { content?: unknown }) { // authored native page
   const c = (content ?? contentJson) as GuideContent;
   const sections = c.sections ?? [];
-  const primary = (c.ctas ?? []).find((cta) => cta.primary) ?? (c.ctas ?? [])[0];
+  const ctas = c.ctas ?? [];
   const faqHeading = c.faqHeading ?? strings.faqHeading;
   return (
     <>
@@ -39,11 +39,17 @@ export default function RemoveTextFromImagePage({ content }: { content?: unknown
           <div className="container">
             <h1>{c.h1 ?? "How to Remove Text from an Image Online, Free"}</h1>
             {c.heroText ? <p className="lede">{renderInline(c.heroText)}</p> : null}
-            {primary ? (
+            {ctas.length > 0 ? (
               <div className="hero-ctas">
-                <a className="btn btn-secondary btn-small" href={primary.href}>
-                  {primary.label}
-                </a>
+                {ctas.map((cta) => (
+                  <a
+                    key={cta.label}
+                    className={`btn btn-small ${cta.primary ? "btn-primary" : "btn-secondary"}`}
+                    href={cta.href}
+                  >
+                    {cta.label}
+                  </a>
+                ))}
               </div>
             ) : null}
           </div>

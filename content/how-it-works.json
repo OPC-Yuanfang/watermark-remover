@@ -74,7 +74,7 @@
     },
     {
       "id": "try-a-sample",
-      "title": "Try a real sample",
+      "title": "Run the removal on a sample image",
       "body": "The mechanism reads clearest on a real file. The [before-and-after samples](/#real-examples) on the tool page are the tool's own output on real photos: open one straight in the tool, run the removal, and watch the two stages above happen on a file that is not yours to break. The export keeps the original resolution and adds no mark of its own."
     }
   ],
