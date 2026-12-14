@@ -113,6 +113,9 @@ function Paragraphs({ text }: { text: string | string[] | undefined }) {
     const lines = paragraph.split("\n");
     if (lines.every((line) => line.startsWith("- "))) {
       lines.forEach((line) => list.push(line.slice(2)));
+    } else if (lines.length === 1 && lines[0].startsWith("### ")) {
+      flushList(`list-${i}`);
+      blocks.push(<h3 key={`head-${i}`}>{inlineLinks(lines[0].slice(4))}</h3>);
     } else {
       flushList(`list-${i}`);
       blocks.push(<p key={`para-${i}`}>{inlineLinks(paragraph)}</p>);
@@ -434,9 +437,10 @@ export default function HomePage() { // authored native page
                     <div className="section-head">
                       <h2 id={`sec-${sec.id}`}>{sec.title}</h2>
                     </div>
-                    <div className="prose">
-                      <Paragraphs text={sec.body} />
-                    </div>
+                    <div className={sec.table ? "privacy-split" : "privacy-split prose-only"}>
+                      <div className="prose">
+                        <Paragraphs text={sec.body} />
+                      </div>
                     {sec.table ? (
                       <figure className="diagram-figure">
                         <div className="ss-scroll">
@@ -471,6 +475,7 @@ export default function HomePage() { // authored native page
                         </figcaption>
                       </figure>
                     ) : null}
+                    </div>
                     {sec.cta ? (
                       <p className="section-cta-line">
                         <a className="quiet-link" href={sec.cta.href}>
@@ -584,15 +589,20 @@ export default function HomePage() { // authored native page
             <div className="section-head">
               <h2 id="faq-heading">{faqTitle}</h2>
             </div>
-            <div className="faq-list">
-              {faqItems.map((item) => (
-                <details key={item.title} className="faq-item">
-                  <summary>{item.title}</summary>
-                  <div className="faq-answer">
-                    <p>{inlineLinks(item.body)}</p>
-                  </div>
-                </details>
-              ))}
+            <div className="privacy-split faq-split">
+              <div className="faq-list">
+                {faqItems.map((item) => (
+                  <details key={item.title} className="faq-item">
+                    <summary>{item.title}</summary>
+                    <div className="faq-answer">
+                      <p>{inlineLinks(item.body)}</p>
+                    </div>
+                  </details>
+                ))}
+              </div>
+              <div className="media-col">
+                <ProofPair />
+              </div>
             </div>
           </div>
         </section>

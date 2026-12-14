@@ -68,7 +68,7 @@ a:hover {
   padding-inline: clamp(16px, 4vw, 32px);
 }
 .reading {
-  max-width: min(var(--measure), 62ch);
+  max-width: min(var(--measure), 50ch);
   margin-inline: auto;
 }
 .reading-wide {
@@ -292,7 +292,7 @@ a:hover {
 }
 /* the tool keeps the first screen (instrument-share): its card fills the row */
 .bench-tool .tool-card {
-  min-height: 400px;
+  min-height: 480px;
 }
 .bench-tool {
   grid-area: tool;
@@ -1042,6 +1042,11 @@ select.field {
 .prose {
   max-width: var(--measure);
 }
+/* the legal pages' own measure: the shared 580px reads a line past the
+   45-75 characters the prose floor asks for, so legal bodies run narrower */
+.prose.reading {
+  max-width: min(var(--measure), 545px);
+}
 .prose > * + * {
   margin-top: 1em;
 }
@@ -1135,7 +1140,8 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: min(880px, 100%);
+  max-width: min(880px, 76ch);
+  text-wrap: balance;
   color: var(--bench-muted);
   margin: 0;
   font-size: 1.02rem;
@@ -1776,6 +1782,9 @@ table.account-table td {
   .table-scroll th {
     min-width: 92px;
   }
+  table.compare thead th {
+    min-width: 170px;
+  }
 }
 
 /* section figures: the process diagram and the tool's before/after proof */
@@ -1976,7 +1985,8 @@ table.account-table td {
 @media (min-width: 1021px) {
   .dropzone {
     padding: 16px 18px;
-    min-height: 0;
+    min-height: 280px;
+    justify-content: center;
   }
   .tool-dropzone-icon {
     width: 34px;
