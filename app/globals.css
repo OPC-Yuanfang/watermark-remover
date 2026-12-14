@@ -1415,19 +1415,14 @@ table.compare td {
 }
 
 /* titles break between phrases (no lonely short last line), body text keeps
-   a comfortable rag, and adjacent sections get a visible seam */
+   a comfortable rag; adjacent sections separate by space and tone, no rule */
 h1, h2, h3, h4 {
   text-wrap: balance;
 }
 p, li {
   text-wrap: pretty;
 }
-.section + .section,
-.section + .section-tight,
-.section-tight + .section,
-.section-tight + .section-tight {
-  border-top: 1px solid var(--line);
-}
+
 
 /* ---------- contact ---------- */
 .contact-split {
