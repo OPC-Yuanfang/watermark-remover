@@ -897,11 +897,8 @@ select.field {
 .section-tight {
   padding-block: clamp(44px, 6vw, 64px);
 }
-/* a hairline seam between stacked sections: two plain sections otherwise
-   read as one block (guides ran straight into the FAQ on the home page) */
-.section + .section {
-  border-top: 1px solid var(--edge);
-}
+/* stacked sections separate by their own padding and, where a tone change
+   helps, .section-band's tone step — no hairline rules between sections */
 .section-band {
   background: var(--paper-soft);
 }
