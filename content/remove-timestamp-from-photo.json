@@ -118,12 +118,12 @@
       "answer": "No — those are free-form text, not a corner stamp, and they are brushed out letter by letter instead of framed in one rectangle. The guide to [removing text from an image](/remove-text-from-image/) covers captions, subtitles and typed overlays step by step."
     },
     {
-      "question": "Does removing the stamp lower the resolution?",
+      "question": "Does erasing the date stamp change the photo's dimensions?",
       "answer": "Not at all. The export keeps the photo's original pixel dimensions and format; only the marked corner changes, and only where the stamp was."
     },
     {
-      "question": "Is it legal to remove a date stamp?",
-      "answer": "Removing the timestamp from your own photos, or photos you have permission to edit, is ordinary retouching. Altering someone else's image without their consent, including its stamps, can infringe their rights, so get permission first."
+      "question": "Is erasing a camera's date stamp allowed?",
+      "answer": "Taking the burned-in date off your own photos, or photos you have permission to edit, is ordinary retouching — the stamp is pixels like any other. Altering someone else's image without their consent, its printed date included, can infringe their rights, so get permission first."
     }
   ],
   "schema": {
