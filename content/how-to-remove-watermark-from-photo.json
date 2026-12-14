@@ -36,7 +36,7 @@
           "body": "One click rebuilds the marked area from the pixels around it. Slide between the before and after to check the result up close before you keep it."
         },
         {
-          "title": "Download at the original resolution",
+          "title": "Save the healed photo at full size",
           "body": "The saved file keeps the photo's original size and carries no added watermark of ours. Texture and flat areas heal best; if the logo sits over intricate detail, tighten the selection and run a second pass."
         }
       ]
