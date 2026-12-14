@@ -48,15 +48,15 @@
       "steps": [
         {
           "title": "Brush the letters you want gone",
-          "body": "Drop your image into [the tool](/) or pick it from your files: JPG, PNG and WebP all work, and it runs the same on a phone as on a desktop. Then brush over every letter. A loose swipe is fine on smooth backgrounds; over detail, trace just inside the letter shapes so less of the surrounding area has to be rebuilt."
+          "body": "Drop your image into [the tool](/) — JPG, PNG and WebP all work — and brush over every letter. Over detail, trace just inside the letter shapes."
         },
         {
           "title": "Let the background rebuild",
-          "body": "One click and AI inpainting reads the pixels around your mark, estimates the texture, colour and lighting that continue from that neighbourhood, and fills the region in. If a spot does not come out clean, mark it again slightly wider and run another pass."
+          "body": "One click: inpainting fills the marked area from the colour, texture and lighting around it. A spot that stays dirty gets a wider stroke and a second pass."
         },
         {
           "title": "Export at the original resolution",
-          "body": "Save the result straight from the page. The export keeps the picture's original size, everything you did not mark is untouched, and nothing is stamped onto the download."
+          "body": "Save straight from the page: original size kept, unmarked pixels untouched, nothing added to the download."
         }
       ]
     },

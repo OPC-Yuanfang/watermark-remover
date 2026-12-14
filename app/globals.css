@@ -1140,7 +1140,9 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: min(880px, 76ch);
+  /* 680px ≈ 84 characters on this type: past ~90 the eye loses the next
+     line's start, and the longest lede still wraps into 6 balanced lines */
+  max-width: min(76ch, 680px);
   text-wrap: balance;
   color: var(--bench-muted);
   margin: 0;
@@ -1782,8 +1784,10 @@ table.account-table td {
   .table-scroll th {
     min-width: 92px;
   }
+  /* the forced column widths read a compare table wider than a phone:
+     let the cells wrap so the table stays inside the viewport */
   table.compare thead th {
-    min-width: 170px;
+    min-width: 0;
   }
 }
 

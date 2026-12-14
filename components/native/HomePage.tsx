@@ -94,7 +94,11 @@ function inlineLinks(text: string | undefined): ReactNode[] {
 }
 
 function Paragraphs({ text }: { text: string | string[] | undefined }) {
-  const paras = Array.isArray(text) ? text : typeof text === "string" ? text.split(/\n\n+/) : [];
+  const paras = Array.isArray(text)
+    ? text.flatMap((item) => (typeof item === "string" ? item.split(/\n\n+/) : []))
+    : typeof text === "string"
+      ? text.split(/\n\n+/)
+      : [];
   const blocks: ReactNode[] = [];
   let list: string[] = [];
   const flushList = (key: string) => {
