@@ -105,11 +105,8 @@ export default function HowToRemoveWatermarkPage({ content }: { content?: unknow
                   ))}
                   {(section.steps ?? []).length > 0 && (
                     <ol className="step-strip">
-                      {section.steps!.map((step, index) => (
+                      {section.steps!.map((step) => (
                         <li key={step.title} className="step-card">
-                          <span className="step-num" aria-hidden="true">
-                            {index + 1}
-                          </span>
                           <h3>{step.title}</h3>
                           <p>{renderInline(step.body)}</p>
                         </li>
