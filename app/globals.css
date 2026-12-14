@@ -68,7 +68,7 @@ a:hover {
   padding-inline: clamp(16px, 4vw, 32px);
 }
 .reading {
-  max-width: min(var(--measure), 62ch);
+  max-width: min(var(--measure), 50ch);
   margin-inline: auto;
 }
 .reading-wide {
@@ -292,7 +292,7 @@ a:hover {
 }
 /* the tool keeps the first screen (instrument-share): its card fills the row */
 .bench-tool .tool-card {
-  min-height: 400px;
+  min-height: 480px;
 }
 .bench-tool {
   grid-area: tool;
@@ -1135,7 +1135,8 @@ select.field {
   color: #f6f8f7;
 }
 .page-hero .lede {
-  max-width: min(880px, 100%);
+  max-width: min(880px, 76ch);
+  text-wrap: balance;
   color: var(--bench-muted);
   margin: 0;
   font-size: 1.02rem;
@@ -1775,6 +1776,9 @@ table.account-table td {
   }
   .table-scroll th {
     min-width: 92px;
+  }
+  table.compare thead th {
+    min-width: 136px;
   }
 }
 
