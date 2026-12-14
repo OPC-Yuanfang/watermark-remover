@@ -19,7 +19,7 @@
   "sections": [
     {
       "id": "on-page-tool",
-      "title": "The text remover on this page: brush, rebuild, download",
+      "title": "Erase text typed onto an image, right in the browser",
       "body": "Visitors use this page's own path to the site's in-browser text-removal capability: open [the tool](/), brush over the text you want gone, and the background under it is rebuilt from the pixels around it. The clean picture comes back at its original resolution. Nothing to install, no account, and the whole job usually takes under a minute."
     },
     {
@@ -43,8 +43,8 @@
     },
     {
       "id": "three-steps",
-      "title": "Remove text from an image in three moves",
-      "body": "The whole job happens in [the tool](/). Three moves, no editing experience needed.",
+      "title": "Taking captions and overlays off a picture, step by step",
+      "body": "The whole job happens in [the tool](/). Brush the letters, let the background rebuild, export — no editing experience needed.",
       "steps": [
         {
           "title": "Brush the letters you want gone",
@@ -62,7 +62,7 @@
     },
     {
       "id": "before-after",
-      "title": "Judge the text removal on a real photo first",
+      "title": "See the text eraser's own output before touching your file",
       "body": "Judge the result on a real file before you touch your own: the [before-and-after samples](/#real-examples) on the tool page include captioned and stamped photos, and you can open one straight in the tool and re-run the removal yourself. They are the tool's own output, not retouched showcases."
     },
     {

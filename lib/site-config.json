@@ -128,7 +128,7 @@
       "copyContractRef": "copy:7d50a5ff3c55523a9a551cbcd800ae6775da331e578c10a4b69ec15e93a83196",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-12"
+      "lastModified": "2026-12-14"
     },
     {
       "path": "/remove-timestamp-from-photo/",
@@ -156,7 +156,7 @@
       "copyContractRef": "copy:1ed27a9695fc98257f5bf089c318447a82b417539473f0483cebb79ee5a1db87",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-12"
+      "lastModified": "2026-12-14"
     },
     {
       "path": "/privacy/",
@@ -261,7 +261,7 @@
       "description": "Remove text from an image free in your browser: unwanted text, captions and subtitles brushed out, the background rebuilt locally, the clean picture saved at its original resolution. No sign-up.",
       "index": true,
       "navLabel": "Remove text from image",
-      "lastModified": "2026-12-12",
+      "lastModified": "2026-12-14",
       "canonical": "/remove-text-from-image/"
     }
   ],
