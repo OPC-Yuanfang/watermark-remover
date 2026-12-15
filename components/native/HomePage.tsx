@@ -593,7 +593,7 @@ export default function HomePage() { // authored native page
             <div className="section-head">
               <h2 id="faq-heading">{faqTitle}</h2>
             </div>
-            <div className="privacy-split faq-split">
+            <div className="privacy-split prose-only">
               <div className="faq-list">
                 {faqItems.map((item) => (
                   <details key={item.title} className="faq-item">
@@ -603,9 +603,6 @@ export default function HomePage() { // authored native page
                     </div>
                   </details>
                 ))}
-              </div>
-              <div className="media-col">
-                <ProofPair />
               </div>
             </div>
           </div>
