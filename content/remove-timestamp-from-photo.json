@@ -33,6 +33,27 @@
       ]
     },
     {
+      "id": "exif-vs-stamp",
+      "title": "The EXIF date and the burned-in stamp are two different dates",
+      "body": "A digital photo often carries its date twice, in two places that behave nothing alike. The EXIF date is metadata: a text field written into the file when the shutter fired, invisible in the picture and readable by any photo app. The burned-in date stamp is pixels: digits printed into the image itself by the camera's date mode. Removing the stamp does not touch the EXIF date, and scrubbing the EXIF date does nothing to a stamp already burned in. Which one you are looking at decides the fix:",
+      "table": {
+        "headers": ["", "EXIF date", "Burned-in date stamp"],
+        "rows": [
+          ["What it is", "Metadata text stored inside the file", "Digits printed into the photo's pixels"],
+          ["Where it shows", "Only in photo apps and file properties", "In the picture itself, usually one corner"],
+          ["Who writes it", "The camera's clock, at the shutter", "The camera's date mode, at the shutter"],
+          ["How it comes off", "Stripped on export or by a metadata tool; this tool never touches it", "Rebuilt over from the surrounding pixels, the job on this page"]
+        ],
+        "caption": "Only the burned-in stamp is visible in the photo, and only it needs rebuilding."
+      },
+      "items": [
+        {
+          "title": "The cameras that print these stamps",
+          "body": "Compact cameras of the late 1990s through the 2000s are the usual source: Canon PowerShot, Nikon Coolpix, Sony Cyber-shot and Fujifilm FinePix compacts all shipped with a date mode, and film point-and-shoots with a Quartzdate back did the same job on the negative. The formats vary: YYYY MM DD with dots or spaces, MM DD YYYY on North American models, white or yellow-orange digits, with or without a thin frame, and models with a clock print the time on a second line. Positions cluster in the corners: bottom-right is the default, some models choose bottom-left or top-right. Whatever the layout, the fix is the same rectangle over the whole block."
+        }
+      ]
+    },
+    {
       "id": "corner-selection",
       "title": "Frame the stamp: the corner technique",
       "body": "A date stamp is a fixed, bounded block: bright digits inside a rectangular frame, always in the same corner. That shape makes its removal different from brushing free-form text.",
@@ -60,7 +81,13 @@
           ["A scan with streaks", "The stamp fills, but a bright streak through the corner can cut across the repair", "Include the streak fragment inside the frame so one pass rebuilds both"]
         ],
         "caption": "One pass covers most corner dates; the last three rows only need a closer look before you export."
-      }
+      },
+      "items": [
+        {
+          "title": "Where the repaired corner's quality comes from",
+          "body": "A corner stamp is a small, bounded job: a few hundred pixels to replace, with quiet background on every side to continue from, which is why the repair at original resolution usually reads as clean photo rather than as a patch. The fill changes only the pixels inside your rectangle: resolution, sharpness and colour everywhere else are untouched, and the export keeps the photo's original dimensions. Judge the result at 100% zoom in the before-and-after view, and run a second pass only if grain or texture shows."
+        }
+      ]
     },
     {
       "id": "steps",
@@ -124,6 +151,14 @@
     {
       "question": "Is erasing a camera's date stamp allowed?",
       "answer": "Taking the burned-in date off your own photos, or photos you have permission to edit, is ordinary retouching — the stamp is pixels like any other. Altering someone else's image without their consent, its printed date included, can infringe their rights, so get permission first."
+    },
+    {
+      "question": "Does removing the stamp change the photo's EXIF data?",
+      "answer": "No. The removal works on pixels only: the EXIF date, camera model, exposure settings and any location tags stay exactly as the camera wrote them. The two dates are independent — the stamp was printed by the date mode, the EXIF date is a metadata field — so the cleaned photo still reports its original capture time to any photo app."
+    },
+    {
+      "question": "Is my original file altered?",
+      "answer": "No. The photo is loaded into your browser's memory and every step of the removal runs there: nothing is uploaded, and the tool never writes back to the file on your disk or memory card. You download a cleaned copy, so if the result is not right your original is exactly where you left it."
     }
   ],
   "schema": {

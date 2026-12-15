@@ -20,7 +20,13 @@
     {
       "id": "finding-the-mark",
       "title": "How the mark is found",
-      "body": "Watermark removal works in two stages. If you are asking how does watermark removal work, that split is the whole answer: find the marked pixels, then rebuild what should be underneath them. On this site the finding is your part. You brush over the mark, and the selection you paint is the mask the removal works from: everything inside it gets replaced, everything outside it is left untouched, pixel for pixel."
+      "body": "Watermark removal works in two stages. If you are asking how does watermark removal work, that split is the whole answer: find the marked pixels, then rebuild what should be underneath them. On this site the finding is your part. You brush over the mark, and the selection you paint is the mask the removal works from: everything inside it gets replaced, everything outside it is left untouched, pixel for pixel.",
+      "items": [
+        {
+          "title": "Where the mask should end",
+          "body": "Just outside the mark's soft edge. Most watermarks are drawn semi-transparent, so a zone of blended pixels surrounds the visible shape; leave that zone outside the mask and it survives the rebuild as a faint ghost. Include the whole blend zone, and stop at the clean pixels beyond it: the fill reads its texture and colour from the pixels along the mask boundary, so the cleaner the ring around the mask, the cleaner the reconstruction."
+        }
+      ]
     },
     {
       "id": "rebuilding-the-pixels",
@@ -58,6 +64,40 @@
         {
           "title": "Marks over busy detail need a closer look",
           "body": "Over grass, roof tiles or knitted texture the rebuilt pixels can read softer than their surroundings at close zoom. That is the method's property, not a setting to look for; a tighter second pass usually finishes it."
+        }
+      ]
+    },
+    {
+      "id": "when-removal-works",
+      "title": "When removal is the right tool, and when it is not",
+      "body": "Inpainting estimates what plausibly belongs under the mark; it cannot recover what the mark actually hides. That limit is the line between a job removal does well and a job where another route serves you better:",
+      "table": {
+        "headers": ["The situation", "What removal does", "The better route"],
+        "rows": [
+          ["A mark over even or slowly changing background: sky, water, plain walls, out-of-focus ground", "Continues the surrounding pattern; usually clears in one pass", "None needed: this is removal's home ground"],
+          ["A mark over fine texture: grass, gravel, knitwear", "Fills convincingly at normal viewing size, slightly softer at close zoom", "A tighter second pass, or crop the area out"],
+          ["A logo across a face or a detailed subject", "The fill has to invent features it cannot see, so the reconstruction can show", "Retake the shot, crop, or redraw the area by hand in a full editor"],
+          ["A mark hiding detail you actually need", "Produces plausible pixels, never the originals", "No tool restores them: keep the unmarked original if you have one"]
+        ],
+        "caption": "Removal is strongest where the photo itself can answer the question: what continues here?"
+      }
+    },
+    {
+      "id": "model-vs-hand",
+      "title": "Removal by model, and removal by hand",
+      "body": "The manual alternative is clone stamp, heal or patch tools in an editor such as Photoshop or GIMP, which copy real pixels from a donor area under your direction, stroke by stroke. Both approaches reach a clean result; they differ in where the judgment happens and what each one costs you:",
+      "items": [
+        {
+          "title": "Who supplies the judgment",
+          "body": "With clone stamping you pick the donor area and blend it yourself, so the result is only as good as your patience and eye. The model instead reads the whole neighbourhood and estimates the missing texture at once, which is why a small stamp on a quiet corner clears in seconds here and takes many careful strokes by hand."
+        },
+        {
+          "title": "Where hand retouching still wins",
+          "body": "Structure is the exception. An eye, a lip line, a straight architectural edge behind a logo: a person can redraw those lines deliberately, while an inpainting model approximates them and can wobble. For a mark across a face, manual retouching or a retake is still the stronger answer."
+        },
+        {
+          "title": "What the work costs you",
+          "body": "A hand edit is destructive and slow to redo: every experiment is a new set of strokes, usually managed with layers and history. Here the mask is the whole edit: paint it again, run again, and compare in the before-and-after view. The free device pass works on a copy in your browser, so your original file is never touched."
         }
       ]
     },
@@ -102,6 +142,14 @@
     {
       "question": "What actually runs during the rebuild?",
       "answer": "The rebuild, the last stage of how does watermark removal work, is an inpainting model: a neural network trained to fill masked image regions from their surroundings. The device pass runs a compact version of it in your browser; the cloud pass runs a larger model on remote hardware for the harder cases."
+    },
+    {
+      "question": "Does the tool find the watermark automatically?",
+      "answer": "No: you brush the mask, on the free device pass and on the cloud pass alike. That is also the method's strength. You can see the watermark's semi-transparent edge and include it in the selection, which is exactly where automatic detectors most often leave a ghost behind. If a mark is faint, zoom in before brushing so the mask covers the blend zone and nothing you want to keep."
+    },
+    {
+      "question": "Can inpainting recover the pixels the watermark covers?",
+      "answer": "No. Under an opaque mark the original pixels are simply gone, and no tool brings them back. What the rebuild produces is an estimate: a reconstruction of what would plausibly sit there, synthesized from the texture, light and colour around the mask. Over even background the estimate is usually indistinguishable from the original; over fine structure it shows. That is also why keeping the unmarked original file matters."
     }
   ],
   "schema": {
