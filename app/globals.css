@@ -906,7 +906,20 @@ select.field {
 /* stacked sections separate by their own padding and, where a tone change
    helps, .section-band's tone step — no hairline rules between sections */
 .section-band {
+  position: relative;
+  background: none;
+}
+/* the tone step paints on the content edge every block shares (the .container
+   line), not on the wider section box, so band and plain sections align */
+.section-band::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline: calc((100% - min(var(--container), 100%)) / 2 + clamp(16px, 4vw, 32px));
   background: var(--paper-soft);
+}
+.section-band > .container {
+  position: relative;
 }
 .section-lede {
   max-width: var(--measure);
