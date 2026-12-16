@@ -43,7 +43,7 @@
     },
     {
       "id": "three-steps",
-      "title": "Taking captions and overlays off a picture, step by step",
+      "title": "Clearing captions: brush, rebuild, export",
       "body": "The whole job happens in [the tool](/). Brush the letters, let the background rebuild, export — no editing experience needed.",
       "steps": [
         {
@@ -77,7 +77,7 @@
       "answer": "Open [the tool](/), add the picture, brush over the text and run the removal, then export. It runs entirely in your browser, so there is nothing to install and no account to create, and the free pass costs nothing."
     },
     {
-      "question": "Will removing text lower the image's quality?",
+      "question": "Does brushing text out change the file?",
       "answer": "The resolution is untouched: the export keeps the picture's original size. What can vary is the filled area itself: over busy detail the rebuilt pixels can look softer than their surroundings, which the guide to [text on busy backgrounds](#busy-backgrounds) above covers."
     },
     {
