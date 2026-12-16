@@ -260,7 +260,9 @@ a:hover {
      (container minus its own inline padding), not on the wider feature line */
   max-width: calc(var(--container) - 2 * clamp(16px, 4vw, 32px));
   margin-inline: auto;
-  border-radius: var(--radius, 12px);
+  /* a flat band, not a card: square corners keep it a section field so the
+     tool card and sample panel inside it never read as cards-on-a-card */
+  border-radius: 0;
 }
 .bench .container {
   padding-block: clamp(20px, 2.4vw, 32px);
