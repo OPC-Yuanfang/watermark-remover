@@ -24,7 +24,7 @@
     },
     {
       "id": "logo-watermarks",
-      "title": "Logo watermarks: the on-page remover, step by step",
+      "title": "Logo marks: brush them out over flat backgrounds",
       "body": "A static logo over sky, wall or another even background is the easy case: the fill has plenty of clean pixels to copy from, and the healed area comes out almost invisibly.",
       "steps": [
         {
@@ -58,7 +58,7 @@
     },
     {
       "id": "handwritten-signatures",
-      "title": "Handwritten signatures: the on-page remover, step by step",
+      "title": "Handwritten signatures: trace the ink, not a box",
       "body": "A signature is thin strokes over paper or another calm background, usually the friendliest case there is, because the fill has so little to invent.",
       "steps": [
         {
@@ -100,7 +100,7 @@
       "answer": "Yes: the on-device removal costs nothing, has no count and needs no account. Money enters only when a mark needs the stronger cloud model, which is described plainly on the [method page](/how-it-works/#device-cloud)."
     },
     {
-      "question": "Will the photo lose quality?",
+      "question": "Does erasing a mark cost me resolution?",
       "answer": "No resolution is lost: the download keeps the photo's original resolution. What varies is the healed area itself: a wide fill over busy detail can look softer than the pixels around it."
     },
     {
